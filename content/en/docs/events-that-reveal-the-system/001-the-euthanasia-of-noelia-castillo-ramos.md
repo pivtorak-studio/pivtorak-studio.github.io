@@ -4,17 +4,17 @@ language: en
 locale: en-US
 translation_of: 001-the-euthanasia-of-noelia-castillo-ramos
 translationKey: 001-the-euthanasia-of-noelia-castillo-ramos
-title: "001 The Euthanasia of Noelia Castillo Ramos"
-seo_title: "The Euthanasia of Noelia Castillo Ramos | Events That Reveal the System"
-description: "An interdisciplinary analysis of the death of Noelia Castillo Ramos, examining the responsibilities of adults and institutions, gaps in systems of care and protection, and opportunities to prevent similar failures."
-summary: "The case of Noelia Castillo Ramos raises questions about how families, social services, healthcare institutions, and other systems share responsibility for a person's life. This analysis examines the institutional gaps revealed by her story and identifies five directions for systemic change."
+title: 001 The Euthanasia of Noelia Castillo Ramos
+seo_title: The Euthanasia of Noelia Castillo Ramos | Events That Reveal the System
+description: An interdisciplinary analysis of the death of Noelia Castillo Ramos, examining the responsibilities of adults and institutions, gaps in systems of care and protection, and opportunities to prevent similar failures.
+summary: The case of Noelia Castillo Ramos raises questions about how families, social services, healthcare institutions, and other systems share responsibility for a person's life. This analysis examines the institutional gaps revealed by her story and identifies five directions for systemic change.
 slug: 001-the-euthanasia-of-noelia-castillo-ramos
 series: EventsThatRevealTheSystem
 series_index: 1
 date: 2026-03-27T10:25:00+01:00
 event_date: 2026-03-26T17:00:00+01:00
 publication_date: 2026-03-27T10:25:00+01:00
-lastmod: 2026-10-28T17:25:00+01:00
+lastmod: 2026-11-28T17:25:00+01:00
 draft: false
 canonical: https://pivtorak.studio/en/docs/events-that-reveal-the-system/001-the-euthanasia-of-noelia-castillo-ramos/
 toc: true
@@ -23,40 +23,123 @@ completion: 100
 research_origin: Pivtorak.Studio
 featured: true
 image: /images/events-that-reveal-the-system-001-the-euthanasia-of-noelia-castillo-ramos.webp
-alt: "Illustrated interpretation of Noelia Castillo Ramos and her mother during Noelia's final interview before euthanasia, with institutional architecture in the background."
-image_credit: "Anna Pivtorak | Pivtorak.Studio"
+alt: Illustrated interpretation of Noelia Castillo Ramos and her mother during Noelia's final interview before euthanasia, with institutional architecture in the background.
+image_credit: Anna Pivtorak | Pivtorak.Studio
 image_format: webp
-image_ratio: "1:1"
-related: ["/en/docs/timeline/", "/en/docs/events-that-reveal-the-system/", "/en/series-and-projects/", "/en/categories/", "/en/docs/the-movement-matrix/"]
-authors: ["Anna Pivtorak"]
+image_ratio: 1:1
+related:
+  - /en/docs/timeline/
+  - /en/docs/events-that-reveal-the-system/
+  - /en/series-and-projects/
+  - /en/categories/
+  - /en/docs/the-movement-matrix/
+authors:
+  - Anna Pivtorak
 timeline: true
 archive: true
 visual_archive: true
 weight: 1
-robots: "index, follow"
-tags: ["Noelia Castillo Ramos", "euthanasia", "systemic responsibility", "child protection", "social services", "mental health", "institutional accountability"]
-keywords: ["Noelia Castillo Ramos", "euthanasia in Spain", "Catalonia", "child protection system", "institutional responsibility", "family support", "mental health care", "systemic failures", "inter-agency coordination", "prevention"]
-categories: ["Events That Reveal the System"]
+robots: index, follow
+tags:
+  - Noelia Castillo Ramos
+  - euthanasia
+  - systemic responsibility
+  - child protection
+  - social services
+  - mental health
+  - institutional accountability
+keywords:
+  - Noelia Castillo Ramos
+  - euthanasia in Spain
+  - Catalonia
+  - child protection system
+  - institutional responsibility
+  - family support
+  - mental health care
+  - systemic failures
+  - inter-agency coordination
+  - prevention
+categories:
+  - Events That Reveal the System
 country: Spain
-ontology_class: "SocialSystemEvent"
-knowledge_type: "case-study"
-core_domain: "social-systems"
-disciplines: ["interdisciplinary studies", "social policy", "institutional analysis", "systems thinking", "ethics"]
+ontology_class: SocialSystemEvent
+knowledge_type: case-study
+core_domain: social-systems
+disciplines:
+  - interdisciplinary studies
+  - social policy
+  - institutional analysis
+  - systems thinking
+  - ethics
 primary_discipline: interdisciplinary-studies
-secondary_disciplines: ["social policy", "institutional studies", "systems analysis", "ethics"]
-interdisciplinary_links: ["child protection", "family support", "healthcare", "mental health", "social services", "public administration", "human rights"]
-analysis_methods: ["case analysis", "systemic analysis", "institutional responsibility mapping", "interdisciplinary analysis"]
-analytical_dimensions: ["individual responsibility", "family responsibility", "institutional responsibility", "inter-agency coordination", "continuity of care", "prevention"]
-system_mechanisms: ["institutional fragmentation", "transfer of responsibility", "gaps in continuity of care", "inadequate placement assessment", "insufficient family support", "weak inter-agency coordination"]
-responsibility_levels: ["individual", "family", "institutional", "inter-institutional", "governmental"]
-institutional_domains: ["child protection", "social services", "healthcare", "mental health services", "public administration", "justice"]
-intervention_levels: ["early intervention", "family support", "child protection", "care coordination", "independent oversight", "policy development"]
-policy_relevance: ["child welfare", "family support policy", "mental health policy", "institutional accountability", "inter-agency coordination"]
-argument_types: ["documented facts", "reported testimony", "institutional analysis", "systemic interpretation", "author proposals"]
-search_intent: "informational"
-article_type: "interdisciplinary-systemic-analysis"
-primary_topic: "systemic-responsibility-and-institutional-gaps"
-verification_model: "source-based-analysis-with-attributed-testimony"
+secondary_disciplines:
+  - social policy
+  - institutional studies
+  - systems analysis
+  - ethics
+interdisciplinary_links:
+  - child protection
+  - family support
+  - healthcare
+  - mental health
+  - social services
+  - public administration
+  - human rights
+analysis_methods:
+  - case analysis
+  - systemic analysis
+  - institutional responsibility mapping
+  - interdisciplinary analysis
+analytical_dimensions:
+  - individual responsibility
+  - family responsibility
+  - institutional responsibility
+  - inter-agency coordination
+  - continuity of care
+  - prevention
+system_mechanisms:
+  - institutional fragmentation
+  - transfer of responsibility
+  - gaps in continuity of care
+  - inadequate placement assessment
+  - insufficient family support
+  - weak inter-agency coordination
+responsibility_levels:
+  - individual
+  - family
+  - institutional
+  - inter-institutional
+  - governmental
+institutional_domains:
+  - child protection
+  - social services
+  - healthcare
+  - mental health services
+  - public administration
+  - justice
+intervention_levels:
+  - early intervention
+  - family support
+  - child protection
+  - care coordination
+  - independent oversight
+  - policy development
+policy_relevance:
+  - child welfare
+  - family support policy
+  - mental health policy
+  - institutional accountability
+  - inter-agency coordination
+argument_types:
+  - documented facts
+  - reported testimony
+  - institutional analysis
+  - systemic interpretation
+  - author proposals
+search_intent: informational
+article_type: interdisciplinary-systemic-analysis
+primary_topic: systemic-responsibility-and-institutional-gaps
+verification_model: source-based-analysis-with-attributed-testimony
 research_status: confirmed
 seo: true
 distribution: true
@@ -78,7 +161,7 @@ search: indexed
   "description": "An interdisciplinary analysis of the death of Noelia Castillo Ramos, examining the responsibilities of adults and institutions, gaps in systems of care and protection, and opportunities to prevent similar failures.",
   "inLanguage": "en-US",
   "datePublished": "2026-03-27T10:25:00+01:00",
-  "dateModified": "2026-10-28T17:25:00+01:00",
+  "dateModified": "2026-11-28T17:25:00+01:00",
   "dateCreated": "2026-03-27T10:25:00+01:00",
   "author": {
     "@type": "Person",

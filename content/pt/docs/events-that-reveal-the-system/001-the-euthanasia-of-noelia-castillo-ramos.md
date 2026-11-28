@@ -4,17 +4,17 @@ language: pt
 locale: pt-PT
 translation_of: 001-the-euthanasia-of-noelia-castillo-ramos
 translationKey: 001-the-euthanasia-of-noelia-castillo-ramos
-title: "001 A Eutanásia de Noelia Castillo Ramos"
-seo_title: "A Eutanásia de Noelia Castillo Ramos | Acontecimentos que Revelam o Sistema"
-description: "Uma análise interdisciplinar da morte de Noelia Castillo Ramos, que examina as responsabilidades dos adultos e das instituições, as falhas nos sistemas de cuidado e proteção e as possibilidades de prevenir situações semelhantes."
-summary: "O caso de Noelia Castillo Ramos levanta questões sobre a forma como a família, os serviços sociais, as instituições de saúde e outros sistemas partilham a responsabilidade pela vida de uma pessoa. Esta análise examina as lacunas institucionais reveladas pela sua história e identifica cinco direções para uma mudança sistémica."
+title: 001 A Eutanásia de Noelia Castillo Ramos
+seo_title: A Eutanásia de Noelia Castillo Ramos | Acontecimentos que Revelam o Sistema
+description: Uma análise interdisciplinar da morte de Noelia Castillo Ramos, que examina as responsabilidades dos adultos e das instituições, as falhas nos sistemas de cuidado e proteção e as possibilidades de prevenir situações semelhantes.
+summary: O caso de Noelia Castillo Ramos levanta questões sobre a forma como a família, os serviços sociais, as instituições de saúde e outros sistemas partilham a responsabilidade pela vida de uma pessoa. Esta análise examina as lacunas institucionais reveladas pela sua história e identifica cinco direções para uma mudança sistémica.
 slug: 001-the-euthanasia-of-noelia-castillo-ramos
 series: EventsThatRevealTheSystem
 series_index: 1
 date: 2026-03-27T10:25:00+01:00
 event_date: 2026-03-26T17:00:00+01:00
 publication_date: 2026-03-27T10:25:00+01:00
-lastmod: 2026-10-28T17:25:00+01:00
+lastmod: 2026-11-28T17:25:00+01:00
 draft: false
 canonical: https://pivtorak.studio/pt/docs/events-that-reveal-the-system/001-the-euthanasia-of-noelia-castillo-ramos/
 toc: true
@@ -23,40 +23,123 @@ completion: 100
 research_origin: Pivtorak.Studio
 featured: true
 image: /images/events-that-reveal-the-system-001-the-euthanasia-of-noelia-castillo-ramos.webp
-alt: "Interpretação ilustrada de Noelia Castillo Ramos e da sua mãe durante a última entrevista de Noelia antes da eutanásia, com uma arquitetura institucional em segundo plano."
-image_credit: "Anna Pivtorak | Pivtorak.Studio"
+alt: Interpretação ilustrada de Noelia Castillo Ramos e da sua mãe durante a última entrevista de Noelia antes da eutanásia, com uma arquitetura institucional em segundo plano.
+image_credit: Anna Pivtorak | Pivtorak.Studio
 image_format: webp
-image_ratio: "1:1"
-related: ["/pt/docs/timeline/", "/pt/docs/events-that-reveal-the-system/", "/pt/series-and-projects/", "/pt/categories/", "/pt/docs/the-movement-matrix/"]
-authors: ["Anna Pivtorak"]
+image_ratio: 1:1
+related:
+  - /pt/docs/timeline/
+  - /pt/docs/events-that-reveal-the-system/
+  - /pt/series-and-projects/
+  - /pt/categories/
+  - /pt/docs/the-movement-matrix/
+authors:
+  - Anna Pivtorak
 timeline: true
 archive: true
 visual_archive: true
 weight: 1
-robots: "index, follow"
-tags: ["Noelia Castillo Ramos", "eutanásia", "responsabilidade sistémica", "proteção de crianças", "serviços sociais", "saúde mental", "responsabilidade institucional"]
-keywords: ["Noelia Castillo Ramos", "eutanásia em Espanha", "Catalunha", "sistema de proteção de crianças", "responsabilidade institucional", "apoio à família", "cuidados de saúde mental", "falhas sistémicas", "coordenação interinstitucional", "prevenção"]
-categories: ["Acontecimentos que Revelam o Sistema"]
+robots: index, follow
+tags:
+  - Noelia Castillo Ramos
+  - eutanásia
+  - responsabilidade sistémica
+  - proteção de crianças
+  - serviços sociais
+  - saúde mental
+  - responsabilidade institucional
+keywords:
+  - Noelia Castillo Ramos
+  - eutanásia em Espanha
+  - Catalunha
+  - sistema de proteção de crianças
+  - responsabilidade institucional
+  - apoio à família
+  - cuidados de saúde mental
+  - falhas sistémicas
+  - coordenação interinstitucional
+  - prevenção
+categories:
+  - Acontecimentos que Revelam o Sistema
 country: Espanha
-ontology_class: "SocialSystemEvent"
-knowledge_type: "case-study"
-core_domain: "social-systems"
-disciplines: ["estudos interdisciplinares", "política social", "análise institucional", "pensamento sistémico", "ética"]
+ontology_class: SocialSystemEvent
+knowledge_type: case-study
+core_domain: social-systems
+disciplines:
+  - estudos interdisciplinares
+  - política social
+  - análise institucional
+  - pensamento sistémico
+  - ética
 primary_discipline: interdisciplinary-studies
-secondary_disciplines: ["política social", "estudos institucionais", "análise de sistemas", "ética"]
-interdisciplinary_links: ["proteção de crianças", "apoio à família", "cuidados de saúde", "saúde mental", "serviços sociais", "administração pública", "direitos humanos"]
-analysis_methods: ["análise de caso", "análise sistémica", "mapeamento da responsabilidade institucional", "análise interdisciplinar"]
-analytical_dimensions: ["responsabilidade individual", "responsabilidade familiar", "responsabilidade institucional", "coordenação interinstitucional", "continuidade dos cuidados", "prevenção"]
-system_mechanisms: ["fragmentação institucional", "transferência de responsabilidade", "falhas na continuidade dos cuidados", "avaliação inadequada do acolhimento", "apoio familiar insuficiente", "coordenação interinstitucional deficiente"]
-responsibility_levels: ["individual", "familiar", "institucional", "interinstitucional", "governamental"]
-institutional_domains: ["proteção de crianças", "serviços sociais", "cuidados de saúde", "serviços de saúde mental", "administração pública", "justiça"]
-intervention_levels: ["intervenção precoce", "apoio à família", "proteção de crianças", "coordenação dos cuidados", "supervisão independente", "desenvolvimento de políticas públicas"]
-policy_relevance: ["bem-estar infantil", "política de apoio à família", "política de saúde mental", "responsabilização institucional", "coordenação interinstitucional"]
-argument_types: ["factos documentados", "testemunhos atribuídos", "análise institucional", "interpretação sistémica", "propostas da autora"]
-search_intent: "informational"
-article_type: "interdisciplinary-systemic-analysis"
-primary_topic: "systemic-responsibility-and-institutional-gaps"
-verification_model: "source-based-analysis-with-attributed-testimony"
+secondary_disciplines:
+  - política social
+  - estudos institucionais
+  - análise de sistemas
+  - ética
+interdisciplinary_links:
+  - proteção de crianças
+  - apoio à família
+  - cuidados de saúde
+  - saúde mental
+  - serviços sociais
+  - administração pública
+  - direitos humanos
+analysis_methods:
+  - análise de caso
+  - análise sistémica
+  - mapeamento da responsabilidade institucional
+  - análise interdisciplinar
+analytical_dimensions:
+  - responsabilidade individual
+  - responsabilidade familiar
+  - responsabilidade institucional
+  - coordenação interinstitucional
+  - continuidade dos cuidados
+  - prevenção
+system_mechanisms:
+  - fragmentação institucional
+  - transferência de responsabilidade
+  - falhas na continuidade dos cuidados
+  - avaliação inadequada do acolhimento
+  - apoio familiar insuficiente
+  - coordenação interinstitucional deficiente
+responsibility_levels:
+  - individual
+  - familiar
+  - institucional
+  - interinstitucional
+  - governamental
+institutional_domains:
+  - proteção de crianças
+  - serviços sociais
+  - cuidados de saúde
+  - serviços de saúde mental
+  - administração pública
+  - justiça
+intervention_levels:
+  - intervenção precoce
+  - apoio à família
+  - proteção de crianças
+  - coordenação dos cuidados
+  - supervisão independente
+  - desenvolvimento de políticas públicas
+policy_relevance:
+  - bem-estar infantil
+  - política de apoio à família
+  - política de saúde mental
+  - responsabilização institucional
+  - coordenação interinstitucional
+argument_types:
+  - factos documentados
+  - testemunhos atribuídos
+  - análise institucional
+  - interpretação sistémica
+  - propostas da autora
+search_intent: informational
+article_type: interdisciplinary-systemic-analysis
+primary_topic: systemic-responsibility-and-institutional-gaps
+verification_model: source-based-analysis-with-attributed-testimony
 research_status: confirmed
 seo: true
 distribution: true
@@ -78,7 +161,7 @@ search: indexed
   "description": "Uma análise interdisciplinar da morte de Noelia Castillo Ramos, que examina as responsabilidades dos adultos e das instituições, as falhas nos sistemas de cuidado e proteção e as possibilidades de prevenir situações semelhantes.",
   "inLanguage": "pt-PT",
   "datePublished": "2026-03-27T10:25:00+01:00",
-  "dateModified": "2026-10-28T17:25:00+01:00",
+  "dateModified": "2026-11-28T17:25:00+01:00",
   "dateCreated": "2026-03-27T10:25:00+01:00",
   "author": {
     "@type": "Person",

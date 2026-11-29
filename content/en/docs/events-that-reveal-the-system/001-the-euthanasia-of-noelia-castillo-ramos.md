@@ -353,6 +353,34 @@ We examine every system from within — as its conscious representatives. Not to
 
 Because the next child must not have to go through the same journey.
 
+## She Could Have Lived ...
+
+The key was right there on the surface.
+
+Our article contains two episodes:
+
+> Her father tried to stop the procedure, but ...
+
+> According to Noelia, her father never called or wrote to her.
+
+According to Noelia, her father never called or wrote to her — neither when she was an adolescent nor when she could no longer see a future for herself. Later, he tried to stop the euthanasia procedure through the courts. But Noelia needed to understand what he was trying to achieve by seeking to overturn the decision — and she could find no answer.
+
+As adults, we can assume that her father may not have been in a condition that allowed him to see his daughter or maintain contact with her. But for Noelia herself, these circumstances added up to a cruel and simple conclusion:
+
+> Her parents did not need her — her mother sent her to residential care institutions, and her father never got in touch.
+> 
+> Full stop. Decision made.
+
+## What kind of thinking lies behind the inaction of services and committees?
+
+This is the question that strikes at the very heart of how formal institutions so often operate:
+
+- **Fragmented thinking ("everyone is responsible for their own little piece"):** Social services view the family and the child through the lens of guardianship, housing, or risks identified during an assessment, while euthanasia committees focus on the medical and legal criteria relevant to a particular application. When there is no comprehensive view of the person across these different systems, nobody asks: _"What else can still be restored in her life and family relationships before we conclude that there is no way forward?"_
+    
+- **Treating the family as a "given" rather than an area for intervention:** If a father is detached or is himself in a difficult condition, the system most often records this as a fact ("no contact") rather than treating it as a signal to examine whether he needs support, psychological or social assistance, and whether there is a chance to restore at least a minimal sense of not being abandoned in the child.
+    
+- **Replacing human relationships with procedures:** Committees and services rely on protocols, assessments, and court decisions. But for someone who has lived for years with a sense of being invisible and unwanted, even a legal battle "on paper", without real human contact, does not heal the deepest wound.
+
 ## P.S. 
 
 About the image that stays with us.

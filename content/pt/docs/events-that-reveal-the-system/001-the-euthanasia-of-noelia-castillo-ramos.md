@@ -353,6 +353,34 @@ Analisamos cada sistema a partir do seu interior — como seus representantes co
 
 Porque a próxima criança não deve ter de percorrer o mesmo caminho.
 
+## Ela Poderia Ter Vivido...
+
+A chave estava mesmo à vista.
+
+No nosso artigo há dois episódios:
+
+> O pai tentou impedir o procedimento, mas...
+
+> Segundo Noelia, o pai não lhe telefonava nem lhe escrevia.
+
+Segundo Noelia, o pai não lhe telefonava nem lhe escrevia — nem quando ela era adolescente, nem quando já não conseguia imaginar um futuro para si própria. Mais tarde, tentou impedir judicialmente o procedimento de eutanásia. Mas Noelia precisava de perceber o que o levava a querer anular essa decisão — e não encontrava resposta.
+
+Enquanto adultos, podemos admitir que o pai talvez não estivesse num estado que lhe permitisse estar com a filha ou manter o contacto com ela. Mas, para a própria Noelia, tudo isto traduzia-se numa conclusão cruel e simples:
+
+> Os pais não precisavam dela — a mãe entregava-a a instituições de acolhimento e o pai não a procurava.
+> 
+> Ponto final. Decisão tomada.
+
+## Que tipo de pensamento está por detrás da inação dos serviços e das comissões?
+
+Esta é a pergunta que atinge o cerne da forma como as instituições formais funcionam tantas vezes:
+
+- **Pensamento fragmentado («cada um é responsável pela sua parte»):** Os serviços sociais olham para a família e para a criança através da perspetiva da proteção, da habitação ou dos riscos identificados no momento da avaliação, enquanto as comissões de eutanásia se concentram nos critérios médicos e jurídicos de um pedido específico. Quando não existe uma visão integrada da pessoa entre estes diferentes sistemas, ninguém coloca a pergunta: _«O que mais ainda pode ser recuperado na sua vida e nas suas relações familiares antes de se concluir que não há saída?»_
+    
+- **A família é tratada como uma «realidade dada», e não como um campo de intervenção:** Se o pai está afastado ou se encontra ele próprio numa situação difícil, o sistema tende a registar esse facto («não existe contacto»), em vez de o encarar como um sinal para avaliar se essa pessoa precisa de apoio, de acompanhamento psicológico ou de assistência social, e se existe a possibilidade de devolver à criança, pelo menos, a sensação mínima de que não foi abandonada.
+    
+- **Substituição das relações humanas por procedimentos:** As comissões e os serviços apoiam-se em protocolos, pareceres e decisões judiciais. Mas, para alguém que viveu durante anos com a sensação de ser invisível e de não ser desejado, até uma batalha judicial «no papel», sem contacto humano verdadeiro, não resolve a ferida mais profunda.
+
 ## P.S. 
 
 Sobre a imagem que permanece.

@@ -310,7 +310,7 @@ Uma organização policial não deve apenas exigir disciplina, mas também avali
 A avaliação psicológica deve ser um procedimento regular ao longo de toda a carreira policial, e não uma mera formalidade no momento da admissão. Propomos a utilização do polígrafo pelo menos uma vez por ano ou com maior frequência — não como instrumento de investigação para detetar infrações, mas como forma de acompanhar alterações no estado interno do agente. A realização do polígrafo com base num conjunto de perguntas simples e de referência, aliada a testes psicológicos, deve ser uma experiência habitual e tranquila para os agentes. O principal valor desta abordagem reside na acumulação de dados ao longo do tempo, permitindo detetar precocemente sinais de esgotamento oculto, aumento da ansiedade ou alterações na reação emocional muito antes de ocorrer uma situação crítica.
 
 Uma organização policial tem de ser mais do que uma entidade empregadora que exige o cumprimento de tarefas; tem de ser um sistema que trabalha continuamente na qualidade da sua própria atuação.
-#### Questões dirigidas à organização policial
+### Questões dirigidas à organização policial
 
 Para compreender se uma organização policial cumpre eficazmente as suas responsabilidades, não basta saber que os seus trabalhadores frequentam formação e realizam exames. É necessário investigar de que forma a organização mantém a preparação profissional de cada pessoa ao longo de toda a carreira.
 

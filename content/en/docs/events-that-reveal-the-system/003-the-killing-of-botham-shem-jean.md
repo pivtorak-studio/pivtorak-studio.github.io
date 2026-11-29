@@ -310,7 +310,7 @@ A police organization must not only demand discipline, but also audit how effect
 Psychological evaluation should be a routine part of policing throughout an officer's career, not a one-time formality at hiring. We propose using the polygraph at least once a year or more frequently—not as an investigative tool to uncover misconduct, but as a way to track shifts in an officer's internal state. Taking a polygraph with a set of simple, baseline questions alongside psychological testing should be a routine, low-stress experience for officers. The primary value of this approach lies in accumulating longitudinal data, making it possible to detect hidden burnout, rising anxiety, or changes in emotional reactivity well before a critical incident occurs.
 
 A police organization must be more than an employer demanding compliance; it must be a system that continuously works to improve the quality of its own operations.
-#### Questions for the police organization
+### Questions for the police organization
 
 To understand how effectively a police organization fulfils its responsibilities, it is not enough to know that its employees attend training and pass examinations. We need to examine how the organization maintains an individual's professional readiness throughout their career.
 

@@ -250,85 +250,66 @@ Neste caso, identificamos dois sistemas com responsabilidades distintas.
 
 ### Sistema n.º 1. Organização policial
 
-Uma organização policial não se limita a reunir pessoas fardadas. É uma entidade empregadora que recruta profissionais, assegura a sua formação, lhes atribui poderes, fornece armas, define horários de trabalho, supervisiona a atividade profissional e é responsável pela organização do serviço.
+Uma organização policial não se limita a recrutar pessoas fardadas. É uma entidade empregadora que seleciona profissionais, lhes dá formação, lhes confere autoridade, lhes distribui armamento, define horários de trabalho, fiscaliza o desempenho profissional e é responsável pela organização do serviço.
 
-A formação não deve terminar quando um agente conclui a academia.
+A formação não deve terminar com a conclusão da academia. Uma pessoa pode adquirir os conhecimentos e as competências necessários no início da carreira, mas isso não significa que manterá um nível adequado de prontidão profissional ao longo dos anos seguintes. São necessários formação contínua, exercícios práticos, análise de situações complexas, verificação de competências e avaliação de decisões.
 
-Uma pessoa pode adquirir os conhecimentos e as competências necessárias no início da carreira, mas isso não significa que mantenha o nível adequado de preparação profissional ao longo dos anos seguintes.
+É particularmente importante formar os agentes não apenas para agir, mas também para parar a tempo, verificar a informação, questionar a sua própria primeira impressão e evitar o uso injustificado da força.
 
-São necessários formação regular, exercícios práticos, análise de situações complexas, avaliação de competências e análise da tomada de decisões.
+### Confiança profissional e a sensação de infalibilidade
 
-É particularmente importante ensinar os agentes policiais não apenas a agir, mas também a reconhecer quando devem parar, verificar a informação, questionar a primeira impressão e evitar o uso injustificado da força.
+Um agente policial detém uma autoridade que um cidadão comum não tem. A farda, a arma de serviço, a formação e o direito de exigir o cumprimento de ordens legítimas criam um estatuto distinto. Contudo, a confiança profissional não se deve transformar numa sensação de infalibilidade pessoal.
 
-#### Confiança profissional e sentimento de infalibilidade
+Um agente deve ser capaz de testar as suas próprias suposições. Tem de compreender que pode errar, avaliar mal uma situação ou não dispor de informação suficiente. Por isso, a formação deve incluir a análise de casos reais, gravações de vídeo, cenários complexos e soluções alternativas. É importante analisar não apenas os erros, mas também as decisões acertadas que permitiram evitar o uso da força.
 
-Os agentes policiais dispõem de poderes que os cidadãos comuns não possuem. O uniforme, a arma de serviço, a formação e a autoridade para exigir o cumprimento de ordens legítimas colocam-nos numa posição de responsabilidade especial.
+### Horário de trabalho e a transição para a vida privada
 
-Mas a confiança profissional não deve transformar-se num sentimento pessoal de infalibilidade.
+No dia da tragédia, Guyger tinha trabalhado aproximadamente 13 horas e 46 minutos. Este facto não prova que o cansaço tenha causado os disparos. No entanto, levanta outra questão fundamental: de que forma a organização tem em conta as jornadas de trabalho prolongadas e o seu eventual impacto na pessoa após o fim do turno?
 
-Um agente policial deve saber questionar as suas próprias suposições. Tem de compreender que pode cometer erros, avaliar mal uma situação ou não dispor de informação suficiente.
+Guyger já não estava a cumprir uma missão de serviço. Regressava à vida privada, mas permanecia fardada e com a arma de serviço. Não deveria a organização considerar o quão vital é uma fronteira clara entre o papel profissional e o papel privado? Como garante o descanso dos trabalhadores, controla o trabalho suplementar e impede que o modo de atuação em serviço se prolongue para o quotidiano?
 
-É por isso que a formação deve incluir a análise de casos reais, gravações de vídeo, situações complexas e decisões alternativas.
+Não se trata de ilibar o trabalhador da sua responsabilidade. Trata-se das obrigações de uma entidade empregadora que organiza o trabalho de pessoas dotadas de autoridade pública e acesso a armas letais.
 
-É importante analisar não apenas os erros, mas também as ações corretas que permitiram evitar o uso da força.
+### Preparação física, de tiro e psicológica
 
-#### Horário de trabalho e preparação profissional
+A preparação de um agente policial não pode limitar-se ao conhecimento das leis. Exige um trabalho contínuo sobre a condição física, o autocontrolo e o manuseamento de armas — e a entidade empregadora deve assumir a responsabilidade de o assegurar.
 
-No dia da tragédia, Guyger tinha trabalhado aproximadamente 13 horas e 46 minutos.
+Propomos estabelecer elementos concretos desta preparação como parte obrigatória do horário de trabalho remunerado:
 
-Este facto não demonstra que o cansaço tenha causado os disparos. Mas levanta uma questão importante: de que forma uma organização tem em conta a condição dos seus trabalhadores após um turno prolongado, incluindo a transição entre a função profissional e a vida privada?
+- **Prática regular de tiro:** treino em carreira de tiro ou polígono pelo menos uma vez por semana. O trabalho constante com a arma em condições controladas alivia a tensão interna associada ao seu porte e mantém um controlo calmo e automatizado sobre as ações, em vez de uma reação impulsiva em momentos de stress.
+    
+- **Atividade física dinâmica:** em vez da corrida exaustiva de longa distância, deve apostar-se em desportos coletivos ou de raquete e na natação — como futebol, ténis de mesa ou piscina. As atividades lúdicas e de jogo treinam a rapidez na mudança de foco de atenção e na tomada de decisões, enquanto a natação ajuda a libertar a tensão muscular e nervosa acumulada sem esgotar o organismo.
+    
+- **Estudo da motivação e do esgotamento (_burnout_):** análise sistemática do que motiva os profissionais a permanecer na carreira e do que provoca fadiga crónica e perda de concentração ao longo do percurso profissional.
+    
 
-Os horários de trabalho, as horas extraordinárias, os períodos de descanso entre turnos e a condição geral dos trabalhadores devem fazer parte do sistema de segurança.
+### Relações entre colegas
 
-A entidade empregadora não deve avaliar apenas o número de horas trabalhadas. Deve também considerar de que forma as condições de trabalho afetam a vida quotidiana de uma pessoa e a sua capacidade de recuperar após um trabalho que envolve responsabilidade pela vida de outras pessoas.
+As relações pessoais entre trabalhadores podem influenciar a dinâmica da equipa, as decisões profissionais e a independência durante o cumprimento das funções de serviço. No caso de Guyger, vieram a público as suas relações pessoais com um colega casado, Martin Rivera.
 
-#### Preparação física e psicológica
+Não afirmamos que essa relação tenha sido a causa da tragédia. Contudo, fornece fundamento para estabelecer regras claras sobre a gestão de relações pessoais no serviço. Propomos uma regra objetiva: os profissionais que mantenham uma relação amorosa não devem trabalhar no mesmo turno nem integrar a mesma patrulha operacional. Após o término dessa relação, também não devem voltar a trabalhar em conjunto na mesma unidade operacional.
 
-A preparação de um agente policial não pode limitar-se ao conhecimento da lei e à capacidade de utilizar uma arma.
+Não se trata de proibir relações pessoais. É uma medida de salvaguarda para proteger a independência funcional, evitar conflitos de interesses e impedir que circunstâncias pessoais interfiram no cumprimento dos deveres profissionais.
 
-É necessário trabalhar continuamente a condição física, a resistência psicológica, o autocontrolo e a capacidade de agir em situações de tensão.
+### O armamento e o encerramento do papel profissional
 
-Propomos que a atividade física regular, o treino prático com armas de fogo, os exercícios de simulação de situações e o apoio psicológico sejam considerados componentes da preparação profissional.
+Uma questão distinta é o porte da arma de serviço após o fim do turno de trabalho. Um cirurgião não anda pela cidade com um bisturi depois do trabalho. Os instrumentos da sua profissão permanecem onde são necessários para o desempenho das funções. A presença constante de uma arma junto ao corpo mantém a mente em estado de antecipação de ameaça, impedindo a pessoa de sair psicologicamente do seu papel profissional.
 
-É igualmente importante estudar porque é que as pessoas escolhem a carreira policial, o que as motiva a permanecer na profissão e o que provoca insatisfação, cansaço e esgotamento profissional.
+Propomos instaurar uma separação clara entre o papel profissional e a vida privada:
 
-Estes estudos não devem ser pontuais. O desenvolvimento profissional de uma pessoa prolonga-se ao longo de toda a carreira.
+- após o fim do turno, o agente veste obrigatoriamente roupa civil nas instalações da polícia;  
+- a arma de serviço é entregue e guardada num cofre devidamente equipado no local de trabalho antes da saída da esquadra;  
+- o porte da arma de serviço fora do horário laboral apenas é permitido em casos de serviço claramente definidos e sujeitos a controlo rigoroso.  
 
-#### Relações entre colegas
+Não está em causa que o agente deixe de ser um cidadão responsável após o fim do turno. Trata-se de garantir que a autoridade profissional, a farda e a arma não se tornem uma extensão automática da vida privada.
 
-As relações pessoais entre trabalhadores podem influenciar a dinâmica das equipas, as decisões profissionais e a independência no desempenho de funções de serviço.
+### Fiscalização independente e monitorização do bem-estar
 
-No caso de Guyger, também foram referidas as suas relações pessoais com um colega, Martin Rivera, que era casado.
+Uma organização policial não deve apenas exigir disciplina, mas também avaliar com que eficácia cumpre as suas próprias obrigações relativas à prontidão dos seus profissionais. São indispensáveis avaliações independentes, análise regular dos riscos profissionais, acesso a apoio psicológico após incidentes críticos e verificação da qualidade da formação.
 
-Não afirmamos que essa relação tenha causado a tragédia. Mas constitui motivo para questionar a forma como as relações pessoais dentro do serviço policial devem ser geridas.
+A avaliação psicológica deve ser um procedimento regular ao longo de toda a carreira policial, e não uma mera formalidade no momento da admissão. Propomos a utilização do polígrafo pelo menos uma vez por ano ou com maior frequência — não como instrumento de investigação para detetar infrações, mas como forma de acompanhar alterações no estado interno do agente. A realização do polígrafo com base num conjunto de perguntas simples e de referência, aliada a testes psicológicos, deve ser uma experiência habitual e tranquila para os agentes. O principal valor desta abordagem reside na acumulação de dados ao longo do tempo, permitindo detetar precocemente sinais de esgotamento oculto, aumento da ansiedade ou alterações na reação emocional muito antes de ocorrer uma situação crítica.
 
-Uma organização deve dispor de regras claras para as situações em que os vínculos pessoais possam influenciar a atividade profissional, as relações hierárquicas, a distribuição de tarefas ou a objetividade das decisões.
-
-#### Armas e fim da função profissional
-
-Uma questão específica é o porte de uma arma de serviço depois do fim do turno de trabalho.
-
-A arma de fogo policial é um instrumento destinado ao exercício de funções profissionais. Não deve acompanhar automaticamente uma pessoa em todas as áreas da sua vida privada.
-
-Propomos que seja considerada uma separação clara entre a função profissional e a vida privada:
-
-- depois de terminar o turno, o trabalhador deve deixar de usar o uniforme de serviço;  
-- a arma de serviço deve ficar guardada num cofre adequado e seguro no local de trabalho;  
-- o porte da arma de serviço fora do horário de trabalho só deve ser permitido em circunstâncias profissionais especificamente definidas;  
-- as regras relativas a estas exceções devem ser claras e sujeitas a controlo.  
-
-Isto não significa que um agente policial deixe de ser um cidadão responsável depois de terminar o turno. O objetivo é garantir que os poderes oficiais e a arma de serviço não se transformem numa extensão automática da vida privada.
-
-#### Fiscalização independente e bem-estar profissional
-
-Uma organização policial não deve limitar-se a exigir disciplina; deve também avaliar até que ponto cumpre eficazmente as suas próprias responsabilidades.
-
-São necessárias avaliações independentes, análises regulares dos riscos profissionais, acesso a apoio psicológico após incidentes críticos e avaliação da qualidade da formação.
-
-A avaliação psicológica deve fazer parte regular da vida profissional de um agente policial, e não ser um procedimento realizado apenas no momento do recrutamento. Propomos a utilização do polígrafo como instrumento complementar de avaliação, em conjunto com testes psicológicos, entrevistas e outros métodos de avaliação. A sua utilização deve ser habitual e independente de quaisquer relações pessoais entre o trabalhador e o examinador. É importante não limitar o processo a um resultado isolado, mas acumular e analisar informação ao longo do tempo, de modo a compreender melhor as mudanças na condição profissional, no comportamento e na motivação dos trabalhadores.
-
-Uma organização policial deve ser mais do que uma entidade empregadora que exige a execução de tarefas. Deve ser um sistema que trabalha continuamente para melhorar a qualidade da sua própria atividade.
-
+Uma organização policial tem de ser mais do que uma entidade empregadora que exige o cumprimento de tarefas; tem de ser um sistema que trabalha continuamente na qualidade da sua própria atuação.
 #### Questões dirigidas à organização policial
 
 Para compreender se uma organização policial cumpre eficazmente as suas responsabilidades, não basta saber que os seus trabalhadores frequentam formação e realizam exames. É necessário investigar de que forma a organização mantém a preparação profissional de cada pessoa ao longo de toda a carreira.

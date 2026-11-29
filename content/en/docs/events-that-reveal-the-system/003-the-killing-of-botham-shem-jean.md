@@ -250,85 +250,66 @@ In this case, we see two systems with different responsibilities.
 
 ### System No. 1. The Police Organization
 
-A police organization is more than a group of people in uniform. It is an employer that recruits personnel, trains them, grants them authority, issues weapons, determines work schedules, oversees professional conduct and is responsible for organizing police service.
+A police organization is not limited to hiring people in uniform. It is an employer that selects personnel, trains them, grants them authority, issues weapons, sets work schedules, monitors professional performance, and is responsible for the organization of service.
 
-Training should not end when an officer graduates from the academy.
+Training should not end upon graduation from the academy. A person may acquire the necessary knowledge and skills at the beginning of their career, but this does not mean they will maintain an adequate level of professional readiness over the following years. Regular training, practical exercises, analysis of complex situations, skill checks, and decision evaluations are required.
 
-A person may acquire the necessary knowledge and skills at the beginning of their career, but this does not mean they will maintain an appropriate level of professional readiness over the following years.
+It is particularly important to train officers not only to act, but also to pause in time, verify information, question their own first impressions, and avoid the unwarranted use of force.
 
-Regular training, practical exercises, analysis of difficult situations, skills assessments and evaluation of decision-making are necessary.
+### Professional Confidence and the Sense of Infallibility
 
-It is particularly important to train police officers not only to act, but also to recognize when to pause, verify information, question their first impressions and avoid unjustified use of force.
+A police officer holds authority that an ordinary citizen does not. The uniform, service weapon, training, and the right to demand compliance with lawful orders create a distinct status. However, professional confidence must not turn into a sense of personal infallibility.
 
-#### Professional confidence and the sense of being infallible
+An officer must be able to test their own assumptions. They need to recognize that they can make mistakes, misjudge a situation, or lack sufficient information. For this reason, training should include reviewing real cases, video recordings, complex scenarios, and alternative courses of action. It is important to analyze not only errors, but also sound decisions that helped avoid the use of force.
 
-Police officers have powers that ordinary citizens do not possess. The uniform, service weapon, training and authority to require compliance with lawful orders place them in a position of particular responsibility.
+### Working Hours and the Transition to Private Life
 
-But professional confidence must not turn into a personal sense of infallibility.
+On the day of the tragedy, Guyger had worked approximately 13 hours and 46 minutes. This fact does not prove that fatigue caused the shooting. However, it raises another critical question: how does the organization account for prolonged work shifts and their potential impact on a person after they go off duty?
 
-Police officers must be able to question their own assumptions. They need to understand that they can make mistakes, misjudge a situation or lack sufficient information.
+Guyger was no longer performing an official assignment. She was returning to private life, yet she remained in uniform and carried her service weapon. Should an organization consider how vital a clear boundary between official and private roles is? How does it ensure employee rest, regulate overtime, and prevent an active-duty mindset from spilling over into everyday life?
 
-That is why training should include the analysis of real cases, video footage, difficult situations and alternative decisions.
+This is not about absolving the employee of responsibility. It is about the obligations of an employer that manages personnel armed with state authority and lethal weapons.
 
-It is important to examine not only mistakes, but also correct actions that helped prevent the use of force.
+### Physical, Firearms, and Psychological Preparedness
 
-#### Working hours and professional readiness
+Police preparedness cannot be limited to knowing the law. It requires ongoing work on physical fitness, self-control, and weapons handling—and the employer must take responsibility for providing it.
 
-On the day of the tragedy, Guyger had worked approximately 13 hours and 46 minutes.
+We propose establishing specific elements of this training as a mandatory part of paid working hours:
 
-This fact does not prove that fatigue caused the shooting. But it raises an important question: how does an organization account for an employee’s condition after a prolonged shift, including the transition from professional duties back to private life?
+- **Regular firearms practice:** training at a shooting range at least once a week. Consistent work with a firearm in controlled conditions relieves the internal tension associated with carrying it and maintains calm, automated control over actions rather than an impulsive reaction in moments of stress.
+    
+- **Dynamic physical activity:** instead of exhausting long-distance running, the focus should be on team or racket sports and swimming—such as soccer, table tennis, or lap swimming. Game-based activities train rapid attention-shifting and decision-making, while swimming helps release accumulated muscular and nervous tension without depleting the body.
+    
+- **Monitoring motivation and burnout:** systematic research into what motivates officers to remain in the profession and what causes chronic fatigue and loss of focus throughout their careers.
+    
 
-Work schedules, overtime, rest periods between shifts and employees’ overall condition should all be part of the safety system.
+### Relationships Between Coworkers
 
-An employer should not assess only the number of hours worked. It should also consider how working conditions affect a person’s everyday life and ability to recover after work that involves responsibility for other people's lives.
+Personal relationships between employees can affect team dynamics, professional judgment, and independence while performing official duties. In Guyger’s case, her personal relationship with a married colleague, Martin Rivera, came to light.
 
-#### Physical and psychological preparation
+We do not claim that this relationship caused the tragedy. However, it provides grounds to establish clear rules for managing personal relationships within the department. We propose a straightforward rule: employees involved in a romantic relationship should not work the same shift or be assigned to the same operational partner unit. Once such a relationship ends, they should likewise not be reassigned as operational partners.
 
-Police training cannot be limited to knowledge of the law and the ability to use a weapon.
+This is not a ban on personal relationships. It is a safeguard to protect operational independence, prevent conflicts of interest, and ensure that personal circumstances do not interfere with professional duties.
 
-It requires continuous work on physical fitness, psychological resilience, self-control and the ability to act under pressure.
+### Weapons and Stepping Out of the Official Role
 
-We propose treating regular physical activity, practical firearms training, scenario-based exercises and psychological support as components of professional readiness.
+A separate issue is carrying a service weapon after a shift ends. A surgeon does not walk around the city with a scalpel after work. The tools of their profession remain where they are needed for official duties. The constant presence of a weapon on one's person keeps the mind in a state of threat anticipation, preventing a person from psychologically stepping out of their official role.
 
-It is also important to study why people choose a career in policing, what motivates them to remain in the profession, and what causes dissatisfaction, fatigue and professional burnout.
+We propose establishing a clear separation between official and private roles:
 
-These studies should not be one-off exercises. A person's professional development continues throughout their career.
+- after completing a shift, the officer must change into civilian clothes inside the police facility;  
+- the service weapon must be stored in a properly equipped locker at the workplace before leaving the station;  
+- carrying a service weapon off-duty should be permitted only in clearly defined, strictly regulated official circumstances.  
 
-#### Relationships between colleagues
+This does not mean an officer ceases to be a responsible citizen after their shift ends. It means that official authority, uniforms, and weapons should not automatically carry over into private life.
 
-Personal relationships between employees can affect team dynamics, professional decisions and independence when carrying out official duties.
+### Independent Oversight and Well-Being Monitoring
 
-In the Guyger case, her personal relationship with a colleague, Martin Rivera, who was married, also came to light.
+A police organization must not only demand discipline, but also audit how effectively it fulfills its own responsibilities toward staff readiness. Independent evaluations, regular assessments of occupational risks, access to psychological support after critical incidents, and reviews of training quality are essential.
 
-We are not claiming that this relationship caused the tragedy. But it provides grounds for asking how personal relationships within the police service should be managed.
+Psychological evaluation should be a routine part of policing throughout an officer's career, not a one-time formality at hiring. We propose using the polygraph at least once a year or more frequently—not as an investigative tool to uncover misconduct, but as a way to track shifts in an officer's internal state. Taking a polygraph with a set of simple, baseline questions alongside psychological testing should be a routine, low-stress experience for officers. The primary value of this approach lies in accumulating longitudinal data, making it possible to detect hidden burnout, rising anxiety, or changes in emotional reactivity well before a critical incident occurs.
 
-An organization should have clear rules for situations in which personal connections may affect professional activities, lines of authority, the allocation of duties or the objectivity of decisions.
-
-#### Weapons and the end of the professional role
-
-A separate issue is the carrying of a service weapon after the end of a working shift.
-
-A police firearm is a tool for carrying out professional duties. It should not automatically accompany a person into every area of private life.
-
-We propose considering a clear separation between professional and private roles:
-
-- after completing a shift, an employee changes out of their service uniform;  
-- the service weapon is stored in a properly equipped secure safe at the workplace;  
-- carrying a service weapon outside working hours is permitted only in specifically defined work-related circumstances;  
-- the rules governing such exceptions must be clear and subject to oversight.  
-
-This does not mean that a police officer stops being a responsible citizen after the end of a shift. The point is to ensure that official authority and a service weapon do not become an automatic extension of private life.
-
-#### Independent oversight and professional well-being
-
-A police organization should not only demand discipline; it should also assess how effectively it fulfils its own responsibilities.
-
-Independent assessment, regular analysis of professional risks, access to psychological support after critical incidents and evaluation of training quality are necessary.
-
-Psychological assessment should be a regular part of an officer’s professional life, not a procedure carried out only at the point of recruitment. We propose using the polygraph as an additional assessment tool alongside psychological tests, interviews and other evaluation methods. Its use should be routine and independent of any personal relationship between the employee and the examiner. It is important not to limit the process to an isolated result, but to accumulate and analyse information over time in order to better understand changes in employees’ professional condition, behaviour and motivation.
-
-A police organization should be more than an employer that demands the completion of tasks. It should be a system that continuously works to improve the quality of its own performance.
-
+A police organization must be more than an employer demanding compliance; it must be a system that continuously works to improve the quality of its own operations.
 #### Questions for the police organization
 
 To understand how effectively a police organization fulfils its responsibilities, it is not enough to know that its employees attend training and pass examinations. We need to examine how the organization maintains an individual's professional readiness throughout their career.

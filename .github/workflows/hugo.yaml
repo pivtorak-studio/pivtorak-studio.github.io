@@ -32,7 +32,7 @@ jobs:
       - name: Install Dart Sass
         run: |
           sudo snap install dart-sass
-          sass --embedded --version
+          dart-sass --version
 
       - name: Build with Hugo
         run: hugo --themesDir themes

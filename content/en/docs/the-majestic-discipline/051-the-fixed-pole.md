@@ -141,7 +141,9 @@ search: indexed
 
 ![_The Fixed Pole | The Majestic Discipline. AP | Pivtorak.Studio. 30.11.2026_ © Anna Pivtorak (Kostyuk)](/images/the-majestic-discipline-051-the-fixed-pole.webp)
 
-The natural world is in constant motion: seasons change, celestial bodies follow their paths, and living systems adapt to shifting conditions. Yet every meaningful movement requires a point of reference, and the scarab standing motionless on a stone summit becomes a symbol of this principle: an inner axis that remains steady while everything around it continues to change.
+The natural world is in constant motion: seasons change, celestial bodies follow their paths, and living systems adapt to shifting conditions.   
+
+Yet every meaningful movement requires a point of reference, and the scarab standing still on a stone summit becomes a symbol of this principle: an inner axis that remains steady while everything around it changes, reminding us that true balance does not depend on a motionless world, but on the clarity of the ground we hold within ourselves, allowing us to meet new circumstances without losing our integrity or chosen direction, even in uncertain times.
 
 ## The Symbol
 

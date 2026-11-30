@@ -141,7 +141,9 @@ search: indexed
 
 ![_O Polo Imóvel | A Disciplina Majestosa. AP | Pivtorak.Studio. 30.11.2026_ © Anna Pivtorak (Kostyuk)](/images/the-majestic-discipline-051-the-fixed-pole.webp)
 
-O mundo natural encontra-se em constante movimento: as estações mudam, os corpos celestes seguem as suas trajectórias e os sistemas vivos adaptam-se às condições em transformação. No entanto, todo o movimento significativo precisa de um ponto de referência, e o escaravelho imóvel no cimo de uma pedra torna-se o símbolo deste princípio: um eixo interior que permanece estável enquanto tudo à sua volta continua a mudar.
+O mundo natural está em constante movimento: as estações mudam, os corpos celestes seguem as suas trajectórias e os sistemas vivos adaptam-se a condições em transformação. 
+
+No entanto, todo o movimento significativo exige um ponto de referência, e o escaravelho imóvel no cimo de um monólito de pedra torna-se o símbolo deste princípio: um eixo interior que permanece estável enquanto tudo à sua volta muda, lembrando-nos de que o verdadeiro equilíbrio não depende de um mundo imóvel, mas da clareza do apoio interior, que nos permite enfrentar novas circunstâncias sem perder a integridade nem o rumo escolhido.
 
 ## O Símbolo
 

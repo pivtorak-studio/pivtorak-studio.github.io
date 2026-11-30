@@ -374,6 +374,70 @@ The court proceedings are still ongoing. The final legal assessment of the incid
 
 **The event reveals where the system encountered its own limits. The task of this research is to establish how those limits can be changed so that, next time, danger is detected earlier and responsibility is not lost between systems.**
 
+## Procedural Model: Criminal Resolution Without Incarceration and Termination of Stay in the United States
+
+This model outlines a possible sequence of interaction between the New York State criminal justice system and the U.S. federal immigration system. Its objective is to examine whether, within the framework of existing law, two distinct outcomes can be achieved: a criminal resolution without actual incarceration or community service, and the lawful termination of the individuals' stay in the United States.
+
+Criminal proceedings must establish accountability for proven offenses and determine a proportionate sentence. Separately, immigration proceedings must determine whether lawful grounds exist for removal or voluntary departure.
+
+### Step 1. Plea Bargain and Determination of Criminal Classification
+
+- **Negotiating Parties:** The Manhattan District Attorney's Office and the defense may negotiate a Plea Agreement. The final decision regarding its acceptance and sentencing rests with the court.
+    
+- **Determination of Classification (CIMT Filter):** To assess potential immigration consequences, it is necessary to establish whether the specific offense meets the federal definition of a Crime Involving Moral Turpitude (CIMT) under INA § 237(a)(2)(A)(i). For this ground of deportability to apply, three conditions must be met: the existence of a _conviction_ within the meaning of INA § 101(a)(48)(A); commission of the offense within five years after the legally defined date of _admission_ to the United States; and a statutorily prescribed maximum sentence of imprisonment for one year or longer.
+    
+- **Nuance of State Law Classification:** _Burglary in the Third Degree_ under NY Penal Law § 140.20, which carries a maximum statutory sentence of up to seven years of imprisonment, is examined as one possible offense for review. However, the mere classification of an offense as a felony and the inclusion of intent to commit another crime within its elements do not automatically render it a CIMT. Whether a specific statute meets the federal definition is determined by its legal elements and applicable case law; therefore, § 140.20 cannot be presumed to be a guaranteed ground for removal as a CIMT without further analysis.
+    
+- **Agreement on Non-Custodial Sentencing:** The parties may negotiate a sentence that avoids actual incarceration and community service, provided this is permitted by law and consistent with the circumstances of the case. Possible mechanisms include _Unconditional Discharge_ (NY Penal Law § 65.20), _Conditional Discharge_ (NY Penal Law § 65.05), as well as a fine and mandatory surcharges. Because these dispositions carry different legal consequences, it is necessary to separately verify whether a punishment, penalty, or restraint on liberty was imposed within the meaning of INA § 101(a)(48)(A)—the label of the court disposition alone is insufficient.
+    
+### Step 2. Sentencing by the New York State Criminal Court
+
+- **Establishment of a Conviction:** The court reviews the plea agreement, verifies the voluntariness and factual basis of the plea, and enters a judgment. For federal immigration purposes, the existence of a _conviction_ is governed by INA § 101(a)(48)(A), rather than solely by how the disposition is classified under state law.
+    
+- **Imposition of Sentence:** If deemed appropriate by the court, it may impose an _Unconditional Discharge_ under § 65.20 or a _Conditional Discharge_ under § 65.05. These dispositions do not entail actual incarceration or community service (any conditions or restrictions, if imposed, are determined by the court).
+    
+- **Transmission of Court Records:** Following sentencing, the disposition is recorded in court and law enforcement databases in accordance with standard procedures and becomes accessible to federal agencies through established data-sharing mechanisms. However, the transmission of information does not automatically initiate immigration proceedings; DHS/ICE must independently verify the existence of statutory grounds for further action.
+    
+### Step 3. Verification of Grounds and Initiation of Federal Removal Proceedings
+
+- **Verification of Immigration Status:** DHS/ICE establishes the immigration status of each individual separately, including visa category, date of last _admission_ to the United States, authorized period of stay per Form I-94, compliance with status conditions, and the presence of any other statutory grounds for removal.
+    
+- **Legal Review of Criminal Grounds:** Where a _conviction_ is established, DHS/ICE assesses whether the specific offense satisfies the criteria for a CIMT or another ground of deportability under INA § 237. The mere fact of an arrest, criminal charge, or criminal database entry does not substitute for this legal evaluation.
+    
+- **Issuance of a Notice to Appear:** If DHS determines that lawful grounds for removal exist, the authorized agency may initiate proceedings by issuing and filing _Form I-862, Notice to Appear_ (NTA) with the immigration court, setting forth the factual allegations and legal grounds supporting removal.
+    
+- **Visa Revocation:** The U.S. Department of State holds separate authority to revoke visas pursuant to INA § 221(i). Such revocation is not an automatic consequence of serving an NTA and is distinct from the termination of authorized stay within the United States: a visa document, immigration status, and authorized period of stay are separate legal concepts.
+    
+### Step 4. Voluntary Departure or Conclusion of Removal Proceedings
+
+- **Application for Voluntary Departure:** Within removal proceedings, individuals may apply for _Voluntary Departure_ pursuant to INA § 240B. Depending on the stage of proceedings, this relief may be granted by DHS or by an Immigration Judge within the Executive Office for Immigration Review (EOIR).
+    
+- **Eligibility Criteria:** To be granted _Voluntary Departure_, applicants must demonstrate possession of valid travel documents, financial means to depart the United States at their own expense, compliance with physical presence and good moral character requirements (where applicable to the specific form of voluntary departure sought), and the absence of statutory bars.
+    
+- **Review of Aggravated Felony Restrictions:** For post-conclusion voluntary departure, a statutory bar applies to individuals convicted of an _aggravated felony_ (INA § 101(a)(43)). For certain categories of offenses, including burglary offenses, the term of imprisonment actually imposed (including any suspended sentence) may be determinative; accordingly, whether a specific _conviction_ falls within this category must be assessed separately.
+    
+- **Waiver of Other Forms of Relief:** Depending on the stage of proceedings, the law may require the withdrawal of applications for other forms of relief and a waiver of appeal. Such decisions must be voluntary and knowing, and potential eligibility for protection under the Convention Against Torture (CAT) and other U.S. non-refoulement obligations must be duly considered.
+    
+- **Deadlines and Confirmation of Departure:** Under INA § 240B(a), pre-conclusion voluntary departure may be authorized for a period of up to 120 days; post-conclusion voluntary departure is governed by a separate procedure with a period of up to 60 days and additional requirements, including the posting of a bond. Individuals arrange their own departure and complete required departure verification procedures confirming they have left the United States. If _Voluntary Departure_ is denied or its conditions are violated, the court proceeds with formal removal proceedings.
+    
+### Potential Outcomes of This Procedural Model
+
+- **Incarceration:** None, provided the court imposes an appropriate non-custodial discharge.
+    
+- **Community Service:** Not imposed, unless explicitly included by the court as a condition of the sentence.
+    
+- **Probation Supervision:** Not applicable in the case of an _Unconditional Discharge_; a _Conditional Discharge_ carries specific conditions set by the court.
+    
+- **Departure Costs:** Under _Voluntary Departure_, individuals arrange and fund their own departure.
+    
+- **Stay in the United States:** Terminates upon proper completion of immigration proceedings and actual departure.
+    
+- **Future Entry into the United States:** A _conviction_ for a CIMT may trigger a ground of _inadmissibility_ under INA § 212(a)(2)(A)(i)(I); the applicability of this ground, potential exceptions, and waiver eligibility are determined separately.
+    
+### Conclusion
+
+The proposed model involves two independent yet sequentially linked legal processes. The first is New York State criminal proceedings, in which the court establishes accountability and imposes a sentence without actual incarceration or community service. The second is federal immigration proceedings, in which competent authorities determine whether lawful grounds exist to terminate stay in the United States and consider eligibility for voluntary departure or removal. The essential condition of this model is not the substitution of one system for another, but the proper exercise by each system of its own distinct jurisdiction and procedures.
+
 ## P.S. 
 
 This research does not seek to determine the guilt of those involved in the incident in place of the court. Its subject is the systems operating around it: their capabilities, limitations, interactions and gaps. Establishing individual legal responsibility and examining the systemic conditions that made the event possible are different, but equally necessary, processes.

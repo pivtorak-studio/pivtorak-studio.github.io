@@ -374,6 +374,70 @@ O processo judicial ainda está em curso. A avaliação jurídica definitiva do 
 
 **O acontecimento revela os pontos em que o sistema encontrou os seus próprios limites. A tarefa desta investigação é determinar como esses limites podem ser alterados para que, da próxima vez, o perigo seja detetado mais cedo e a responsabilidade não se perca entre sistemas.**
 
+## Modelo Processual: Decisão Penal Sem Prisão Efetiva e Cessação da Permanência nos EUA
+
+Este modelo descreve uma possível sequência de interação entre o sistema de justiça penal do Estado de Nova Iorque e o sistema federal de imigração dos Estados Unidos. O seu objetivo é analisar se, no âmbito da legislação em vigor, é possível alcançar dois resultados distintos: uma decisão penal sem privação efetiva da liberdade nem trabalho comunitário, e a cessação legal da permanência dos indivíduos nos EUA.
+
+O processo penal deve apurar a responsabilidade pelas infrações provadas e determinar uma sanção proporcional. Separadamente, o processo de imigração deve verificar se existem fundamentos legais para o afastamento coercivo (_removal_) ou para a partida voluntária.
+  
+### Passo 1. Acordo Pré-Julgamento (_Plea Bargain_) e Determinação da Qualificação Jurídico-Penal
+
+- **Partes negociadoras:** O Gabinete do Procurador Distrital de Manhattan (_Manhattan District Attorney's Office_) e a defesa podem negociar um acordo de confissão de culpa (_Plea Agreement_). A decisão final quanto à sua aceitação e à determinação da pena cabe ao tribunal.
+    
+- **Determinação da qualificação (filtro CIMT):** Para avaliar eventuais consequências migratórias, é necessário apurar se a infração concreta preenche a definição federal de crime que envolve torpeza moral (_Crime Involving Moral Turpitude_ — CIMT), nos termos da secção INA § 237(a)(2)(A)(i). Para que este fundamento de expulsão seja aplicável, têm de estar reunidas três condições: a existência de uma condenação (_conviction_) na aceção da secção INA § 101(a)(48)(A); a prática da infração no prazo de cinco anos após a data juridicamente definida de admissão nos EUA (_admission_); e uma moldura penal máxima prevista na lei igual ou superior a um ano de prisão.
+    
+- **Nuance da qualificação ao abrigo da lei estadual:** O crime de _Burglary in the Third Degree_, previsto no NY Penal Law § 140.20, cuja pena máxima pode atingir sete anos de prisão, é analisado como uma das qualificações possíveis a verificar. Contudo, a mera classificação da infração como _felony_ e a inclusão da intenção de cometer outro crime nos seus elementos típicos não implicam o seu reconhecimento automático como CIMT. A correspondência de uma norma específica à definição federal é apurada com base nos seus elementos jurídicos e na jurisprudência aplicável; por conseguinte, o § 140.20 não pode ser considerado, sem análise adicional, um fundamento garantido de afastamento por CIMT.
+    
+- **Acordo sobre sanção não privativa da liberdade:** As partes podem negociar uma pena sem prisão efetiva nem trabalho comunitário, caso a lei o permita e tal se adeque às circunstâncias do caso. Entre os mecanismos possíveis contam-se a absolvição ou dispensa incondicional da pena (_Unconditional Discharge_, NY Penal Law § 65.20), a dispensa condicional (_Conditional Discharge_, NY Penal Law § 65.05), bem como a multa e as custas judiciais obrigatórias (_mandatory surcharges_). Uma vez que estas figuras produzem efeitos jurídicos distintos, para efeitos da definição federal de _conviction_ é necessário verificar separadamente se foi imposta uma punição, sanção ou restrição da liberdade na aceção da secção INA § 101(a)(48)(A) — a mera designação formal da decisão judicial não é suficiente.
+    
+### Passo 2. Prolação da Decisão pelo Tribunal Penal do Estado de Nova Iorque
+
+- **Verificação da _Conviction_:** O tribunal aprecia o acordo de confissão de culpa, verifica o caráter voluntário e a fundamentação jurídica da declaração e profere decisão. Para efeitos federais de imigração, a existência de uma _conviction_ é determinada nos termos da secção INA § 101(a)(48)(A), e não apenas pela qualificação da decisão na legislação estadual.
+    
+- **Aplicação da sanção:** Caso o considere adequado, o tribunal pode aplicar o regime de _Unconditional Discharge_ ao abrigo do § 65.20 ou de _Conditional Discharge_ ao abrigo do § 65.05. Estes mecanismos não implicam a aplicação automática de prisão efetiva nem de trabalho comunitário (eventuais condições ou restrições, a serem fixadas, são determinadas pelo tribunal).
+    
+- **Registo e transmissão dos documentos judiciais:** Após a prolação da decisão, os respetivos dados são registados nos sistemas dos tribunais e das autoridades policiais de acordo com os procedimentos em vigor, ficando acessíveis às entidades federais através dos mecanismos previstos de partilha de informação. Todavia, a transmissão dos dados não desencadeia automaticamente a abertura de um processo de imigração; o DHS/ICE deve verificar autonomamente a existência de fundamentos legais para atuar.
+    
+### Passo 3. Verificação de Fundamentos e Início do Processo Federal de Afastamento (_Removal Proceedings_)
+
+- **Verificação do estatuto migratório:** O DHS/ICE apura individualmente o estatuto migratório de cada interveniente, designadamente a categoria do visto, a data da última admissão nos EUA (_admission_), o período de permanência autorizado constante do registo I-94, o cumprimento das condições do respetivo estatuto e a existência de outros fundamentos legais de afastamento.
+    
+- **Análise jurídica dos fundamentos penais:** Caso se confirme uma _conviction_, o DHS/ICE verifica se o tipo legal de crime preenche os critérios de CIMT ou outro fundamento de expulsão previsto na secção INA § 237. O simples facto de ter ocorrido uma detenção, uma acusação ou um registo numa base de dados criminal não substitui esta avaliação jurídica.
+    
+- **Emissão da _Notice to Appear_:** Se o DHS confirmar a existência de fundamentos legais para o afastamento, a autoridade competente pode iniciar o processo mediante a emissão e apresentação junto do tribunal de imigração da notificação _Form I-862, Notice to Appear_ (NTA), na qual constam os factos e os fundamentos jurídicos que sustentam o pedido de afastamento.
+    
+- **Revogação do visto:** O Departamento de Estado dos EUA dispõe de competência autónoma para revogar vistos ao abrigo da secção INA § 221(i). Essa decisão não decorre automaticamente da entrega de uma NTA nem equivale à cessação da permanência autorizada em território norte-americano: o documento de visto, o estatuto migratório e a autorização de permanência constituem categorias jurídicas distintas.
+    
+### Passo 4. Partida Voluntária (_Voluntary Departure_) ou Conclusão do Processo de Afastamento
+
+- **Pedido de partida voluntária:** No âmbito do processo de imigração, os interessados podem requerer a _Voluntary Departure_ nos termos da secção INA § 240B. Consoante a fase processual, esta medida pode ser concedida pelo DHS ou por um juiz de imigração do _Executive Office for Immigration Review_ (EOIR).
+    
+- **Requisitos de concessão:** Para obter a _Voluntary Departure_, é necessário cumprir os critérios estabelecidos na lei, nomeadamente a posse de documentos de viagem válidos, capacidade financeira para adquirir os bilhetes e abandonar os EUA a expensas próprias, o cumprimento dos requisitos relativos ao tempo de permanência e à boa conduta moral (quando aplicáveis à modalidade de partida voluntária requerida), bem como a inexistência de impedimentos legais.
+    
+- **Verificação das restrições relativas a _Aggravated Felony_:** No caso da partida voluntária após a conclusão do processo (_post-conclusion voluntary departure_), a lei prevê restrições específicas, designadamente quanto a pessoas condenadas por _aggravated felony_ (INA § 101(a)(43)). Para determinadas categorias de crimes, incluindo infrações de _burglary_, pode ser determinante a duração da pena de prisão efetivamente aplicada, incluindo a pena suspensa; por isso, o enquadramento de uma _conviction_ concreta nesta categoria tem de ser verificado autonomamente.
+    
+- **Renúncia a outras formas de proteção:** Consoante a fase em que o pedido de partida voluntária é apresentado, a lei pode exigir a desistência de pedidos relativos a outras formas de proteção migratória e a renúncia ao recurso. Tais decisões têm de ser voluntárias, informadas e tomadas após aconselhamento jurídico independente, devendo ser devidamente ponderada a eventual proteção ao abrigo da Convenção contra a Tortura (_Convention Against Torture_ — CAT) e de outras obrigações dos EUA em matéria de não repulsão (_non-refoulement_).
+    
+- **Prazos e confirmação da saída:** Nos termos da secção INA § 240B(a), a partida voluntária antes da conclusão do processo pode ser autorizada por um prazo máximo de 120 dias; após a conclusão do processo, aplica-se um procedimento distinto com o prazo máximo de 60 dias e requisitos adicionais, incluindo a prestação de caução. Os interessados tratam por si próprios da viagem e cumprem os procedimentos exigidos para comprovar a saída efetiva do território dos EUA. Caso a _Voluntary Departure_ seja indeferida ou as suas condições sejam incumpridas, o tribunal prossegue com a apreciação do afastamento coercivo.
+    
+### Resultados Possíveis deste Modelo Processual
+
+- **Privação da liberdade:** Inexistente, caso o tribunal aplique uma modalidade adequada de dispensa ou suspensão sem prisão efetiva.
+    
+- **Trabalho comunitário:** Não aplicado, salvo se o tribunal o incluir expressamente nas condições da pena.
+    
+- **Acompanhamento em regime de prova (_probation_):** Não aplicável em caso de _Unconditional Discharge_; a _Conditional Discharge_ comporta condições específicas fixadas pelo tribunal.
+    
+- **Custos da viagem de saída:** Em caso de _Voluntary Departure_, os próprios interessados organizam e suportam as despesas da saída.
+    
+- **Permanência nos EUA:** Cessa após a devida conclusão do processo de imigração e a saída efetiva do país.
+    
+- **Entrada futura nos EUA:** Uma _conviction_ por CIMT pode constituir fundamento de inadmissibilidade (_inadmissibility_) ao abrigo da secção INA § 212(a)(2)(A)(i)(I); a aplicação deste fundamento, eventuais exceções e a possibilidade de obter uma dispensa (_waiver_) são apuradas separadamente.
+    
+### Conclusão
+
+O modelo proposto assenta em dois processos jurídicos autónomos, mas sequencialmente articulados. O primeiro é o processo penal do Estado de Nova Iorque, no qual o tribunal apura a responsabilidade e determina uma sanção sem prisão efetiva nem trabalho comunitário. O segundo é o processo federal de imigração, no qual as autoridades competentes verificam a existência de fundamentos legais para fazer cessar a permanência nos EUA e apreciam a possibilidade de partida voluntária ou de afastamento coercivo. A condição essencial deste modelo não reside na substituição de um sistema pelo outro, mas no exercício rigoroso, por cada um deles, das suas próprias competências e procedimentos.
+
 ## P.S. 
 
 Esta investigação não pretende determinar a culpa das pessoas envolvidas no incidente em substituição do tribunal. O seu objeto são os sistemas que funcionaram em torno do acontecimento: as suas capacidades, limitações, interações e lacunas. Determinar a responsabilidade jurídica individual e analisar as condições sistémicas que tornaram o acontecimento possível são processos distintos, mas igualmente necessários.

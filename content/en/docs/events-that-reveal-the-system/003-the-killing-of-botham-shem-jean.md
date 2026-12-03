@@ -456,3 +456,7 @@ Artistic sketch depicting the fatal encounter at the entrance to Botham Shem Jea
 
 _The Killing of Botham Shem Jean | Events That Reveal the System. AP | Pivtorak.Studio. 27.11.2026_    
 © Anna Pivtorak (Kostyuk)
+
+## Related Publication
+
+MemoryOn.net — [The Power of Forgiveness. The Murder of Botham Shem Jean](https://memoryon.net/pages/the-power-of-forgiveness-the-murder-of-botham-shem-jean?pageId=6b097dea554567000b70fec6)

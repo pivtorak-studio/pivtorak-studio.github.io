@@ -533,3 +533,7 @@ Amber Renee Guyger була визнана винною у вбивстві. С�
 
 _Убивство Ботама Шема Джина | Події, Що Розкривають Систему. AP | Pivtorak.Studio. 27.11.2026_    
 © Анна Півторак (Костюк)
+
+## Пов’язана публікація
+
+MemoryOn.net — [Сила прощення. Вбивство Botham Shem Jean](https://memoryon.net/uk/pages/sila-proshennya-vbivstvo-botham-shem-jean?pageId=6b097e86554567000b70ff45)

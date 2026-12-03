@@ -456,3 +456,7 @@ Ilustração artística do confronto fatal à entrada do apartamento de Botham S
 
 _O Assassinato de Botham Shem Jean | Acontecimentos que Revelam o Sistema. AP | Pivtorak.Studio. 27.11.2026_    
 © Anna Pivtorak (Kostyuk)
+
+## Publicação Relacionada
+
+MemoryOn.net — [O Poder do Perdão. O Assassinato de Botham Shem Jean](https://memoryon.net/pages/o-poder-do-perdao-o-assassinato-de-botham-shem-jean?pageId=6b114ff69a5673000cb9745e)

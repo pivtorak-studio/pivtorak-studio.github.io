@@ -197,7 +197,7 @@ We were not ready yet.
 
 ![_Emigration: Responsibility for the Future | Life Reconfigured. AP | Pivtorak.Studio. 15.11.2026_ © Anna Pivtorak (Kostyuk)](/images/essay-life-reconfigured-000-emigration-responsibility-for-the-future-01.webp)
 
-One day, my brother called from America. He told me that his Baptist friends were organising the evacuation of people to safer places.
+One day, my brother called. He told me that his Baptist friends were organising the evacuation of people to safer places.
 
 His wife and daughter had already left.
 

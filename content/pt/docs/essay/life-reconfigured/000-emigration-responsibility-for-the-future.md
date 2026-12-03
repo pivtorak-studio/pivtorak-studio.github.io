@@ -197,7 +197,7 @@ Ainda não estávamos preparados.
 
 ![_Emigração: A Responsabilidade pelo Futuro | Vida Reconfigurada. AP | Pivtorak.Studio. 15.11.2026_ © Anna Pivtorak (Kostyuk)](/images/essay-life-reconfigured-000-emigration-responsibility-for-the-future-01.webp)
 
-Um dia, o meu irmão telefonou-me da América. Disse-me que os seus amigos batistas estavam a organizar a evacuação de pessoas para locais mais seguros.
+Um dia, o meu irmão telefonou-me. Disse-me que os seus amigos batistas estavam a organizar a evacuação de pessoas para locais mais seguros.
 
 A mulher e a filha dele já tinham partido.
 

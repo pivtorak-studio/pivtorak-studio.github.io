@@ -163,7 +163,7 @@ Quando a chuva parou, regressámos ao nosso local de trabalho ao ar livre. Ainda
 
 Entre as plantas com que trabalhámos, havia uma que me despertou particular interesse. Na etiqueta que fotografei estava escrito _Rosmarinho prostratos_. Tratava-se de alecrim-rasteiro — _Salvia rosmarinus_, Prostratus Group.
 
-Durante o trabalho, a Fátima encontrou num dos vasos uma planta comprida, com ramos que se espalhavam, e exclamou, entusiasmada: «Que linda!».
+Durante o trabalho, a Manuela encontrou num dos vasos uma planta comprida, com ramos que se espalhavam, e exclamou, entusiasmada: «Que linda!».
 
 Agora, ao rever as fotografias, compreendo o seu entusiasmo.
 

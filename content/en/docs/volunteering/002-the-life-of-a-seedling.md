@@ -163,7 +163,7 @@ When the rain stopped, we returned to our previous outdoor workplace. There were
 
 Among the plants we worked with, one caught my attention in particular. The label I photographed read _Rosmarinho prostratos_. It referred to creeping rosemary — _Salvia rosmarinus_, Prostratus Group.
 
-During the work, Fátima found a long, spreading plant in one of the pots and exclaimed with delight: “Que linda!” (“How beautiful!”).
+During the work, Manuela found a long, spreading plant in one of the pots and exclaimed with delight: “Que linda!” (“How beautiful!”).
 
 Now, looking back at the photographs, I understand her enthusiasm.
 

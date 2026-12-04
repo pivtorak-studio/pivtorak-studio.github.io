@@ -371,7 +371,7 @@ Depois veio Espanha.
 
 Voltámos a ser acompanhados por funcionários dos caminhos de ferro, desta vez espanhóis. Ajudavam-nos nas estações, organizavam alojamento num hotel para passar a noite e forneciam-nos comida.
 
-Finalmente, podíamos tomar banho em condições confortáveis. E eu e as crianças demos banho aos cães às escondidas do meu marido. Usámos todo o champô que havia no quarto do hotel. Depois, limpámos tudo tão bem que ninguém poderia sequer imaginar que ali tinham estado quatro pessoas e dois cães — e que, ainda por cima, todos tinham tomado banho.
+Finalmente, podíamos tomar banho em condições confortáveis. E eu e as crianças demos banho aos cães às escondidas do meu marido. Usámos todo o champô que havia no quarto do hotel. Depois, limpámos tudo tão bem que ninguém poderia sequer imaginar que ali tinham estado cinco pessoas e dois cães — e que, ainda por cima, todos tinham tomado banho.
 
 Estávamos tão cansados que adormecemos quase imediatamente.
 

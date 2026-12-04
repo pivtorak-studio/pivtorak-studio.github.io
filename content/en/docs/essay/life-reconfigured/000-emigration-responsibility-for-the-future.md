@@ -372,7 +372,7 @@ Then came Spain.
 
 We were accompanied by railway staff again, this time from the Spanish railway service. They helped us at the stations, arranged an overnight hotel stay, and provided food.
 
-At last, we could wash in comfortable conditions. And the children and I secretly washed the dogs without telling my husband. We used up all the shampoo in the hotel room. Afterwards, we scrubbed the room so thoroughly that no one would ever guess that four people and two dogs had been there — and that all of us had even taken a wash.
+At last, we could wash in comfortable conditions. And the children and I secretly washed the dogs without telling my husband. We used up all the shampoo in the hotel room. Afterwards, we scrubbed the room so thoroughly that no one would ever guess that five people and two dogs had been there — and that all of us had even taken a wash.
 
 We were so exhausted that we all fell asleep almost immediately.
 

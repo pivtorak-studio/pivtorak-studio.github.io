@@ -138,7 +138,7 @@ Trabalhámos com luvas finas de borracha azul. À nossa frente estavam artigos q
 
 Cada um tinha de ser cuidadosamente inspecionado. Mesmo um pequeno risco ou um defeito visível podiam ser motivo para rejeição. Os artigos que não cumpriam os requisitos eram encaminhados para eliminação. Os que estavam limpos, intactos e em boas condições de funcionamento passavam à etapa seguinte.
 
-Todas as operações eram registadas na documentação. Nicolás, voluntário da Argentina, introduzia as informações nas categorias correspondentes, registando os resultados do nosso trabalho. 
+Todas as operações eram registadas na documentação. O voluntário Nicolás, da Argentina, introduzia as informações nas categorias correspondentes, registando os resultados do nosso trabalho. 
 
 Depois de verificados, os artigos eram colocados nas prateleiras, dentro das respetivas caixas. Aqui, tudo tinha o seu lugar: estantes, prateleiras, contentores e caixas estavam devidamente identificados. Assim, era possível encontrar o artigo pretendido sem longas buscas. Era um sistema de armazenamento bem organizado, com uma divisão clara por categorias e um registo da circulação dos artigos.
 

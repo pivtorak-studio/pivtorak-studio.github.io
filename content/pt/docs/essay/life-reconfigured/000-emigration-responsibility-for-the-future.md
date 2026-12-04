@@ -504,3 +504,5 @@ Três dos filhos mais novos da família junto à entrada do Parque Biológico de
 
 _Emigração: A Responsabilidade pelo Futuro | Vida Reconfigurada. AP | Pivtorak.Studio. 15.11.2026_    
 © Anna Pivtorak (Kostyuk)
+
+Leia também no MemoryOn.net: [Sete Dias na Estrada](https://memoryon.net/pages/sete-dias-na-estrada?pageId=6b11aeac03f33c000beee447)

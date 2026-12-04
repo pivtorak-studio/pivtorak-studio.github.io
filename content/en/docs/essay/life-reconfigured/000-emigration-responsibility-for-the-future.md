@@ -505,3 +505,5 @@ Three of the family's younger children standing at the entrance to Parque Bioló
 
 _Emigration: Responsibility for the Future | Life Reconfigured. AP | Pivtorak.Studio. 15.11.2026_  
 © Anna Pivtorak (Kostyuk)
+
+Read the companion story on MemoryOn.net: [Seven Days on the Road](https://memoryon.net/pages/seven-days-on-the-road?pageId=6b11ae589a5673000cb9935a)

@@ -138,7 +138,7 @@ We wore thin blue rubber gloves. In front of us were items donated to the social
 
 Each item had to be carefully inspected. Even a small scratch or noticeable defect could be grounds for rejection. Items that did not meet the requirements were sent for disposal. Those that were clean, intact and in working order moved on to the next stage.
 
-Every operation was recorded in the documentation. Nicolás, a volunteer from Argentina, entered the information into the appropriate categories, registering the results of our work. 
+Every operation was recorded in the documentation. A volunteer Nicolás, from Argentina, entered the information into the appropriate categories, registering the results of our work. 
 
 After inspection, the items were placed on shelves in their designated boxes. Everything had its place: the racks, shelves, containers and boxes were labelled. This made it possible to find a particular item without lengthy searching. It was a well-organised storage system, with clearly defined categories and records tracking the movement of goods.
 
@@ -150,7 +150,7 @@ Household electrical appliances received particularly careful attention. For exa
 
 After a while, we moved to the room where children's gifts were being prepared for festive distribution.
 
-There we found educational board games for children. Our task was to wrap them in gift paper. Although the games were new and had been purchased from a shop, each one was still inspected, and its contents and packaging were checked for completeness and integrity. A gift had to be ready to hand over, not merely look attractive. Katia, a volunteer from Brazil, was responsible for keeping records in our group, registering every gift that was prepared.
+There we found educational board games for children. Our task was to wrap them in gift paper. Although the games were new and had been purchased from a shop, each one was still inspected, and its contents and packaging were checked for completeness and integrity. A gift had to be ready to hand over, not merely look attractive. A volunteer Katia, from Brazil, was responsible for keeping records in our group, registering every gift that was prepared.
 
 Neither task was particularly difficult, but both required attention. Every inspection, every recorded item and every wrapped box carried a responsibility towards the person who would eventually receive it.
 

@@ -4,8 +4,8 @@ language: pt
 locale: pt-PT
 translation_of: 009-the-nest-and-the-flight
 translation_key: 009-the-nest-and-the-flight
-title: 009 O Ninho e o Voo
-seo_title: O Ninho e o Voo | Topografia Viva
+title: 009 O Ninho e O Voo
+seo_title: O Ninho e O Voo | Topografia Viva
 slug: 009-the-nest-and-the-flight
 description: Uma reflexão sobre as andorinhas, os ninhos, o sentimento de pertença e a liberdade de seguir caminho. A partir de um encontro de teatro em Esposende, a imagem do ninho torna-se uma forma de explorar os lugares que deixamos, os lares que criamos e os percursos que deles começam.
 summary: As andorinhas juntam-se, constroem os seus ninhos e levantam voo. Este nono encontro da Topografia Viva explora a relação entre os espaços partilhados e os percursos individuais, entre o regresso a casa e a aprendizagem de pertencer a um novo lugar.
@@ -13,9 +13,31 @@ event_date: 2026-12-03T21:00:00+00:00
 publication_date: 2026-12-03T21:00:00+00:00
 date: 2026-12-03T21:00:00+00:00
 lastmod: 2026-12-06T22:00:00+00:00
-tags: [andorinhas, ninhos, pertença, casa, migração, partida, regresso, comunidade, teatro, reflexão]
-keywords: [o ninho e o voo, andorinhas em Portugal, andorinhas de cerâmica portuguesas, simbolismo da andorinha, casa e sentimento de pertença, migração e regresso, teatro comunitário, Topografia Viva, agirE CLDS 5G]
-categories: [Topografia Viva, Ensaios Reflexivos, Teatro Comunitário]
+tags:
+  - andorinhas
+  - ninhos
+  - pertença
+  - casa
+  - migração
+  - partida
+  - regresso
+  - comunidade
+  - teatro
+  - reflexão
+keywords:
+  - o ninho e o voo
+  - andorinhas em Portugal
+  - andorinhas de cerâmica portuguesas
+  - simbolismo da andorinha
+  - casa e sentimento de pertença
+  - migração e regresso
+  - teatro comunitário
+  - Topografia Viva
+  - agirE CLDS 5G
+categories:
+  - Topografia Viva
+  - Ensaios Reflexivos
+  - Teatro Comunitário
 series: LivingTopography
 series_index: 9
 research_origin: Anna Pivtorak | Pivtorak.Studio
@@ -28,14 +50,18 @@ featured: true
 draft: false
 image: /images/living-topography-009-the-nest-and-the-flight.webp
 alt: Desenho realista a lápis, num caderno aberto, de uma andorinha a abandonar o ninho e a levantar voo, simbolizando a liberdade de partir para além dos lugares conhecidos, levando consigo a experiência do lar para um novo percurso.
-related: [/pt/docs/living-topography/, /pt/docs/timeline/, /pt/docs/the-movement-matrix/site-completion-matrix/]
-authors: [Anna Pivtorak]
+related:
+  - /pt/docs/living-topography/
+  - /pt/docs/timeline/
+  - /pt/docs/the-movement-matrix/site-completion-matrix/
+authors:
+  - Anna Pivtorak
 canonical: https://pivtorak.studio/pt/docs/living-topography/009-the-nest-and-the-flight/
 weight: 9
 image_credit: Anna Pivtorak | Pivtorak.Studio
 image_format: webp
-image_ratio: "1:1"
-robots: "index, follow"
+image_ratio: 1:1
+robots: index, follow
 toc: true
 completion: 100
 seo: true
@@ -125,7 +151,7 @@ search: indexed
 }
 </script>
 
-# O Ninho e o Voo | Topografia Viva
+# O Ninho e O Voo | Topografia Viva
 
 ![_Topografia Viva. O Ninho e o Voo. AP | Pivtorak.Studio. 03.12.2026_ © Anna Pivtorak (Kostyuk)](/images/living-topography-009-the-nest-and-the-flight.webp)
 
@@ -213,7 +239,7 @@ Uma imagem de um caderno aberto sobre uma secretária de madeira iluminada pelo 
 **Alt-text 2:**   
 Um desenho detalhado a lápis da fachada de uma casa tradicional portuguesa, com várias andorinhas decorativas dispostas à volta de uma janela. As andorinhas parecem suspensas no voo, simbolizando a ligação entre a casa, o sentimento de pertença e a liberdade de partir e regressar.
 
-_Topografia Viva. O Ninho e o Voo. AP | Pivtorak.Studio. 03.12.2026_    
+_Topografia Viva. O Ninho e O Voo. AP | Pivtorak.Studio. 03.12.2026_    
 © Anna Pivtorak (Kostyuk)
 
 *Nota sobre a dinamização*   

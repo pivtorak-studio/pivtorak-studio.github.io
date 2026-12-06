@@ -4,8 +4,8 @@ language: en
 locale: en-US
 translation_of: 009-the-nest-and-the-flight
 translation_key: 009-the-nest-and-the-flight
-title: 009 The Nest and the Flight
-seo_title: The Nest and the Flight | Living Topography
+title: 009 The Nest and The Flight
+seo_title: The Nest and The Flight | Living Topography
 slug: 009-the-nest-and-the-flight
 description: A reflection on swallows, nests, belonging and the freedom to move on. Through a theatre workshop in Esposende, the image of a nest becomes a way to explore the places we leave, the homes we create and the journeys that begin from them.
 summary: Swallows gather, build their nests and take flight. This ninth meeting of Living Topography explores the relationship between shared spaces and individual paths, between returning home and learning to belong somewhere new.
@@ -13,9 +13,31 @@ event_date: 2026-12-03T21:00:00+00:00
 publication_date: 2026-12-03T21:00:00+00:00
 date: 2026-12-03T21:00:00+00:00
 lastmod: 2026-12-06T22:00:00+00:00
-tags: [swallows, nests, belonging, home, migration, departure, return, community, theatre, reflection]
-keywords: [the nest and the flight, swallows in Portugal, Portuguese ceramic swallows, symbolism of the swallow, home and belonging, migration and return, community theatre, Living Topography, agirE CLDS 5G]
-categories: [Living Topography, Reflective Essays, Community Theatre]
+tags:
+  - swallows
+  - nests
+  - belonging
+  - home
+  - migration
+  - departure
+  - return
+  - community
+  - theatre
+  - reflection
+keywords:
+  - the nest and the flight
+  - swallows in Portugal
+  - Portuguese ceramic swallows
+  - symbolism of the swallow
+  - home and belonging
+  - migration and return
+  - community theatre
+  - Living Topography
+  - agirE CLDS 5G
+categories:
+  - Living Topography
+  - Reflective Essays
+  - Community Theatre
 series: LivingTopography
 series_index: 9
 research_origin: Anna Pivtorak | Pivtorak.Studio
@@ -28,14 +50,18 @@ featured: true
 draft: false
 image: /images/living-topography-009-the-nest-and-the-flight.webp
 alt: A realistic pencil drawing in an open sketchbook shows a swallow leaving its nest and taking flight, symbolising the freedom to move beyond familiar surroundings while carrying the experience of home into a new journey.
-related: [/en/docs/living-topography/, /en/docs/timeline/, /en/docs/the-movement-matrix/site-completion-matrix/]
-authors: [Anna Pivtorak]
+related:
+  - /en/docs/living-topography/
+  - /en/docs/timeline/
+  - /en/docs/the-movement-matrix/site-completion-matrix/
+authors:
+  - Anna Pivtorak
 canonical: https://pivtorak.studio/en/docs/living-topography/009-the-nest-and-the-flight/
 weight: 9
 image_credit: Anna Pivtorak | Pivtorak.Studio
 image_format: webp
-image_ratio: "1:1"
-robots: "index, follow"
+image_ratio: 1:1
+robots: index, follow
 toc: true
 completion: 100
 seo: true
@@ -125,7 +151,7 @@ search: indexed
 }
 </script>
 
-# The Nest and the Flight | Living Topography
+# The Nest and The Flight | Living Topography
 
 ![_The Nest and the Flight. The Pattern We Create Together. AP | Pivtorak.Studio. 03.12.2026_ © Anna Pivtorak (Kostyuk)](/images/living-topography-009-the-nest-and-the-flight.webp)
 
@@ -213,7 +239,7 @@ A still life of an open sketchbook on a sunlit wooden desk. A simple pencil draw
 **Alt-text 2:**   
 A detailed pencil sketch of a traditional Portuguese house façade, with several swallow ornaments arranged around a window. The swallows appear suspended in flight, symbolising the connection between home, belonging and the freedom to travel and return.
 
-_The Nest and the Flight. The Pattern We Create Together. AP | Pivtorak.Studio. 03.12.2026_    
+_The Nest and The Flight. The Pattern We Create Together. AP | Pivtorak.Studio. 03.12.2026_    
 © Anna Pivtorak (Kostyuk)
 
 *Facilitator's Note*   

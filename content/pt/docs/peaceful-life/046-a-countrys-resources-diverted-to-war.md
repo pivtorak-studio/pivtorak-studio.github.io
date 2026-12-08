@@ -209,12 +209,6 @@ Recursos de um país · Despesas de guerra · Estado agressor · Desvio de recur
 
 **Transição:** Quando este desvio é reconhecido, a questão passa a ser não apenas aquilo que a guerra consome, mas também quem é responsável por tornar esse consumo possível.
 
-## Distinção Importante
-
-Esta obra analisa a distribuição dos recursos por parte de um Estado que iniciou e continua a sustentar uma guerra de agressão. Não equipara a defesa legítima de um país atacado ao financiamento de uma guerra de agressão.
-
-Também não atribui culpa coletiva a todas as pessoas que vivem no Estado agressor. A responsabilidade depende das decisões, das ações, da autoridade e da participação efetiva. Quem dirige e sustenta a agressão, quem a apoia conscientemente, quem se lhe opõe e quem é coagido ou privado de uma escolha real não pode ser tratado como um grupo indiferenciado.
-
 ## Pensamento Final
 
 Os recursos de um país representam mais do que a sua capacidade económica. Representam as possibilidades disponíveis para as pessoas que nele vivem. Quando essas possibilidades ficam subordinadas a uma guerra iniciada pelo Estado, o próprio futuro passa a ser um dos bens consumidos.

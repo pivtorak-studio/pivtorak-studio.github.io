@@ -209,12 +209,6 @@ Country's resources · War expenditure · Aggressor state · Resource diversion 
 
 **Transition:** Once the transfer is recognised, the question becomes not only what the war consumes, but who is responsible for making that consumption possible.
 
-## Important Distinction
-
-This artwork examines the allocation of resources by a state that initiated and continues to sustain a war of aggression. It does not equate the legitimate defence of a country under attack with the financing of an aggressive war.
-
-Nor does it assign collective guilt to everyone living in the aggressor state. Responsibility belongs according to decisions, actions, authority and meaningful participation. Those who direct and sustain aggression, those who knowingly support it, those who oppose it, and those who are coerced or deprived of meaningful choice cannot be treated as one undifferentiated group.
-
 ## Final Thought
 
 The resources of a country represent more than its economic capacity. They represent the possibilities available to the people who live there. When those possibilities are subordinated to a war initiated by the state, the future itself becomes one of the things being spent.

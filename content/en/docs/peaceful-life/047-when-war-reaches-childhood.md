@@ -122,7 +122,7 @@ search: indexed
 
 # 🕊️ 🛝 🕯️ When War Reaches Childhood | Peaceful Life
 
-![_Peaceful Life. When War Reaches Childhoodr. AP | Pivtorak.Studio. 08.12.2026_ © Anna Pivtorak (Kostyuk)](/images/peaceful-life-047-when-war-reaches-childhood.webp)
+![_Peaceful Life. When War Reaches Childhood. AP | Pivtorak.Studio. 08.12.2026_ © Anna Pivtorak (Kostyuk)](/images/peaceful-life-047-when-war-reaches-childhood.webp)
 
 _Childhood must never become a casualty of war. Its destruction exposes the moral choices of those who wage it._
 

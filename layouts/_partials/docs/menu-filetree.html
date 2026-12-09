@@ -7,6 +7,10 @@
   {{ $currentPage := .CurrentPage }}
   {{ $isRoot := .IsRoot }}
   {{ $pages := where $section.Pages "Params.bookHidden" "ne" true }}
+  {{ $firstPage := index $pages 0 }}
+  {{ if and $firstPage (isset $firstPage.Params "series_index") }}
+    {{ $pages = sort $pages "Params.series_index" "desc" }}
+  {{ end }}
   {{ $toolsSlugs := slice "calculators" "converters" "templates" "seo-tricks" }}
   {{ $archiveSlugs := slice "timeline" "the-movement-matrix" }}
   {{ $identitySlugs := slice "pivtorak-studio" "anna-pivtorak-kostyuk-identity-and-evolution" "independent-researcher-manifesto" }}

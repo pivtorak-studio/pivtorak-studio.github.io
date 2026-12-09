@@ -568,3 +568,13 @@ The Series Map note should be treated as the reference document for the `series`
     
 - Лише після цього виконувати `git commit` і `git push`.
 
+
+## Ordering across the three navigation components
+
+All three article lists use the numeric `series_index` Front Matter value in descending order (highest number first):
+
+- `layouts/_partials/docs/menu-filetree.html` sorts children only when they have `series_index`; other section and menu ordering remains unchanged.
+- `layouts/_shortcodes/section.html` sorts the series landing page list when the section declares `series`.
+- `layouts/_partials/series-navigation.html` independently sorts the Series Map gathered by the scalar `series` identifier.
+
+`series_index` values are YAML numbers, not strings or zero-padded strings. This gives numeric order (for example, 48, 47, 46 … 2, 1) consistently across UK, EN, PT, and RU pages. The three components have separate rendering logic, so verify each after changing ordering behavior.

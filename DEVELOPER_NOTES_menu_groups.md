@@ -45,6 +45,15 @@ path.Base $page.File.Dir
 
 to obtain the section slug.
 
+### Article order inside series sections
+
+The recursive menu partial normally keeps Hugo's existing section page order.
+When a section's child pages have `series_index`, the partial sorts those
+children by the numeric `Params.series_index` in descending order. This puts
+the highest article number first while leaving sections without series indices
+and the top-level menu grouping order unchanged. Series article indices must
+be YAML numbers (for example, `48`), not strings or zero-padded values.
+
 ---
 
 ## 3. Required condition

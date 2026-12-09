@@ -36,7 +36,7 @@
       <h2>{{ i18n "series_map" | default "Series Map" }}</h2>
 
       <ul>
-        {{ range sort $pages "Params.series_index" }}
+        {{ range sort $pages "Params.series_index" "desc" }}
           {{- $page := . -}}
           <li class="series-map__item{{ if eq .RelPermalink $.RelPermalink }} current{{ end }}">
             {{ with .Params.image }}

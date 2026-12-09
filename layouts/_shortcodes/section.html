@@ -1,6 +1,6 @@
 {{- $pages := .Page.Pages -}}
 {{- if .Page.Params.series -}}
-  {{- $pages = sort $pages "Params.series_index" "asc" -}}
+  {{- $pages = sort $pages "Params.series_index" "desc" -}}
 {{- end -}}
 
 {{- $isStudioOverview := eq .Page.TranslationKey "pivtorak-studio-official-website" -}}

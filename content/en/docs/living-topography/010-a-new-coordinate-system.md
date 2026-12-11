@@ -174,7 +174,7 @@ What once seemed foreign, unacceptable or insufficient can acquire a different m
 
 ## A Point of Reference
 
-What struck me in Manuela's story was her journey towards accepting herself. For a long time, a certain experience had remained a burden, shaping the way she saw herself and others. Eventually, she was able to look at what had happened differently, let go of the guilt she had carried for years, and understand that her identity was so much greater than what had happened to her.
+What struck me in Manuela's story was her journey towards accepting herself. For a long time, a certain experience had remained a burden, shaping the way she saw herself and others. Later, she was able to look at what she had experienced differently, let go of the misplaced guilt she had carried for years, and understand that her identity was so much greater than what had happened to her.
 
 I remember this change: not denying the past, not erasing it, but no longer allowing it to define the whole of one's life. And also her desire to gradually find her own voice. Perhaps this, too, is part of a new point of reference: no longer having to see oneself constantly through the lens of an old pain.
 

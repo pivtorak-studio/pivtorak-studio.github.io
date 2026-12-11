@@ -174,7 +174,7 @@ Aquilo que antes nos parecia estranho, inaceitável ou insuficiente pode adquiri
 
 ## Um Ponto de Referência
 
-Na história da Manuela, impressionou-me o caminho que percorreu até à aceitação de si própria. Durante muito tempo, uma determinada experiência permaneceu como um peso, influenciando a forma como se via a si mesma e aos outros. Mais tarde, conseguiu olhar de outra maneira para o que tinha vivido, libertar-se da culpa que carregava há tantos anos e compreender que a sua identidade é muito maior do que aquilo que lhe aconteceu.
+Na história da Manuela, impressionou-me o caminho que percorreu até à aceitação de si própria. Durante muito tempo, uma determinada experiência permaneceu como um peso, influenciando a forma como se via a si mesma e aos outros. Mais tarde, conseguiu olhar de outra forma para o que tinha vivido, libertar-se do sentimento de culpa infundado que carregava há anos e compreender que a sua identidade era muito maior do que aquilo que lhe tinha acontecido.
 
 Ficou-me na memória esta mudança: não negar o passado, não apagá-lo, mas deixar de permitir que determine toda a vida que vem depois. E também o seu desejo de encontrar gradualmente a própria voz. Talvez isso também faça parte de um novo ponto de referência: já não ter de olhar constantemente para si própria através da lente de uma dor antiga.
 

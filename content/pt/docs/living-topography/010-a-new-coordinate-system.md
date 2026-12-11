@@ -180,11 +180,11 @@ Ficou-me na memória esta mudança: não negar o passado, não apagá-lo, mas de
 
 ## [Sete Dias na Estrada](https://memoryon.net/pages/sete-dias-na-estrada?pageId=6b11aeac03f33c000beee447)
 
-A minha própria história começou a 24 de fevereiro de 2022, quando a guerra começou na Ucrânia. No início, esperávamos, procurávamos explicações e tentávamos não ceder ao pânico. Depois, foram as palavras do meu irmão sobre um velho leitor de cassetes que finalmente nos levaram a agir. Reunimos os documentos e o essencial e, a 4 de março, deixámos Kyiv num miniautocarro de evacuação. A família inteira, com as crianças, dois cães e as nossas mochilas. À nossa frente estava o desconhecido; atrás de nós ficava a cidade onde permanecia toda a nossa vida anterior.
+A minha história foi sobre sete dias de evacuação de Kyiv até Portugal. Estávamos a deixar para trás uma vida que, ainda há pouco, parecia ser o nosso futuro natural. E, a certa altura, a questão deixou de ser se estávamos preparados para partir e passou a ser se tínhamos o direito de adiar uma decisão da qual dependia a segurança dos nossos filhos.
 
-Durante sete dias, atravessámos fronteiras, passámos de autocarros para comboios, recebemos ajuda de pessoas desconhecidas e percorremos vários países até chegarmos finalmente a Portugal. Mais tarde, instalámo-nos em Esposende — um lugar que aprendemos a amar para sempre.
+Talvez tenha sido nesse momento que o meu próprio sistema de coordenadas mudou. Aquilo que antes parecia ser a base da estabilidade deixou de ser o meu principal ponto de referência. E o futuro deixou de ser algo que simplesmente iria chegar — passou a ser algo pelo qual eu tinha de assumir responsabilidade, ali mesmo.
 
-Mas, com o tempo, percebi que esta viagem se tinha tornado muito mais do que uma mudança de país ou de circunstâncias. Foi como se tivesse colocado em pausa algumas das minhas antigas expectativas, dando-lhes um novo ponto de partida. Comecei a olhar para o mundo não como um adulto que já sabe como tudo deveria ser, mas quase como uma criança que ainda não tem respostas prontas, mas é capaz de reconhecer o valor daquilo que existe.
+E com o tempo, percebi que esta viagem se tinha tornado muito mais do que uma mudança de país ou de circunstâncias. Foi como se tivesse colocado em pausa algumas das minhas antigas expectativas, dando-lhes um novo ponto de partida. Comecei a olhar para o mundo não como um adulto que já sabe como tudo deveria ser, mas quase como uma criança que ainda não tem respostas prontas, mas é capaz de reconhecer o valor daquilo que existe.
 
 ## Outra Direção
 

@@ -180,11 +180,11 @@ I remember this change: not denying the past, not erasing it, but no longer allo
 
 ## [Seven Days on the Road](https://memoryon.net/pages/seven-days-on-the-road?pageId=6b11ae589a5673000cb9935a)
 
-My own story began on 24 February 2022, when the war began in Ukraine. At first, we waited, hoping for explanations, trying not to give in to panic. Then my brother's words about an old cassette player finally made us act. We gathered our documents and the essentials, and on 4 March we left Kyiv in an evacuation minibus. The whole family, with the children, two dogs and our backpacks. The unknown lay ahead; behind us was the city where our entire previous life remained.
+My story was about seven days of evacuation from Kyiv to Portugal. We were leaving behind a life that, until recently, had seemed to be our natural future. At a certain point, the question was no longer whether we were ready to move, but whether we had the right to postpone a decision on which our children's safety depended.
 
-For seven days, we crossed borders, changed from buses to trains, received help from strangers and travelled through several countries until we finally reached Portugal. Eventually, we settled in Esposende — a place we have come to love forever.
+Perhaps that was when my own coordinate system began to change. What had once seemed like the foundation of stability was no longer my main point of reference. And the future was no longer something that would simply arrive — it became something I had to take responsibility for, right then.
 
-But over time, I realised that this journey had become more than a change of country or circumstances. It was as if it had reset some of my old expectations. I began to look at the world not as an adult who already knows how everything should be, but almost as a child who has no ready-made answers yet, but can recognise the value of what exists.
+And over time, I realised that this journey had become more than a change of country or circumstances. It was as if it had reset some of my old expectations. I began to look at the world not as an adult who already knows how everything should be, but almost as a child who has no ready-made answers yet, but can recognise the value of what exists.
 
 ## A Different Direction
 

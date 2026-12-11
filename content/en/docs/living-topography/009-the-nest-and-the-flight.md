@@ -207,7 +207,7 @@ This is an important distinction: being part of something shared while still hav
 
 Personal stories were shared during the workshop.
 
-Arminda told us how she left Portugal, moved to another country, started a family there and eventually returned home. Her life story turned out to be more complicated than a simple account of departure and return: the places where her loved ones remained and the place where she continued her own life did not coincide.
+Arminda told us how she left Portugal, moved to Switzerland, started a family there and eventually returned home. Her life story turned out to be more complicated than a simple account of departure and return: the places where her loved ones remained and the place where she continued her own life did not coincide.
 
 The other story belonged to Francisco, who left Argentina with his family because of the danger there. When he arrived in Portugal, he did not know the language or understand the local culture. Now he actively takes part in the life of his school and town.
 

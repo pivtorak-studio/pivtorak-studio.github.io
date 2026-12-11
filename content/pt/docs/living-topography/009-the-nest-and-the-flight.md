@@ -207,7 +207,7 @@ Esta é uma distinção importante: fazer parte de algo comum e, ao mesmo tempo,
 
 Durante o encontro, foram partilhadas histórias pessoais.
 
-A Arminda contou como deixou Portugal, se mudou para outro país, constituiu família lá e, mais tarde, regressou a casa. A sua história de vida revelou-se mais complexa do que uma simples sequência de partida e regresso: os lugares onde ficaram as pessoas que lhe eram próximas e aquele onde ela continuou a sua própria vida não coincidiam.
+A Arminda contou como deixou Portugal, se mudou para a Suíça, constituiu família lá e, mais tarde, regressou a casa. A sua história de vida revelou-se mais complexa do que uma simples sequência de partida e regresso: os lugares onde ficaram as pessoas que lhe eram próximas e aquele onde ela continuou a sua própria vida não coincidiam.
 
 A outra história foi a do Francisco, que deixou a Argentina com a família devido à insegurança que lá se vivia. Quando chegou a Portugal, não conhecia a língua nem compreendia a cultura local. Agora, participa ativamente na vida da escola e da cidade.
 

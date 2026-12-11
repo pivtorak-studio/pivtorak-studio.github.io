@@ -153,7 +153,7 @@ search: indexed
 
 # The Nest and The Flight | Living Topography
 
-![_The Nest and the Flight. The Pattern We Create Together. AP | Pivtorak.Studio. 03.12.2026_ © Anna Pivtorak (Kostyuk)](/images/living-topography-009-the-nest-and-the-flight.webp)
+![_Living Topography. The Nest and the Flight. AP | Pivtorak.Studio. 03.12.2026_ © Anna Pivtorak (Kostyuk)](/images/living-topography-009-the-nest-and-the-flight.webp)
 
 **3 December 2026 | Meeting No. 9 | agirE CLDS 5G, Esposende**
 
@@ -239,7 +239,7 @@ A still life of an open sketchbook on a sunlit wooden desk. A simple pencil draw
 **Alt-text 2:**   
 A detailed pencil sketch of a traditional Portuguese house façade, with several swallow ornaments arranged around a window. The swallows appear suspended in flight, symbolising the connection between home, belonging and the freedom to travel and return.
 
-_The Nest and The Flight. The Pattern We Create Together. AP | Pivtorak.Studio. 03.12.2026_    
+_Living Topography. The Nest and the Flight. AP | Pivtorak.Studio. 03.12.2026_    
 © Anna Pivtorak (Kostyuk)
 
 *Facilitator's Note*   

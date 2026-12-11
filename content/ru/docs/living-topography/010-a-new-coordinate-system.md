@@ -164,7 +164,7 @@ search: indexed
 
 # Новая Система Координат | Живая Топография
 
-![_Живая топография. Новая Система Координат. AP | Pivtorak.Studio. 10.12.2026_ © Анна Пивторак (Костюк)](/images/living-topography-010-a-new-coordinat-system.webp)
+![_Живая топография. Новая Система Координат. AP | Pivtorak.Studio. 10.12.2026_ © Анна Пивторак (Костюк)](/images/living-topography-010-a-new-coordinate-system.webp)
 
 **10 декабря 2026 года | Встреча № 10 | agirE CLDS 5G, Эшпозенде**
 

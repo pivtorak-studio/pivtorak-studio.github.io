@@ -164,7 +164,7 @@ search: indexed
 
 # Um Novo Sistema de Coordenadas | Topografia Viva
 
-![_Topografia Viva. Um Novo Sistema de Coordenadas. AP | Pivtorak.Studio. 10.12.2026_ © Anna Pivtorak (Kostyuk)](/images/living-topography-010-a-new-coordinat-system.webp)
+![_Topografia Viva. Um Novo Sistema de Coordenadas. AP | Pivtorak.Studio. 10.12.2026_ © Anna Pivtorak (Kostyuk)](/images/living-topography-010-a-new-coordinate-system.webp)
 
 **10 de dezembro de 2026 | Encontro n.º 10 | agirE CLDS 5G, Esposende**
 

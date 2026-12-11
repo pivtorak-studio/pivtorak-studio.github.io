@@ -164,7 +164,7 @@ search: indexed
 
 # A New Coordinate System | Living Topography
 
-![_Living Topography. A New Coordinate System. AP | Pivtorak.Studio. 10.12.2026_ © Anna Pivtorak (Kostyuk)](/images/living-topography-010-a-new-coordinat-system.webp)
+![_Living Topography. A New Coordinate System. AP | Pivtorak.Studio. 10.12.2026_ © Anna Pivtorak (Kostyuk)](/images/living-topography-010-a-new-coordinate-system.webp)
 
 **10 December 2026 | Meeting No. 10 | agirE CLDS 5G, Esposende**
 

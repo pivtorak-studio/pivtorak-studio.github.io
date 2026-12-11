@@ -159,7 +159,7 @@ search: indexed
 
 # Нова Система Координат | Жива Топографія
 
-![_Жива топографія. Нова Система Координат. AP | Pivtorak.Studio. 10.12.2026_ © Анна Півторак (Костюк)](/images/living-topography-010-a-new-coordinat-system.webp)
+![_Жива топографія. Нова Система Координат. AP | Pivtorak.Studio. 10.12.2026_ © Анна Півторак (Костюк)](/images/living-topography-010-a-new-coordinate-system.webp)
 
 **10 грудня 2026 року | Зустріч № 10 | agirE CLDS 5G, Esposende**
 

@@ -211,3 +211,5 @@ Um caderno de espiral encontra-se na diagonal sobre uma secretária de madeira i
 
 _Topografia Viva. Um Novo Sistema de Coordenadas. AP | Pivtorak.Studio. 10.12.2026_    
 © Anna Pivtorak (Kostyuk)
+
+A sessão foi dinamizada por **Hugo Direito Dias**.

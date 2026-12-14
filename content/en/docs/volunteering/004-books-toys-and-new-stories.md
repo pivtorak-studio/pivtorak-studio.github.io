@@ -133,7 +133,7 @@ All they need is some care, organisation and a place where someone can find them
 
 ![_Books, Toys and New Stories | Volunteering. AP | Pivtorak.Studio. 09.12.2026_ © Anna Pivtorak (Kostyuk)](/images/volunteering-004-books-toys-and-new-stories-01.webp)
 
-Nicholas and I worked together with the books. They were stored in boxes in the warehouse, so our work began by looking for the right titles. We took them out, carried them to the room open to visitors and arranged them according to the subject labels.
+Nicolás and I worked together with the books. They were stored in boxes in the warehouse, so our work began by looking for the right titles. We took them out, carried them to the room open to visitors and arranged them according to the subject labels.
 
 The collection covered a wide range of subjects: fiction, history, geography, nature, animals, health, cooking and art. There were separate sections for dictionaries, encyclopaedias, Portuguese and foreign literature. Particularly noticeable was the collection of educational materials for schoolchildren, covering every school year from the first to the twelfth.
 

@@ -133,7 +133,7 @@ Para isso, precisam apenas de atenção, organização e de um lugar onde possam
 
 ![_Livros, Brinquedos e Novas Histórias | Voluntariado. AP | Pivtorak.Studio. 09.12.2026_ © Anna Pivtorak (Kostyuk)](/images/volunteering-004-books-toys-and-new-stories-01.webp)
 
-Eu e o Nicholas trabalhámos juntos com os livros. Estavam guardados em caixas no armazém, por isso o nosso trabalho começava por procurar os exemplares adequados. Retirávamo-los das caixas, transportávamo-los para a sala aberta ao público e colocávamo-los nas prateleiras, de acordo com as indicações temáticas.
+Eu e o Nicolás trabalhámos juntos com os livros. Estavam guardados em caixas no armazém, por isso o nosso trabalho começava por procurar os exemplares adequados. Retirávamo-los das caixas, transportávamo-los para a sala aberta ao público e colocávamo-los nas prateleiras, de acordo com as indicações temáticas.
 
 A coleção era bastante diversificada: literatura, história, geografia, natureza, animais, saúde, culinária e arte. Havia secções próprias para dicionários, enciclopédias, literatura portuguesa e estrangeira. Destacava-se também o conjunto de materiais escolares destinados aos alunos, do primeiro ao décimo segundo ano.
 

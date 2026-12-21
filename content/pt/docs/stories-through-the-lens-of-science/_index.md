@@ -184,4 +184,5 @@ _Histórias através da Lente da Ciência. AP | Pivtorak.Studio. 21.12.2026_
 © Anna Pivtorak (Kostyuk)
 
 ---
+
 {{< /section >}}

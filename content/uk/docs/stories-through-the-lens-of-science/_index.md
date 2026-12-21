@@ -279,4 +279,4 @@ _Історії Крізь Призму Науки. AP | Pivtorak.Studio. 21.12.
 
 ---
 
-{{< /section >}}
+{{< section >}}

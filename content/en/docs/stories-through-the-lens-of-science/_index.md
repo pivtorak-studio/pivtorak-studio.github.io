@@ -185,4 +185,4 @@ _Stories Through the Lens of Science. AP | Pivtorak.Studio. 21.12.2026_
 
 ---
 
-{{< /section >}}
+{{< section >}}

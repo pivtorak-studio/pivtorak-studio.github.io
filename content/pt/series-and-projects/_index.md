@@ -90,10 +90,6 @@ Séries e Projetos reúne os corpos de trabalho temáticos desenvolvidos atravé
 
 Alguns projetos desenvolvem-se como séries estruturadas, enquanto outros assumem a forma de projetos independentes de investigação ou criação. Em conjunto, formam um mapa em evolução de ideias, questões, métodos e observações explorados através da Pivtorak.Studio.
 
-{{< series-projects-list >}}
-
----
-
 Séries e Projetos constituem um corpo de trabalho em evolução. Novas séries surgem, os projetos existentes desenvolvem-se e as relações entre eles tornam-se mais claras ao longo do tempo.
 
 **Alt-text:**   
@@ -101,3 +97,6 @@ Um espaço de trabalho de estúdio em tons escuros com livros, notas de projetos
 
 _Séries e Projetos. AP | Pivtorak.Studio. 03.10.2026_    
 © Anna Pivtorak (Kostyuk)
+
+---
+{{< series-projects-list >}}

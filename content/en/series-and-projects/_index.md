@@ -89,10 +89,6 @@ Series & Projects brings together the thematic bodies of work developed through 
 
 Some projects unfold as structured series, while others develop as independent research or creative bodies. Together, they form an evolving map of ideas, questions, methods, and observations explored through Pivtorak.Studio.
 
-{{< series-projects-list >}}
-
----
-
 Series & Projects is an evolving body of work. New series emerge, existing projects develop, and connections between them become clearer over time.
 
 **Alt-text:**   
@@ -100,3 +96,7 @@ A dark studio workspace with books, project notes, photographs, diagrams, and a 
 
 _Series & Projects. AP | Pivtorak.Studio. 03.10.2026_    
 © Anna Pivtorak (Kostyuk)
+
+---
+
+{{< series-projects-list >}}

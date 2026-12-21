@@ -4,10 +4,10 @@ language: en
 locale: en-US
 translation_of: stories-through-the-lens-of-science
 translationKey: stories-through-the-lens-of-science
-title: Stories Through the Lens of Science
+title: 🕮 Stories Through the Lens of Science
 seo_title: Stories Through the Lens of Science | An Interdisciplinary Literary Research Series
-description: "An interdisciplinary project exploring literature through scientific perspectives, connecting human experience, psychology, society, history, culture, and ethics."
-summary: "Stories Through the Lens of Science brings literature into conversation with scientific knowledge. Each study explores the human, social, psychological, cultural, or ethical dimensions of literary works, using perspectives from different disciplines to discover deeper connections between stories and the world around us."
+description: An interdisciplinary project exploring literature through scientific perspectives, connecting human experience, psychology, society, history, culture, and ethics.
+summary: Stories Through the Lens of Science brings literature into conversation with scientific knowledge. Each study explores the human, social, psychological, cultural, or ethical dimensions of literary works, using perspectives from different disciplines to discover deeper connections between stories and the world around us.
 slug: stories-through-the-lens-of-science
 series: StoriesThroughTheLensOfScience
 series_name: Stories Through the Lens of Science
@@ -23,38 +23,132 @@ completion: 100
 research_origin: Pivtorak.Studio
 featured: true
 image: /images/stories-through-the-lens-of-science.webp
-alt: "An open book surrounded by scientific instruments, a classical sculpture, botanical studies, and visual representations of the human brain and DNA, symbolising the dialogue between literature and science."
-image_credit: "Anna Pivtorak | Pivtorak.Studio"
+alt: An open book surrounded by scientific instruments, a classical sculpture, botanical studies, and visual representations of the human brain and DNA, symbolising the dialogue between literature and science.
+image_credit: Anna Pivtorak | Pivtorak.Studio
 image_format: webp
-image_ratio: "1:1"
-related: [/en/docs/timeline/, /en/series-and-projects/, /en/categories/, /en/docs/the-movement-matrix/, /en/docs/the-movement-matrix/site-completion-matrix/]
-authors: [Anna Pivtorak]
+image_ratio: 1:1
+related:
+  - /en/docs/timeline/
+  - /en/series-and-projects/
+  - /en/categories/
+  - /en/docs/the-movement-matrix/
+  - /en/docs/the-movement-matrix/site-completion-matrix/
+authors:
+  - Anna Pivtorak
 timeline: true
 archive: true
 visual_archive: true
 weight: 205
-robots: "index, follow"
-tags: [literature, science, interdisciplinary research, human experience, psychology, sociology, history, anthropology, cognitive science, ethics]
-keywords: [literature through science, interdisciplinary literary analysis, literature and psychology, literature and society, human experience, scientific perspectives on literature, literary research, human nature, social phenomena]
-categories: [Literature, Interdisciplinary Research, Research Series]
-ontology_class: [CreativeWorkSeries, ResearchProject, InterdisciplinaryStudy]
+robots: index, follow
+tags:
+  - literature
+  - science
+  - interdisciplinary research
+  - human experience
+  - psychology
+  - sociology
+  - history
+  - anthropology
+  - cognitive science
+  - ethics
+keywords:
+  - literature through science
+  - interdisciplinary literary analysis
+  - literature and psychology
+  - literature and society
+  - human experience
+  - scientific perspectives on literature
+  - literary research
+  - human nature
+  - social phenomena
+categories:
+  - Literature
+  - Interdisciplinary Research
+  - Research Series
+ontology_class:
+  - CreativeWorkSeries
+  - ResearchProject
+  - InterdisciplinaryStudy
 knowledge_type: interdisciplinary-research
 core_domain: humanities-and-social-sciences
-disciplines: [Literary Studies, Psychology, Sociology, History, Anthropology, Cognitive Science, Ethics]
+disciplines:
+  - Literary Studies
+  - Psychology
+  - Sociology
+  - History
+  - Anthropology
+  - Cognitive Science
+  - Ethics
 primary_discipline: interdisciplinary-studies
-secondary_disciplines: [literary-studies, psychology, sociology, history, anthropology, cognitive-science, ethics]
-interdisciplinary_links: [literature-and-science, literature-and-human-experience, individual-and-society, narrative-and-knowledge, culture-and-human-behaviour]
-analysis_methods: [literary-analysis, interdisciplinary-analysis, historical-contextual-analysis, conceptual-analysis, comparative-analysis]
-analytical_dimensions: [human-experience, human-nature, individual-identity, social-relations, psychological-processes, cultural-context, ethical-dilemmas, historical-perspectives]
-system_mechanisms: [social-influence, cultural-transmission, collective-behaviour, institutional-influence, human-adaptation, value-formation]
-responsibility_levels: [individual, interpersonal, institutional, societal]
-intervention_levels: [individual-awareness, education, social-understanding, critical-reflection]
-policy_relevance: [education, cultural-understanding, social-inclusion, human-rights, ethical-awareness]
-argument_types: [literary-interpretation, interdisciplinary-analysis, historical-context, scientific-explanation, ethical-reflection]
-search_intent: [informational, educational, interdisciplinary-research, literary-analysis]
+secondary_disciplines:
+  - literary-studies
+  - psychology
+  - sociology
+  - history
+  - anthropology
+  - cognitive-science
+  - ethics
+interdisciplinary_links:
+  - literature-and-science
+  - literature-and-human-experience
+  - individual-and-society
+  - narrative-and-knowledge
+  - culture-and-human-behaviour
+analysis_methods:
+  - literary-analysis
+  - interdisciplinary-analysis
+  - historical-contextual-analysis
+  - conceptual-analysis
+  - comparative-analysis
+analytical_dimensions:
+  - human-experience
+  - human-nature
+  - individual-identity
+  - social-relations
+  - psychological-processes
+  - cultural-context
+  - ethical-dilemmas
+  - historical-perspectives
+system_mechanisms:
+  - social-influence
+  - cultural-transmission
+  - collective-behaviour
+  - institutional-influence
+  - human-adaptation
+  - value-formation
+responsibility_levels:
+  - individual
+  - interpersonal
+  - institutional
+  - societal
+intervention_levels:
+  - individual-awareness
+  - education
+  - social-understanding
+  - critical-reflection
+policy_relevance:
+  - education
+  - cultural-understanding
+  - social-inclusion
+  - human-rights
+  - ethical-awareness
+argument_types:
+  - literary-interpretation
+  - interdisciplinary-analysis
+  - historical-context
+  - scientific-explanation
+  - ethical-reflection
+search_intent:
+  - informational
+  - educational
+  - interdisciplinary-research
+  - literary-analysis
 article_type: interdisciplinary-research-series
-primary_topic: "Exploring literature and human experience through scientific perspectives"
-verification_model: [literary-source-analysis, scholarly-research, interdisciplinary-interpretation]
+primary_topic: Exploring literature and human experience through scientific perspectives
+verification_model:
+  - literary-source-analysis
+  - scholarly-research
+  - interdisciplinary-interpretation
 research_status: ongoing
 seo: true
 distribution: true
@@ -157,7 +251,7 @@ show_in_series_projects: true
 }
 </script>
 
-# Stories Through the Lens of Science
+# 🕮 Stories Through the Lens of Science
 
 ![_Stories Through the Lens of Science. AP | Pivtorak.Studio. 21.12.2026_ © Anna Pivtorak (Kostyuk)](/images/stories-through-the-lens-of-science.webp)
 

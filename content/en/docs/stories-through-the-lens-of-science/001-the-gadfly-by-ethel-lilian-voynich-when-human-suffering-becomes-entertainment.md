@@ -409,10 +409,10 @@ _The Gadfly by Ethel Lilian Voynich: When Human Suffering Becomes Entertainment 
 
 ## Sources
 
-1. **Ethel Lilian Voynich,** _**The Gadfly**_ — [the text of the novel, particularly Arthur's account of working in a travelling show and Gemma's conversation with the Gadfly after the performance.](https://www.fulltextarchive.com/book/The-Gadfly/5/)     
-2. **Nadja Durbach,** _**Spectacle of Deformity: Freak Shows and Modern British Culture**_ — [the history of freak shows, public perceptions of bodily difference, and the cultural construction of the “other”.](https://academic.oup.com/california-scholarship-online/book/23228)     
-3. **Nadja Durbach,** _**Performance, Pleasure, and Profit at the Victorian Freak Show**_ — [the relationship between labour, profit, stage persona, and performers' economic independence.](https://oup.silverchair-cdn.com/book-minimal/58049/chapter-minimal/477495676)     
-4. **Oxford Research Encyclopedia, “Freak Shows”** — [a contemporary scholarly perspective on the history of freak shows and their relationship to Disability Studies.](https://oup.silverchair-cdn.com/book-minimal/62567/chapter-minimal/560089419)  
+1. Ethel Lilian Voynich, _The Gadfly_ — [the text of the novel, particularly Arthur's account of working in a travelling show and Gemma's conversation with the Gadfly after the performance.](https://www.fulltextarchive.com/book/The-Gadfly/5/)     
+2. Nadja Durbach, _Spectacle of Deformity: Freak Shows and Modern British Culture_ — [the history of freak shows, public perceptions of bodily difference, and the cultural construction of the “other”.](https://academic.oup.com/california-scholarship-online/book/23228)     
+3. Nadja Durbach, _Performance, Pleasure, and Profit at the Victorian Freak Show_ — [the relationship between labour, profit, stage persona, and performers' economic independence.](https://oup.silverchair-cdn.com/book-minimal/58049/chapter-minimal/477495676)     
+4. Oxford Research Encyclopedia, “Freak Shows” — [a contemporary scholarly perspective on the history of freak shows and their relationship to Disability Studies.](https://oup.silverchair-cdn.com/book-minimal/62567/chapter-minimal/560089419)  
 5. MemoryOn - [The Gadfly by Ethel Lilian Voynich — The Novel and Its Author](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-the-novel-and-its-author?pageId=6b25a6b7cd5f34000b2f5da1)   
 6. MemoryOn - [The Gadfly by Ethel Lilian Voynich — Arthur Burton: Character and Fate](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-arthur-burton-character-and-fate?pageId=6b26dafbf5e4c9000b3efcdd)   
 7. MemoryOn - [The Gadfly by Ethel Lilian Voynich — Gemma: Beliefs, Feelings and Choices](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-gemma-beliefs-feelings-and-choices?pageId=6b283e3fcd5f34000b302d18)   

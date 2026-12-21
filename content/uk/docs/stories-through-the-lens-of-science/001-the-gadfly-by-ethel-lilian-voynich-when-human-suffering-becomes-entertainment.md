@@ -410,10 +410,10 @@ _«Овод» Етель Ліліан Войнич: коли людське ст
 ---
 ## Джерела
 
-1. **Етель Ліліан Войнич,** **_The Gadfly_** — [текст роману, зокрема розповідь Артура про роботу в мандрівному балагані та розмова Джемми з Оводом після виступу.](https://www.fulltextarchive.com/book/The-Gadfly/5/)      
-2. **Nadja Durbach,** **_Spectacle of Deformity: Freak Shows and Modern British Culture_** — [історія freak shows, суспільне сприйняття тілесних відмінностей та культурне конструювання образу «іншого».](https://academic.oup.com/california-scholarship-online/book/23228)   
-3. **Nadja Durbach,** **_Performance, Pleasure, and Profit at the Victorian Freak Show_** — [взаємозв'язок праці, прибутку, сценічного образу та економічної самостійності виконавців.](https://oup.silverchair-cdn.com/book-minimal/58049/chapter-minimal/477495676)  
-4. **Oxford Research Encyclopedia,** **_Freak Shows_** — [сучасний дослідницький погляд на історію freak shows та їхній зв'язок із Disability Studies.](https://oup.silverchair-cdn.com/book-minimal/62567/chapter-minimal/560089419)  
+1. Етель Ліліан Войнич, _The Gadfly_ — [текст роману, зокрема розповідь Артура про роботу в мандрівному балагані та розмова Джемми з Оводом після виступу.](https://www.fulltextarchive.com/book/The-Gadfly/5/)      
+2. Nadja Durbach, _Spectacle of Deformity: Freak Shows and Modern British Culture_ — [історія freak shows, суспільне сприйняття тілесних відмінностей та культурне конструювання образу «іншого».](https://academic.oup.com/california-scholarship-online/book/23228)   
+3. Nadja Durbach, _Performance, Pleasure, and Profit at the Victorian Freak Show_ — [взаємозв'язок праці, прибутку, сценічного образу та економічної самостійності виконавців.](https://oup.silverchair-cdn.com/book-minimal/58049/chapter-minimal/477495676)  
+4. Oxford Research Encyclopedia, _Freak Shows_ — [сучасний дослідницький погляд на історію freak shows та їхній зв'язок із Disability Studies.](https://oup.silverchair-cdn.com/book-minimal/62567/chapter-minimal/560089419)  
 5. MemoryOn - [«Овод» Етель Ліліан Войнич — історія роману та його авторка](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-the-novel-and-its-author?pageId=6b25a6b7cd5f34000b2f5da1)   
 6. MemoryOn - [«Овод» Етель Ліліан Войнич — Артур Бертон: характер і доля](https://memoryon.net/uk/pages/ovod-etel-lilian-vojnich-artur-berton-harakter-i-dolya?pageId=6b26db8af5e4c9000b3efd11)   
 7. MemoryOn - [«Овод» Етель Ліліан Войнич — Джемма: переконання, почуття та вибір](https://memoryon.net/uk/pages/ovod-etel-lilian-vojnich-dzhemma-perekonannya-pochuttya-ta-vibir?pageId=6b283da2cd5f34000b302cf3)   

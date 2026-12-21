@@ -1,14 +1,14 @@
 ---
-id: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+id: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 language: pt
 locale: pt-PT
-translation_of: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
-translationKey: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+translation_of: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
+translationKey: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 title: "001 O Gadfly, de Ethel Lilian Voynich: Quando o Sofrimento Humano se Torna um Espectáculo"
 seo_title: "O Gadfly, de Ethel Lilian Voynich: Quando o Sofrimento Humano se Torna um Espectáculo | Histórias através da Lente da Ciência"
-description: "Uma análise interdisciplinar da deficiência, da exploração, do espectáculo público e da dignidade humana através da experiência de Arthur Burton."
-summary: "Um episódio de O Gadfly revela como a diferença física e o sofrimento humano podem transformar-se em entretenimento comercial. A experiência de Arthur Burton permite explorar a deficiência, o estigma social, a exploração económica, o comportamento colectivo e a dignidade humana."
-slug: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+description: Uma análise interdisciplinar da deficiência, da exploração, do espectáculo público e da dignidade humana através da experiência de Arthur Burton.
+summary: Um episódio de O Gadfly revela como a diferença física e o sofrimento humano podem transformar-se em entretenimento comercial. A experiência de Arthur Burton permite explorar a deficiência, o estigma social, a exploração económica, o comportamento colectivo e a dignidade humana.
+slug: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 series: StoriesThroughTheLensOfScience
 series_name: Histórias através da Lente da Ciência
 series_index: 1
@@ -16,46 +16,136 @@ date: 2026-12-21T16:00:00+01:00
 publication_date: 2026-12-21T16:00:00+01:00
 lastmod: 2026-12-21T16:00:00+01:00
 draft: false
-canonical: https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/
+canonical: https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/
 toc: true
 status: published
 completion: 100
 research_origin: Pivtorak.Studio
 featured: true
 image: /images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering.webp
-alt: "Arthur Burton com uma corcunda artificial num espectáculo itinerante, rodeado de espectadores, ilustrando a exploração do sofrimento humano como entretenimento."
-image_credit: "Anna Pivtorak | Pivtorak.Studio"
+alt: Arthur Burton com uma corcunda artificial num espectáculo itinerante, rodeado de espectadores, ilustrando a exploração do sofrimento humano como entretenimento.
+image_credit: Anna Pivtorak | Pivtorak.Studio
 image_format: webp
-image_ratio: "1:1"
-related: [/pt/docs/timeline/, /pt/docs/stories-through-the-lens-of-science/, /pt/series-and-projects/, /pt/categories/, /pt/docs/the-movement-matrix/, /pt/docs/the-movement-matrix/site-completion-matrix/]
-authors: [Anna Pivtorak]
+image_ratio: 1:1
+related:
+  - /pt/docs/timeline/
+  - /pt/docs/stories-through-the-lens-of-science/
+  - /pt/series-and-projects/
+  - /pt/categories/
+  - /pt/docs/the-movement-matrix/
+  - /pt/docs/the-movement-matrix/site-completion-matrix/
+authors:
+  - Anna Pivtorak
 timeline: true
 archive: true
 visual_archive: true
 weight: 1
-robots: "index, follow"
-tags: [O Gadfly, Ethel Lilian Voynich, deficiência, dignidade humana, exploração, estigma social, freak shows, literatura e ciência]
-keywords: [análise de O Gadfly, Ethel Lilian Voynich, Arthur Burton, deficiência na literatura, história dos freak shows, sofrimento humano como entretenimento, exclusão social, dignidade humana, exploração, psicologia social]
-categories: [Literatura, Investigação Interdisciplinar, Ciências Sociais]
-country: [Irlanda, Reino Unido]
-ontology_class: [LiteraryWork, SocialPhenomenon, EthicalConcept]
+robots: index, follow
+tags:
+  - O Gadfly
+  - Ethel Lilian Voynich
+  - deficiência
+  - dignidade humana
+  - exploração
+  - estigma social
+  - freak shows
+  - literatura e ciência
+keywords:
+  - análise de O Gadfly
+  - Ethel Lilian Voynich
+  - Arthur Burton
+  - deficiência na literatura
+  - história dos freak shows
+  - sofrimento humano como entretenimento
+  - exclusão social
+  - dignidade humana
+  - exploração
+  - psicologia social
+categories:
+  - Literatura
+  - Investigação Interdisciplinar
+  - Ciências Sociais
+country:
+  - Irlanda
+  - Reino Unido
+ontology_class:
+  - LiteraryWork
+  - SocialPhenomenon
+  - EthicalConcept
 knowledge_type: interdisciplinary-analysis
 core_domain: humanities-and-social-sciences
-disciplines: [Estudos Literários, Sociologia, Psicologia Social, Estudos da Deficiência, História Social, Ética]
+disciplines:
+  - Estudos Literários
+  - Sociologia
+  - Psicologia Social
+  - Estudos da Deficiência
+  - História Social
+  - Ética
 primary_discipline: interdisciplinary-studies
-secondary_disciplines: [sociology, social-psychology, disability-studies, social-history, ethics, literary-studies]
-interdisciplinary_links: [literature-and-society, disability-and-social-stigma, spectacle-and-exploitation, economic-vulnerability-and-agency, collective-behaviour-and-moral-distance]
-analysis_methods: [literary-analysis, historical-contextual-analysis, interdisciplinary-analysis, conceptual-analysis]
-analytical_dimensions: [human-dignity, bodily-difference, social-stigma, economic-exploitation, public-spectacle, collective-behaviour, social-exclusion]
-system_mechanisms: [objectification, stigmatization, commodification-of-human-difference, economic-dependence, social-exclusion, moral-distancing]
-responsibility_levels: [individual, institutional, societal]
-intervention_levels: [individual-awareness, social-attitudes, institutional-practices, human-rights]
-policy_relevance: [disability-rights, equality, accessibility, protection-from-discrimination, human-dignity]
-argument_types: [literary-interpretation, historical-context, sociological-analysis, ethical-reflection]
-search_intent: [informational, literary-analysis, historical-research, interdisciplinary-research]
+secondary_disciplines:
+  - sociology
+  - social-psychology
+  - disability-studies
+  - social-history
+  - ethics
+  - literary-studies
+interdisciplinary_links:
+  - literature-and-society
+  - disability-and-social-stigma
+  - spectacle-and-exploitation
+  - economic-vulnerability-and-agency
+  - collective-behaviour-and-moral-distance
+analysis_methods:
+  - literary-analysis
+  - historical-contextual-analysis
+  - interdisciplinary-analysis
+  - conceptual-analysis
+analytical_dimensions:
+  - human-dignity
+  - bodily-difference
+  - social-stigma
+  - economic-exploitation
+  - public-spectacle
+  - collective-behaviour
+  - social-exclusion
+system_mechanisms:
+  - objectification
+  - stigmatization
+  - commodification-of-human-difference
+  - economic-dependence
+  - social-exclusion
+  - moral-distancing
+responsibility_levels:
+  - individual
+  - institutional
+  - societal
+intervention_levels:
+  - individual-awareness
+  - social-attitudes
+  - institutional-practices
+  - human-rights
+policy_relevance:
+  - disability-rights
+  - equality
+  - accessibility
+  - protection-from-discrimination
+  - human-dignity
+argument_types:
+  - literary-interpretation
+  - historical-context
+  - sociological-analysis
+  - ethical-reflection
+search_intent:
+  - informational
+  - literary-analysis
+  - historical-research
+  - interdisciplinary-research
 article_type: interdisciplinary-literary-analysis
-primary_topic: "Sofrimento humano, deficiência e exploração como entretenimento"
-verification_model: [primary-literary-source, scholarly-historical-research, interdisciplinary-interpretation]
+primary_topic: Sofrimento humano, deficiência e exploração como entretenimento
+verification_model:
+  - primary-literary-source
+  - scholarly-historical-research
+  - interdisciplinary-interpretation
 research_status: confirmed
 seo: true
 distribution: true
@@ -66,10 +156,10 @@ search: indexed
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "@id": "https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/#article",
+  "@id": "https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/#article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/"
+    "@id": "https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/"
   },
   "headline": "O Gadfly, de Ethel Lilian Voynich: Quando o Sofrimento Humano se Torna um Espectáculo",
   "alternativeHeadline": "Deficiência, Exploração e Dignidade Humana no Romance de Ethel Lilian Voynich",
@@ -84,7 +174,7 @@ search: indexed
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://pivtorak.studio/images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering.webp",
+    "url": "https://pivtorak.studio/images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment.webp",
     "width": 1024,
     "height": 1024,
     "caption": "Arthur Burton num espectáculo itinerante, numa representação da exploração do sofrimento humano como entretenimento."

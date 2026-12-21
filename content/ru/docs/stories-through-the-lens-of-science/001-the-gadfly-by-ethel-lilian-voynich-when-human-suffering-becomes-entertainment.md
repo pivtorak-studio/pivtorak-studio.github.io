@@ -1,14 +1,14 @@
 ---
-id: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+id: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 language: ru
 locale: ru-RU
-translation_of: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
-translationKey: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+translation_of: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
+translationKey: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 title: "001 «Овод» Этель Лилиан Войнич: когда человеческое страдание становится развлечением"
 seo_title: "«Овод» Этель Лилиан Войнич: когда человеческое страдание становится развлечением | Истории сквозь призму науки"
-description: "Междисциплинарное исследование инвалидности, эксплуатации, публичного зрелища и человеческого достоинства через историю Артура Бертона."
-summary: "Один из эпизодов романа «Овод» показывает, как физические особенности и человеческое страдание могут превращаться в коммерческое развлечение. История Артура Бертона позволяет рассмотреть инвалидность, социальную стигму, экономическую эксплуатацию, коллективное поведение и человеческое достоинство."
-slug: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+description: Междисциплинарное исследование инвалидности, эксплуатации, публичного зрелища и человеческого достоинства через историю Артура Бертона.
+summary: Один из эпизодов романа «Овод» показывает, как физические особенности и человеческое страдание могут превращаться в коммерческое развлечение. История Артура Бертона позволяет рассмотреть инвалидность, социальную стигму, экономическую эксплуатацию, коллективное поведение и человеческое достоинство.
+slug: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 series: StoriesThroughTheLensOfScience
 series_name: Истории сквозь призму науки
 series_index: 1
@@ -16,46 +16,136 @@ date: 2026-12-21T16:00:00+01:00
 publication_date: 2026-12-21T16:00:00+01:00
 lastmod: 2026-12-21T16:00:00+01:00
 draft: false
-canonical: https://pivtorak.studio/ru/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/
+canonical: https://pivtorak.studio/ru/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/
 toc: true
 status: published
 completion: 100
 research_origin: Pivtorak.Studio
 featured: true
-image: /images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering.webp
-alt: "Артур Бертон с искусственным горбом в бродячем балагане, окружённый зрителями; образ иллюстрирует эксплуатацию человеческого страдания ради развлечения."
-image_credit: "Anna Pivtorak | Pivtorak.Studio"
+image: /images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment.webp
+alt: Артур Бертон с искусственным горбом в бродячем балагане, окружённый зрителями; образ иллюстрирует эксплуатацию человеческого страдания ради развлечения.
+image_credit: Anna Pivtorak | Pivtorak.Studio
 image_format: webp
-image_ratio: "1:1"
-related: [/ru/docs/timeline/, /ru/docs/stories-through-the-lens-of-science/, /ru/series-and-projects/, /ru/categories/, /ru/docs/the-movement-matrix/, /ru/docs/the-movement-matrix/site-completion-matrix/]
-authors: [Anna Pivtorak]
+image_ratio: 1:1
+related:
+  - /ru/docs/timeline/
+  - /ru/docs/stories-through-the-lens-of-science/
+  - /ru/series-and-projects/
+  - /ru/categories/
+  - /ru/docs/the-movement-matrix/
+  - /ru/docs/the-movement-matrix/site-completion-matrix/
+authors:
+  - Anna Pivtorak
 timeline: true
 archive: true
 visual_archive: true
 weight: 1
-robots: "index, follow"
-tags: [Овод, Этель Лилиан Войнич, инвалидность, человеческое достоинство, эксплуатация, социальная стигма, freak shows, литература и наука]
-keywords: [анализ романа Овод, Этель Лилиан Войнич, Артур Бертон, инвалидность в литературе, история freak shows, человеческое страдание как развлечение, социальное исключение, человеческое достоинство, эксплуатация, социальная психология]
-categories: [Литература, Междисциплинарные исследования, Социальные науки]
-country: [Ирландия, Великобритания]
-ontology_class: [LiteraryWork, SocialPhenomenon, EthicalConcept]
+robots: index, follow
+tags:
+  - Овод
+  - Этель Лилиан Войнич
+  - инвалидность
+  - человеческое достоинство
+  - эксплуатация
+  - социальная стигма
+  - freak shows
+  - литература и наука
+keywords:
+  - анализ романа Овод
+  - Этель Лилиан Войнич
+  - Артур Бертон
+  - инвалидность в литературе
+  - история freak shows
+  - человеческое страдание как развлечение
+  - социальное исключение
+  - человеческое достоинство
+  - эксплуатация
+  - социальная психология
+categories:
+  - Литература
+  - Междисциплинарные исследования
+  - Социальные науки
+country:
+  - Ирландия
+  - Великобритания
+ontology_class:
+  - LiteraryWork
+  - SocialPhenomenon
+  - EthicalConcept
 knowledge_type: interdisciplinary-analysis
 core_domain: humanities-and-social-sciences
-disciplines: [Литературоведение, Социология, Социальная психология, Исследования инвалидности, Социальная история, Этика]
+disciplines:
+  - Литературоведение
+  - Социология
+  - Социальная психология
+  - Исследования инвалидности
+  - Социальная история
+  - Этика
 primary_discipline: interdisciplinary-studies
-secondary_disciplines: [sociology, social-psychology, disability-studies, social-history, ethics, literary-studies]
-interdisciplinary_links: [literature-and-society, disability-and-social-stigma, spectacle-and-exploitation, economic-vulnerability-and-agency, collective-behaviour-and-moral-distance]
-analysis_methods: [literary-analysis, historical-contextual-analysis, interdisciplinary-analysis, conceptual-analysis]
-analytical_dimensions: [human-dignity, bodily-difference, social-stigma, economic-exploitation, public-spectacle, collective-behaviour, social-exclusion]
-system_mechanisms: [objectification, stigmatization, commodification-of-human-difference, economic-dependence, social-exclusion, moral-distancing]
-responsibility_levels: [individual, institutional, societal]
-intervention_levels: [individual-awareness, social-attitudes, institutional-practices, human-rights]
-policy_relevance: [disability-rights, equality, accessibility, protection-from-discrimination, human-dignity]
-argument_types: [literary-interpretation, historical-context, sociological-analysis, ethical-reflection]
-search_intent: [informational, literary-analysis, historical-research, interdisciplinary-research]
+secondary_disciplines:
+  - sociology
+  - social-psychology
+  - disability-studies
+  - social-history
+  - ethics
+  - literary-studies
+interdisciplinary_links:
+  - literature-and-society
+  - disability-and-social-stigma
+  - spectacle-and-exploitation
+  - economic-vulnerability-and-agency
+  - collective-behaviour-and-moral-distance
+analysis_methods:
+  - literary-analysis
+  - historical-contextual-analysis
+  - interdisciplinary-analysis
+  - conceptual-analysis
+analytical_dimensions:
+  - human-dignity
+  - bodily-difference
+  - social-stigma
+  - economic-exploitation
+  - public-spectacle
+  - collective-behaviour
+  - social-exclusion
+system_mechanisms:
+  - objectification
+  - stigmatization
+  - commodification-of-human-difference
+  - economic-dependence
+  - social-exclusion
+  - moral-distancing
+responsibility_levels:
+  - individual
+  - institutional
+  - societal
+intervention_levels:
+  - individual-awareness
+  - social-attitudes
+  - institutional-practices
+  - human-rights
+policy_relevance:
+  - disability-rights
+  - equality
+  - accessibility
+  - protection-from-discrimination
+  - human-dignity
+argument_types:
+  - literary-interpretation
+  - historical-context
+  - sociological-analysis
+  - ethical-reflection
+search_intent:
+  - informational
+  - literary-analysis
+  - historical-research
+  - interdisciplinary-research
 article_type: interdisciplinary-literary-analysis
-primary_topic: "Человеческое страдание, инвалидность и эксплуатация как развлечение"
-verification_model: [primary-literary-source, scholarly-historical-research, interdisciplinary-interpretation]
+primary_topic: Человеческое страдание, инвалидность и эксплуатация как развлечение
+verification_model:
+  - primary-literary-source
+  - scholarly-historical-research
+  - interdisciplinary-interpretation
 research_status: confirmed
 seo: true
 distribution: true
@@ -66,10 +156,10 @@ search: indexed
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "@id": "https://pivtorak.studio/ru/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/#article",
+  "@id": "https://pivtorak.studio/ru/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/#article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://pivtorak.studio/ru/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/"
+    "@id": "https://pivtorak.studio/ru/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/"
   },
   "headline": "«Овод» Этель Лилиан Войнич: когда человеческое страдание становится развлечением",
   "alternativeHeadline": "Инвалидность, эксплуатация и человеческое достоинство в романе Этель Лилиан Войнич",
@@ -84,7 +174,7 @@ search: indexed
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://pivtorak.studio/images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering.webp",
+    "url": "https://pivtorak.studio/images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment.webp",
     "width": 1024,
     "height": 1024,
     "caption": "Артур Бертон в бродячем балагане — образ эксплуатации человеческого страдания ради развлечения."

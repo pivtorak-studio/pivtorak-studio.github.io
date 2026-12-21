@@ -1,13 +1,13 @@
 ---
-id: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+id: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 language: en
 locale: en-US
-translation_of: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
-translationKey: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+translation_of: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
+translationKey: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 title: "001 The Gadfly by Ethel Lilian Voynich: When Human Suffering Becomes Entertainment"
 seo_title: "The Gadfly by Ethel Lilian Voynich: When Human Suffering Becomes Entertainment | Stories Through the Lens of Science"
-description: "An interdisciplinary exploration of disability, exploitation, public spectacle, and human dignity through Arthur Burton's experience in a travelling show."
-summary: "A scene from The Gadfly reveals how physical difference and human suffering can become commercial entertainment. Through the story of Arthur Burton, this article explores disability, social stigma, economic exploitation, collective behaviour, and human dignity."
+description: An interdisciplinary exploration of disability, exploitation, public spectacle, and human dignity through Arthur Burton's experience in a travelling show.
+summary: A scene from The Gadfly reveals how physical difference and human suffering can become commercial entertainment. Through the story of Arthur Burton, this article explores disability, social stigma, economic exploitation, collective behaviour, and human dignity.
 slug: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
 series: StoriesThroughTheLensOfScience
 series_name: Stories Through the Lens of Science
@@ -16,46 +16,136 @@ date: 2026-12-21T16:00:00+01:00
 publication_date: 2026-12-21T16:00:00+01:00
 lastmod: 2026-12-21T16:00:00+01:00
 draft: false
-canonical: https://pivtorak.studio/en/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/
+canonical: https://pivtorak.studio/en/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/
 toc: true
 status: published
 completion: 100
 research_origin: Pivtorak.Studio
 featured: true
-image: /images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering.webp
-alt: "Arthur Burton wearing an artificial hump in a travelling circus, surrounded by spectators, illustrating the exploitation of human suffering as entertainment."
-image_credit: "Anna Pivtorak | Pivtorak.Studio"
+image: /images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment.webp
+alt: Arthur Burton wearing an artificial hump in a travelling circus, surrounded by spectators, illustrating the exploitation of human suffering as entertainment.
+image_credit: Anna Pivtorak | Pivtorak.Studio
 image_format: webp
-image_ratio: "1:1"
-related: [/en/docs/timeline/, /en/docs/stories-through-the-lens-of-science/, /en/series-and-projects/, /en/categories/, /en/docs/the-movement-matrix/, /en/docs/the-movement-matrix/site-completion-matrix/]
-authors: [Anna Pivtorak]
+image_ratio: 1:1
+related:
+  - /en/docs/timeline/
+  - /en/docs/stories-through-the-lens-of-science/
+  - /en/series-and-projects/
+  - /en/categories/
+  - /en/docs/the-movement-matrix/
+  - /en/docs/the-movement-matrix/site-completion-matrix/
+authors:
+  - Anna Pivtorak
 timeline: true
 archive: true
 visual_archive: true
 weight: 1
-robots: "index, follow"
-tags: [The Gadfly, Ethel Lilian Voynich, disability, human dignity, exploitation, social stigma, freak shows, literature and science]
-keywords: [The Gadfly analysis, Ethel Lilian Voynich, Arthur Burton, disability in literature, freak shows history, human suffering as entertainment, social exclusion, human dignity, exploitation, social psychology]
-categories: [Literature, Interdisciplinary Research, Social Science]
-country: [Ireland, United Kingdom]
-ontology_class: [LiteraryWork, SocialPhenomenon, EthicalConcept]
+robots: index, follow
+tags:
+  - The Gadfly
+  - Ethel Lilian Voynich
+  - disability
+  - human dignity
+  - exploitation
+  - social stigma
+  - freak shows
+  - literature and science
+keywords:
+  - The Gadfly analysis
+  - Ethel Lilian Voynich
+  - Arthur Burton
+  - disability in literature
+  - freak shows history
+  - human suffering as entertainment
+  - social exclusion
+  - human dignity
+  - exploitation
+  - social psychology
+categories:
+  - Literature
+  - Interdisciplinary Research
+  - Social Science
+country:
+  - Ireland
+  - United Kingdom
+ontology_class:
+  - LiteraryWork
+  - SocialPhenomenon
+  - EthicalConcept
 knowledge_type: interdisciplinary-analysis
 core_domain: humanities-and-social-sciences
-disciplines: [Literary Studies, Sociology, Social Psychology, Disability Studies, Social History, Ethics]
+disciplines:
+  - Literary Studies
+  - Sociology
+  - Social Psychology
+  - Disability Studies
+  - Social History
+  - Ethics
 primary_discipline: interdisciplinary-studies
-secondary_disciplines: [sociology, social-psychology, disability-studies, social-history, ethics, literary-studies]
-interdisciplinary_links: [literature-and-society, disability-and-social-stigma, spectacle-and-exploitation, economic-vulnerability-and-agency, collective-behaviour-and-moral-distance]
-analysis_methods: [literary-analysis, historical-contextual-analysis, interdisciplinary-analysis, conceptual-analysis]
-analytical_dimensions: [human-dignity, bodily-difference, social-stigma, economic-exploitation, public-spectacle, collective-behaviour, social-exclusion]
-system_mechanisms: [objectification, stigmatization, commodification-of-human-difference, economic-dependence, social-exclusion, moral-distancing]
-responsibility_levels: [individual, institutional, societal]
-intervention_levels: [individual-awareness, social-attitudes, institutional-practices, human-rights]
-policy_relevance: [disability-rights, equality, accessibility, protection-from-discrimination, human-dignity]
-argument_types: [literary-interpretation, historical-context, sociological-analysis, ethical-reflection]
-search_intent: [informational, literary-analysis, historical-research, interdisciplinary-research]
+secondary_disciplines:
+  - sociology
+  - social-psychology
+  - disability-studies
+  - social-history
+  - ethics
+  - literary-studies
+interdisciplinary_links:
+  - literature-and-society
+  - disability-and-social-stigma
+  - spectacle-and-exploitation
+  - economic-vulnerability-and-agency
+  - collective-behaviour-and-moral-distance
+analysis_methods:
+  - literary-analysis
+  - historical-contextual-analysis
+  - interdisciplinary-analysis
+  - conceptual-analysis
+analytical_dimensions:
+  - human-dignity
+  - bodily-difference
+  - social-stigma
+  - economic-exploitation
+  - public-spectacle
+  - collective-behaviour
+  - social-exclusion
+system_mechanisms:
+  - objectification
+  - stigmatization
+  - commodification-of-human-difference
+  - economic-dependence
+  - social-exclusion
+  - moral-distancing
+responsibility_levels:
+  - individual
+  - institutional
+  - societal
+intervention_levels:
+  - individual-awareness
+  - social-attitudes
+  - institutional-practices
+  - human-rights
+policy_relevance:
+  - disability-rights
+  - equality
+  - accessibility
+  - protection-from-discrimination
+  - human-dignity
+argument_types:
+  - literary-interpretation
+  - historical-context
+  - sociological-analysis
+  - ethical-reflection
+search_intent:
+  - informational
+  - literary-analysis
+  - historical-research
+  - interdisciplinary-research
 article_type: interdisciplinary-literary-analysis
-primary_topic: "Human suffering, disability, and exploitation as entertainment"
-verification_model: [primary-literary-source, scholarly-historical-research, interdisciplinary-interpretation]
+primary_topic: Human suffering, disability, and exploitation as entertainment
+verification_model:
+  - primary-literary-source
+  - scholarly-historical-research
+  - interdisciplinary-interpretation
 research_status: confirmed
 seo: true
 distribution: true
@@ -66,10 +156,10 @@ search: indexed
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "@id": "https://pivtorak.studio/en/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/#article",
+  "@id": "https://pivtorak.studio/en/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/#article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://pivtorak.studio/en/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering/"
+    "@id": "https://pivtorak.studio/en/docs/stories-through-the-lens-of-science/001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment/"
   },
   "headline": "The Gadfly by Ethel Lilian Voynich: When Human Suffering Becomes Entertainment",
   "alternativeHeadline": "Disability, Exploitation, and Human Dignity in Ethel Lilian Voynich’s Novel",
@@ -84,7 +174,7 @@ search: indexed
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://pivtorak.studio/images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering.webp",
+    "url": "https://pivtorak.studio/images/stories-through-the-lens-of-science-001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment.webp",
     "width": 1024,
     "height": 1024,
     "caption": "Arthur Burton in a travelling circus, illustrating the exploitation of human suffering as entertainment."

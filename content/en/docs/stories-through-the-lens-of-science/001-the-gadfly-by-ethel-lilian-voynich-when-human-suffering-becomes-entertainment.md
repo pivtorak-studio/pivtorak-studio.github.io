@@ -8,7 +8,7 @@ title: "001 The Gadfly by Ethel Lilian Voynich: When Human Suffering Becomes Ent
 seo_title: "The Gadfly by Ethel Lilian Voynich: When Human Suffering Becomes Entertainment | Stories Through the Lens of Science"
 description: An interdisciplinary exploration of disability, exploitation, public spectacle, and human dignity through Arthur Burton's experience in a travelling show.
 summary: A scene from The Gadfly reveals how physical difference and human suffering can become commercial entertainment. Through the story of Arthur Burton, this article explores disability, social stigma, economic exploitation, collective behaviour, and human dignity.
-slug: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering
+slug: 001-the-gadfly-by-ethel-lilian-voynich-when-human-suffering-becomes-entertainment
 series: StoriesThroughTheLensOfScience
 series_name: Stories Through the Lens of Science
 series_index: 1

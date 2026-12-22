@@ -272,6 +272,7 @@ Neste artigo, o romance de Ethel Lilian Voynich é analisado à luz das seguinte
 |**Estudos da Deficiência (Disability Studies)**|A estigmatização, a objectificação do corpo, a exploração e a construção social das ideias de normalidade e diferença.|
 |**História Social**|O contexto histórico dos espectáculos com pessoas com diferenças físicas e a comercialização do corpo humano.|
 |**Ética**|A dignidade humana, a responsabilidade moral e os limites do que é aceitável como entretenimento.|
+
 **Métodos de Análise:** interpretação literária, análise histórico-contextual, análise sociológica e reflexão ética.
 
 ## 2. A Cena que Permanece na Memória

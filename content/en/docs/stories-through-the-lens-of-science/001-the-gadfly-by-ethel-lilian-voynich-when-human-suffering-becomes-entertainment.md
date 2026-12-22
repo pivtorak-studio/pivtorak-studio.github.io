@@ -272,6 +272,7 @@ In this article, Ethel Lilian Voynich’s novel is examined through the perspect
 |**Disability Studies**|Stigmatisation, bodily objectification, exploitation, and the social construction of ideas about normality and difference.|
 |**Social History**|The historical context of spectacles featuring people with physical differences and the commercialisation of the human body.|
 |**Ethics**|Human dignity, moral responsibility, and the limits of what is acceptable as entertainment.|
+
 **Methods of Analysis:** literary interpretation, historical-contextual analysis, sociological analysis, and ethical reflection.
 
 ## 2. The Scene That Remains

@@ -260,7 +260,21 @@ Some books leave us with entire philosophical systems, while others leave us wit
 
 Why can another person's suffering become a spectacle? How does society learn to see a person not as an individual, but as an unusual body? And what can literature reveal about human dignity, exploitation, and the limits of compassion?
 
-## 1. The Scene That Remains
+## 1. Scientific Disciplines and Research Perspectives
+
+In this article, Ethel Lilian Voynich’s novel is examined through the perspectives of the following disciplines:
+
+|Discipline|Focus of the Analysis|
+|---|---|
+|**Literary Studies**|The literary representation of suffering, character portrayals, and the author's interpretation of human dignity.|
+|**Sociology**|Social attitudes towards bodily differences, social exclusion, and the transformation of a person into an object of spectacle.|
+|**Social Psychology**|Crowd behaviour, collective responses to humiliation, and the moral distance between spectators and the person who suffers.|
+|**Disability Studies**|Stigmatisation, bodily objectification, exploitation, and the social construction of ideas about normality and difference.|
+|**Social History**|The historical context of spectacles featuring people with physical differences and the commercialisation of the human body.|
+|**Ethics**|Human dignity, moral responsibility, and the limits of what is acceptable as entertainment.|
+**Methods of Analysis:** literary interpretation, historical-contextual analysis, sociological analysis, and ethical reflection.
+
+## 2. The Scene That Remains
 
 Ethel Lilian Voynich's novel contains two episodes that form a particularly revealing thematic pair.
 
@@ -282,7 +296,7 @@ Thus began two years of his work in the travelling show.
 
 These two scenes change the way we understand each other. At first, the reader sees the hunchback as a performer in a show. Later, we discover that behind such a spectacle there may be a human story of hunger, illness, desperation, and circumstances that leave little room for choice.
 
-## 2. The Human Body as a Spectacle
+## 3. The Human Body as a Spectacle
 
 For the organisers of the travelling show, Arthur was primarily not an individual, but a person with certain physical characteristics that could be used to attract an audience.
 
@@ -302,7 +316,7 @@ A physical characteristic does not, in itself, determine a person's worth. Howev
 
 In Arthur's case, his body becomes part of a commercial image. His personality recedes into the background, while his physical impairments become the very reason the audience comes to watch the show.
 
-## 3. The Economics of Exploitation
+## 4. The Economics of Exploitation
 
 Arthur's story cannot be reduced to the cruelty of a few individuals. It reveals a mechanism in which one person's economic dependence becomes an opportunity for others to make money.
 
@@ -318,7 +332,7 @@ Historians of freak shows — exhibitions of people with unusual physical charac
 
 The question, therefore, is not simply whether a person was paid for performing. We must also ask what circumstances led them to accept such work, who controlled their public image, and who received the greatest benefit.
 
-## 4. The Audience and the Cruelty of Spectacle
+## 5. The Audience and the Cruelty of Spectacle
 
 Perhaps the most disturbing aspect of this story is not only the behaviour of the organisers, but also the reaction of the audience.
 
@@ -336,7 +350,7 @@ A form of moral distance emerges: the person in the arena is no longer perceived
 
 This is one of the novel's most powerful ideas: cruelty can exist not only in the actions of those who inflict pain, but also in the pleasure of those who watch.
 
-## 5. Disability, Stigma, and Social Exclusion
+## 6. Disability, Stigma, and Social Exclusion
 
 In the novel, Arthur's physical impairments become the reason other people begin to see him not as an equal, but as someone who can be displayed, mocked, and used.
 
@@ -350,7 +364,7 @@ This is an important shift in how we understand the problem. It allows us to see
 
 In Arthur's case, humiliation becomes part of everyday life. He is not merely doing a job he dislikes. He is forced to exist in an environment where his pain and appearance are used to satisfy other people's curiosity.
 
-## 6. From the Nineteenth Century to Today
+## 7. From the Nineteenth Century to Today
 
 The events of the novel take place in the nineteenth century — an era when travelling shows, circus performances, and freak shows were part of popular entertainment culture.
 
@@ -366,7 +380,7 @@ Yet the underlying problem has not disappeared.
 
 Today, another person's physical characteristics can become an object of ridicule on social media, material for sensational publications, or a way of attracting an audience's attention. The technologies and formats have changed, but the question remains: do we see a human being in front of us, or merely an unusual image that can be used for entertainment?
 
-## 7. What the Novel Makes Us See
+## 8. What the Novel Makes Us See
 
 The episode involving the travelling show occupies a relatively small part of the novel, but it carries particular significance for understanding Arthur.
 
@@ -387,16 +401,6 @@ Perhaps the greatest value of this episode lies precisely in the fact that it do
 
 ## P.S.
 
-When I was eleven, I did not yet know the concepts of “stigmatisation”, “objectification”, “social exclusion”, or “economic exploitation”. I could not explain why this episode affected me so deeply.
-
-But I remembered it.
-
-Perhaps literature has a special quality: sometimes it leaves us with questions long before we acquire the knowledge needed to answer them.
-
-Many years have passed. Now I can look at this scene through the lens of science, find names for the phenomena it depicts, explore its historical context, and recognise the broader social mechanisms at work.
-
-But the original feeling needed no explanation.
-
 **Human suffering should never become entertainment.**
 
 **Alt-text:**  
@@ -406,7 +410,6 @@ _The Gadfly by Ethel Lilian Voynich: When Human Suffering Becomes Entertainment 
 © Anna Pivtorak (Kostyuk)
 
 ---
-
 ## Sources
 
 1. Ethel Lilian Voynich, _The Gadfly_ — [the text of the novel, particularly Arthur's account of working in a travelling show and Gemma's conversation with the Gadfly after the performance.](https://www.fulltextarchive.com/book/The-Gadfly/5/)     

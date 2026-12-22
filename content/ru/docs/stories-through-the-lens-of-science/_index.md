@@ -154,7 +154,7 @@ seo: true
 distribution: true
 search: indexed
 bookCollapseSection: true
-show_in_series_projects: true
+show_in_series_research: true
 ---
 
 <script type="application/ld+json">

@@ -413,7 +413,7 @@ _O Gadfly, de Ethel Lilian Voynich: Quando o Sofrimento Humano se Torna um Espec
 © Anna Pivtorak (Kostyuk)
 
 ---
-## Fontes
+## Publicações relacionadas
 
 1. Ethel Lilian Voynich, _The Gadfly_ — [o texto do romance, em particular o relato de Arthur sobre o trabalho num espectáculo itinerante e a conversa entre Gemma e o Moscardo após a actuação.](https://www.fulltextarchive.com/book/The-Gadfly/5/)   
 2. Nadja Durbach, _Spectacle of Deformity: Freak Shows and Modern British Culture_ — [a história dos _freak shows_, as percepções públicas das diferenças corporais e a construção cultural do «outro».](https://academic.oup.com/california-scholarship-online/book/23228)  
@@ -423,4 +423,6 @@ _O Gadfly, de Ethel Lilian Voynich: Quando o Sofrimento Humano se Torna um Espec
 6. MemoryOn - [The Gadfly by Ethel Lilian Voynich — Arthur Burton: Character and Fate](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-arthur-burton-character-and-fate?pageId=6b26dafbf5e4c9000b3efcdd)   
 7. MemoryOn - [The Gadfly by Ethel Lilian Voynich — Gemma: Beliefs, Feelings and Choices](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-gemma-beliefs-feelings-and-choices?pageId=6b283e3fcd5f34000b302d18)   
 8. MemoryOn - [The Gadfly by Ethel Lilian Voynich — Montanelli: Faith and Inner Conflict](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-montanelli-faith-and-inner-conflict?pageId=6b292df064d05b000cb679dc)   
+9. Pivtorak.Studio - [O Gadfly, de Ethel Lilian Voynich: Lorenzo Montanelli — Entre a Fé, o Amor Paternal e a Tragédia da Escolha Moral | Histórias através da Lente da Ciência](https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/002-the-gadfly-by-ethel-lilian-voynich-lorenzo-montanelli-between-faith-a-fathers-love-and-the-tragedy-of-moral-choice/)
+
 

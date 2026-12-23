@@ -413,7 +413,7 @@ _«Овод» Этель Лилиан Войнич: когда человече�
 © Анна Пивторак (Костюк)
 
 ---
-## Источники
+## Связанные публикации
 
 1. Этель Лилиан Войнич, _The Gadfly_ — [текст романа, в частности рассказ Артура о работе в бродячем балагане и разговор Джеммы с Оводом после представления.](https://www.fulltextarchive.com/book/The-Gadfly/5/)        
 2. Nadja Durbach, _Spectacle of Deformity: Freak Shows and Modern British Culture_ — [история _freak shows_, общественное восприятие телесных отличий и культурное конструирование образа «другого».](https://academic.oup.com/california-scholarship-online/book/23228)   
@@ -423,6 +423,7 @@ _«Овод» Этель Лилиан Войнич: когда человече�
 6. MemoryOn - [«Овод» Этель Лилиан Войнич — Артур Бертон: характер и судьба](https://memoryon.net/ru/pages/ovod-etel-lilian-vojnich-artur-berton-harakter-i-sudba?pageId=6b26dc13f5e4c9000b3efd8e)    
 7. MemoryOn - [«Овод» Этель Лилиан Войнич — Джемма: убеждения, чувства и выбор](https://memoryon.net/ru/pages/ovod-etel-lilian-vojnich-dzhemma-ubezhdeniya-chuvstva-i-vybor?pageId=6b283ee9cd5f34000b302e39)    
 8. MemoryOn - [«Овод» Этель Лилиан Войнич — Монтанелли: вера и внутренний конфликт](https://memoryon.net/ru/pages/ovod-etel-lilian-vojnich-montanelli-vera-i-vnutrennij-konflikt?pageId=6b292ea3f5e4c9000b3fb458)   
+9. Pivtorak.Studio - [«Овод» Этель Лилиан Войнич: Лоренцо Монтанелли — между верой, отцовской любовью и трагедией морального выбора | Истории сквозь призму науки](https://pivtorak.studio/uk/docs/stories-through-the-lens-of-science/002-the-gadfly-by-ethel-lilian-voynich-lorenzo-montanelli-between-faith-a-fathers-love-and-the-tragedy-of-moral-choice/)
    
    
 

@@ -424,5 +424,6 @@ _O Gadfly, de Ethel Lilian Voynich: Quando o Sofrimento Humano se Torna um Espec
 7. MemoryOn - [The Gadfly by Ethel Lilian Voynich — Gemma: Beliefs, Feelings and Choices](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-gemma-beliefs-feelings-and-choices?pageId=6b283e3fcd5f34000b302d18)   
 8. MemoryOn - [The Gadfly by Ethel Lilian Voynich — Montanelli: Faith and Inner Conflict](https://memoryon.net/pages/the-gadfly-by-ethel-lilian-voynich-montanelli-faith-and-inner-conflict?pageId=6b292df064d05b000cb679dc)   
 9. Pivtorak.Studio - [O Gadfly, de Ethel Lilian Voynich: Lorenzo Montanelli — Entre a Fé, o Amor Paternal e a Tragédia da Escolha Moral | Histórias através da Lente da Ciência](https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/002-the-gadfly-by-ethel-lilian-voynich-lorenzo-montanelli-between-faith-a-fathers-love-and-the-tragedy-of-moral-choice/)
+10. Pivtorak.Studio - [O Gadfly, de Ethel Lilian Voynich: O Nascimento do Gadfly — Trauma, Identidade e Transformação de Arthur Burton | Histórias através da Lente da Ciência](https://pivtorak.studio/pt/docs/stories-through-the-lens-of-science/003-the-gadfly-by-ethel-lilian-voynich-the-making-of-the-gadfly-trauma-identity-and-the-transformation-of-arthur-burton/)
 
 

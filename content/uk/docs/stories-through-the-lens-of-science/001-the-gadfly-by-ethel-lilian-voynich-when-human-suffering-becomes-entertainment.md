@@ -425,4 +425,5 @@ _«Овод» Етель Ліліан Войнич: коли людське ст
 7. MemoryOn - [«Овод» Етель Ліліан Войнич — Джемма: переконання, почуття та вибір](https://memoryon.net/uk/pages/ovod-etel-lilian-vojnich-dzhemma-perekonannya-pochuttya-ta-vibir?pageId=6b283da2cd5f34000b302cf3)   
 8. MemoryOn - [«Овод» Етель Ліліан Войнич — Монтанеллі: віра та внутрішній конфлікт](https://memoryon.net/uk/pages/ovod-etel-lilian-vojnich-montanelli-vira-ta-vnutrishnij-konflikt?pageId=6b292d3264d05b000cb6794a)  
 9. Pivtorak.Studio - [«Овод» Етель Ліліан Войнич: Лоренцо Монтанеллі — між вірою, батьківською любов'ю та трагедією морального вибору | Історії крізь призму науки](https://pivtorak.studio/uk/docs/stories-through-the-lens-of-science/002-the-gadfly-by-ethel-lilian-voynich-lorenzo-montanelli-between-faith-a-fathers-love-and-the-tragedy-of-moral-choice/)
+10. Pivtorak.Studio - [«Овод» Етель Ліліан Войнич: Народження Овода — травма, ідентичність і перетворення Артура Бертона | Історії крізь призму науки](https://pivtorak.studio/uk/docs/stories-through-the-lens-of-science/003-the-gadfly-by-ethel-lilian-voynich-the-making-of-the-gadfly-trauma-identity-and-the-transformation-of-arthur-burton/)
 

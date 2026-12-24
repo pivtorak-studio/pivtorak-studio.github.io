@@ -212,4 +212,6 @@ A spiral-bound notebook lies diagonally on a sunlit wooden desk. On its clean, c
 _Living Topography. A New Coordinate System. AP | Pivtorak.Studio. 10.12.2026_    
 © Anna Pivtorak (Kostyuk)
 
-The session was facilitated by **Hugo Direito Dias**.
+*Facilitator's Note*   
+The session was facilitated by **Hugo Direito Dias**, who kindly shared his preparation notes for this meeting.    
+The planned activities may be adapted to the group and to the moment.

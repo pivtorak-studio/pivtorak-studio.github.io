@@ -347,7 +347,7 @@ Arthur Burton's transformation is not a simple journey from weakness to strength
 
 And perhaps this is precisely why the Gadfly remains such a contradictory figure: he demonstrates not only what a person can endure when their world collapses, but also how much of their former self they may lose while trying to build a new one.
 
-## Afterword
+## P.S.
 
 Arthur Burton's story invites us to reflect on just how profoundly life circumstances can transform human identity.
 

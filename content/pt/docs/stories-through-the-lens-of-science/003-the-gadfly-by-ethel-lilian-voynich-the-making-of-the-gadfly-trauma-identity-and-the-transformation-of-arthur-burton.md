@@ -347,7 +347,7 @@ A transformação de Arthur Burton não é uma simples passagem da fraqueza para
 
 E talvez seja precisamente por isso que o Gadfly continua a ser uma figura tão contraditória: demonstra não apenas aquilo que uma pessoa é capaz de suportar quando o seu mundo desmorona, mas também quanto de si própria pode perder ao tentar construir uma nova identidade.
 
-## Posfácio
+## P.S.
 
 A história de Arthur Burton convida-nos a reflectir sobre a profundidade com que as circunstâncias da vida podem transformar a identidade humana.
 

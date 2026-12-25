@@ -2,6 +2,7 @@
 image: /images/process-diary-20251112.webp
 title: 20251112 WhatAreYouBornFor. RU-BUTCHERS
 weight: 20251112
+draft: true
 ---
 
 ![WhatAreYouBornFor. RU-BUTCHERS](/images/process-diary-20251112.webp)

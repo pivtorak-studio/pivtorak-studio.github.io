@@ -138,7 +138,9 @@ search: indexed
 
 ![_Signal Through the Whiteout | The Majestic Discipline. AP | Pivtorak.Studio. 28.12.2026_ © Anna Pivtorak (Kostyuk)](/images/the-majestic-discipline-053-signal-through-the-whiteout.webp)
 
-In a polar storm, a curtain of snow can erase the contours of the landscape and deprive a traveller of familiar reference points, yet the loss of visibility does not mean that all coordinates have disappeared: reindeer maintain contact within the herd not only through sight, but also through auditory and olfactory signals that become important when visibility is poor. This image reveals a broader strategy — amid information overload, crisis and uncertainty, distinguishing meaningful signals from background noise, identifying stable reference points, and restoring a route not by controlling every detail, but by recognising the underlying structure that makes it possible to maintain direction.
+In a polar storm, a curtain of snow can erase the contours of the landscape and deprive a traveller of familiar reference points, yet the loss of visibility does not mean that all coordinates have disappeared: reindeer maintain contact within the herd not only through sight, but also through auditory and olfactory signals that become important when visibility is poor. 
+
+This image reveals a broader strategy — amid information overload, crisis and uncertainty, distinguishing meaningful signals from background noise, identifying stable reference points, and restoring a route not by controlling every detail, but by recognising the underlying structure that makes it possible to maintain direction.
 
 ## The Symbol
 

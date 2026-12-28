@@ -124,7 +124,9 @@ search: indexed
 
 ![_The Ultraviolet Lens | The Majestic Discipline. AP | Pivtorak.Studio. 28.12.2026_ © Anna Pivtorak (Kostyuk)](/images/the-majestic-discipline-052-the-ultraviolet-lens.webp)
 
-The natural world contains information that does not always enter the range of human perception. In the Arctic winter, the reindeer's visual system responds to ultraviolet wavelengths, revealing contrasts in snow and vegetation that ordinary human vision cannot detect; this remarkable adaptation invites us to question the boundaries of our own observation and the assumptions built upon it: what appears uniform may hold meaningful distinctions, and what seems absent may simply remain beyond the reach of the instruments through which we look, before accepting first impressions as complete.
+The natural world contains information that does not always enter the range of human perception. 
+
+In the Arctic winter, the reindeer's visual system responds to ultraviolet wavelengths, revealing contrasts in snow and vegetation that ordinary human vision cannot detect; this remarkable adaptation invites us to question the boundaries of our own observation and the assumptions built upon it: what appears uniform may hold meaningful distinctions, and what seems absent may simply remain beyond the reach of the instruments through which we look, before accepting first impressions as complete.
 
 ## The Symbol
 

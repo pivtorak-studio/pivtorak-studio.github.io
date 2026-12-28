@@ -147,7 +147,9 @@ search: indexed
 
 ![_A Lente Ultravioleta | A Disciplina Majestosa. AP | Pivtorak.Studio. 28.12.2026_ © Anna Pivtorak (Kostyuk)](/images/the-majestic-discipline-052-the-ultraviolet-lens.webp)
 
-O mundo natural contém informação que nem sempre está ao alcance da perceção humana. Nas condições do inverno árctico, o sistema visual da rena responde a comprimentos de onda ultravioleta, revelando contrastes na neve e na vegetação que a visão humana comum não consegue detetar; esta adaptação convida-nos a questionar os limites da nossa própria observação e as conclusões que construímos a partir dela: aquilo que parece uniforme pode esconder diferenças importantes, e aquilo que não vemos pode simplesmente estar para além do alcance dos instrumentos através dos quais observamos o mundo.
+O mundo natural contém informação que nem sempre está ao alcance da perceção humana. 
+
+Nas condições do inverno árctico, o sistema visual da rena responde a comprimentos de onda ultravioleta, revelando contrastes na neve e na vegetação que a visão humana comum não consegue detetar; esta adaptação convida-nos a questionar os limites da nossa própria observação e as conclusões que construímos a partir dela: aquilo que parece uniforme pode esconder diferenças importantes, e aquilo que não vemos pode simplesmente estar para além do alcance dos instrumentos através dos quais observamos o mundo.
 
 ## O Símbolo
 

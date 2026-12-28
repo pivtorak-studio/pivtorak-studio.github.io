@@ -137,7 +137,9 @@ search: indexed
 
 ![_Sinal Através da Tempestade Branca | A Disciplina Majestosa. AP | Pivtorak.Studio. 28.12.2026_ © Anna Pivtorak (Kostyuk)](/images/the-majestic-discipline-053-signal-through-the-whiteout.webp)
 
-Nas tempestades polares, uma cortina de neve pode apagar os contornos da paisagem e privar quem viaja dos seus pontos de referência habituais, mas a perda de visibilidade não significa que todas as coordenadas tenham desaparecido: as renas mantêm o contacto dentro do grupo não apenas através da visão, mas também por meio de sinais sonoros e olfativos, importantes quando a visibilidade é reduzida. Esta imagem revela uma estratégia mais ampla — no meio da sobrecarga de informação, da crise e da incerteza, distinguir os sinais relevantes do ruído de fundo, identificar pontos de referência estáveis e reconstruir um percurso, não através do controlo de cada detalhe, mas reconhecendo a estrutura subjacente que permite manter a orientação.
+Nas tempestades polares, uma cortina de neve pode apagar os contornos da paisagem e privar quem viaja dos seus pontos de referência habituais, mas a perda de visibilidade não significa que todas as coordenadas tenham desaparecido: as renas mantêm o contacto dentro do grupo não apenas através da visão, mas também por meio de sinais sonoros e olfativos, importantes quando a visibilidade é reduzida. 
+
+Esta imagem revela uma estratégia mais ampla — no meio da sobrecarga de informação, da crise e da incerteza, distinguir os sinais relevantes do ruído de fundo, identificar pontos de referência estáveis e reconstruir um percurso, não através do controlo de cada detalhe, mas reconhecendo a estrutura subjacente que permite manter a orientação.
 
 ## O Símbolo
 

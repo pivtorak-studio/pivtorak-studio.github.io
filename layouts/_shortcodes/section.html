@@ -23,7 +23,8 @@
   <section class="hierarchical-page-list__item{{ if not $image }} hierarchical-page-list__item--text-only{{ end }}">
   {{- end }}
     {{ with $image }}
-      <img class="{{ if $isStudioOverview }}studio-overview-item__thumbnail{{ else }}hierarchical-page-list__thumbnail{{ end }}" src="{{ . | safeURL }}" alt="{{ $page.Params.alt | default "" }}" loading="lazy" decoding="async">
+      {{ $class := cond $isStudioOverview "studio-overview-item__thumbnail" "hierarchical-page-list__thumbnail" }}
+      {{ partial "responsive-image.html" (dict "src" . "alt" ($page.Params.alt | default "") "class" $class "role" "small-thumbnail" "sizes" "(max-width: 600px) 80px, 128px" "loading" "lazy") }}
     {{ end }}
     <div class="{{ if $isStudioOverview }}studio-overview-item__text{{ else }}hierarchical-page-list__text{{ end }}">
       <h2><a href="{{ .RelPermalink }}">{{ partial "docs/title" . }}</a></h2>

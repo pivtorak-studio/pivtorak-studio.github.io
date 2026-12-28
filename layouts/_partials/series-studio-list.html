@@ -6,7 +6,7 @@
   {{- range . }}
     <section class="series-studio-item series-list-item{{ if not .Params.image }} series-list-item--text-only{{ end }}">
       {{ if .Params.image }}
-        <img class="series-list-item__thumbnail" src="{{ .Params.image | safeURL }}" alt="{{ .Params.alt }}" loading="lazy" decoding="async">
+        {{ partial "responsive-image.html" (dict "src" .Params.image "alt" .Params.alt "class" "series-list-item__thumbnail" "role" "thumbnail" "sizes" "(max-width: 600px) 80px, 128px" "loading" "lazy") }}
       {{ end }}
       <div class="series-list-item__text">
         <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>

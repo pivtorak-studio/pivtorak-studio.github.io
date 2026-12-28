@@ -1,0 +1,21 @@
+{{- $src := .Destination -}}
+{{- $url := urls.Parse $src -}}
+{{- $isLocalImage := and (not $url.IsAbs) (eq $url.Host "") (strings.HasPrefix $url.Path "/images/") -}}
+{{- if $isLocalImage -}}
+  {{- $query := $url.Query -}}
+  {{- /* Optional explicit metadata: ?role=hero&priority=high */ -}}
+  {{- partial "responsive-image.html" (dict
+    "src" $src
+    "alt" .PlainText
+    "title" .Title
+    "role" ($query.Get "role")
+    "priority" ($query.Get "priority")
+  ) -}}
+{{- else -}}
+  {{- partial "responsive-image.html" (dict
+    "src" $src
+    "alt" .PlainText
+    "title" .Title
+  ) -}}
+{{- end -}}
+{{- /* Chomp trailing whitespace so inline images retain Markdown spacing. */ -}}

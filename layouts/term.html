@@ -13,7 +13,7 @@
       <div class="book-post-container book-post-container--term-list{{ if not .Params.image }} book-post-container--text-only{{ end }} flex gap">
         {{ with $page.Params.image }}
           <div class="book-post-thumbnail">
-            <img src="{{ . }}" alt="{{ $page.Params.alt }}" loading="lazy" />
+            {{ partial "responsive-image.html" (dict "src" . "alt" $page.Params.alt "role" "thumbnail" "sizes" "(max-width: 600px) 80px, 128px" "loading" "lazy") }}
           </div>
         {{ end }}
 

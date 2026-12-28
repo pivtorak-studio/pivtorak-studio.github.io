@@ -1,0 +1,66 @@
+{{- $src := .src | default "" -}}
+{{- $alt := .alt | default "" -}}
+{{- $title := .title | default "" -}}
+{{- $class := .class | default "" -}}
+{{- $role := .role | default "article" -}}
+{{- $priority := .priority | default "auto" -}}
+{{- $allowedRoles := slice "article" "thumbnail" "hero" "small-thumbnail" -}}
+{{- if not (in $allowedRoles $role) -}}
+  {{- $role = "article" -}}
+{{- end -}}
+{{- if not (in (slice "high" "low" "auto") $priority) -}}
+  {{- $priority = "auto" -}}
+{{- end -}}
+
+{{- $sizes := .sizes -}}
+{{- if not $sizes -}}
+  {{- if eq $role "hero" -}}
+    {{- $sizes = "100vw" -}}
+  {{- else if eq $role "thumbnail" -}}
+    {{- $sizes = "(max-width: 600px) 50vw, 320px" -}}
+  {{- else if eq $role "small-thumbnail" -}}
+    {{- $sizes = "40px" -}}
+  {{- else -}}
+    {{- $sizes = "(max-width: 600px) 100vw, 260px" -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $loading := .loading -}}
+{{- if not $loading -}}
+  {{- if eq $role "hero" -}}
+    {{- $loading = "eager" -}}
+  {{- else if or (eq $role "thumbnail") (eq $role "small-thumbnail") -}}
+    {{- $loading = "lazy" -}}
+  {{- else -}}
+    {{- $loading = "auto" -}}
+  {{- end -}}
+{{- end -}}
+{{- if eq $priority "high" -}}
+  {{- $loading = "eager" -}}
+{{- else if eq $priority "low" -}}
+  {{- $loading = "lazy" -}}
+{{- end -}}
+{{- $decoding := .decoding | default "async" -}}
+
+{{- $url := urls.Parse $src -}}
+{{- $localPath := $url.Path -}}
+{{- $isLocalImage := and (not $url.IsAbs) (eq $url.Host "") (strings.HasPrefix $localPath "/images/") (not (strings.Contains $localPath "/../")) -}}
+{{- $image := false -}}
+{{- $srcset := slice -}}
+{{- if $isLocalImage -}}
+  {{- $resourcePath := printf "images/%s" (strings.TrimPrefix "/images/" $localPath) -}}
+  {{- $image = resources.Get $resourcePath -}}
+{{- end -}}
+{{- if and $image (reflect.IsImageResourceProcessable $image) -}}
+  {{- range (slice 400 800 1200 1600) -}}
+    {{- if lt . $image.Width -}}
+      {{- $variant := $image.Resize (printf "%dx" .) -}}
+      {{- $srcset = $srcset | append (printf "%s %dw" $variant.RelPermalink $variant.Width) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if gt $image.Width 0 -}}
+    {{- $srcset = $srcset | append (printf "%s %dw" $src $image.Width) -}}
+  {{- end -}}
+{{- end -}}
+
+<img{{ with $class }} class="{{ . }}"{{ end }} src="{{ $src | safeURL }}"{{ if and $image (gt (len $srcset) 0) }} srcset="{{ delimit $srcset ", " }}" sizes="{{ $sizes }}" width="{{ $image.Width }}" height="{{ $image.Height }}"{{ end }} alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} loading="{{ $loading }}" decoding="{{ $decoding }}"{{ if ne $priority "auto" }} fetchpriority="{{ $priority }}"{{ end }}>

@@ -14,7 +14,7 @@
   {{ range sort $pages "Date" "desc" }}
     <article class="visual-archive-card">
       <a class="visual-archive-card__image" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
-        <img src="{{ .Params.image | safeURL }}" alt="{{ with .Params.alt }}{{ . }}{{ else }}{{ .Title }}{{ end }}" loading="lazy" decoding="async">
+        {{ partial "responsive-image.html" (dict "src" .Params.image "alt" (or .Params.alt .Title) "role" "thumbnail" "sizes" "(max-width: 700px) 100vw, 544px" "loading" "lazy") }}
       </a>
       <div class="visual-archive-card__body">
         <h2 class="visual-archive-card__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>

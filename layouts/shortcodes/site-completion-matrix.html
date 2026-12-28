@@ -45,7 +45,7 @@
     {{ $imagePath := strings.TrimPrefix "/" . }}
     {{ if fileExists (printf "static/%s" $imagePath) }}
       <span class="site-completion-matrix__thumbnail-frame">
-        <img class="site-completion-matrix__thumbnail" src="{{ . | safeURL }}" alt="{{ $page.Params.alt | default "" }}" width="40" height="40" loading="lazy" decoding="async">
+        {{ partial "responsive-image.html" (dict "src" . "alt" ($page.Params.alt | default "") "class" "site-completion-matrix__thumbnail" "role" "small-thumbnail" "sizes" "40px" "loading" "lazy") }}
       </span>
     {{ end }}
   {{ end }}
@@ -91,7 +91,7 @@
     {{ $imagePath := strings.TrimPrefix "/" . }}
     {{ if fileExists (printf "static/%s" $imagePath) }}
       <span class="site-completion-matrix__thumbnail-frame">
-        <img class="site-completion-matrix__thumbnail" src="{{ . | safeURL }}" alt="{{ $page.Params.alt | default "" }}" width="40" height="40" loading="lazy" decoding="async">
+        {{ partial "responsive-image.html" (dict "src" . "alt" ($page.Params.alt | default "") "class" "site-completion-matrix__thumbnail" "role" "small-thumbnail" "sizes" "40px" "loading" "lazy") }}
       </span>
     {{ end }}
   {{ end }}

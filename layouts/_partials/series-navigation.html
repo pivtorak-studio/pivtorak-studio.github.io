@@ -42,7 +42,7 @@
             {{ with .Params.image }}
               {{ $image := . }}
               {{ if reflect.IsSlice $image }}{{ $image = index $image 0 }}{{ end }}
-              <img class="series-map__thumbnail" src="{{ $image | safeURL }}" alt="{{ $page.Params.alt | default "" }}" loading="lazy" decoding="async">
+              {{ partial "responsive-image.html" (dict "src" $image "alt" ($page.Params.alt | default "") "class" "series-map__thumbnail" "role" "small-thumbnail" "sizes" "40px" "loading" "lazy") }}
             {{ end }}
             <a href="{{ .RelPermalink }}">
               {{ printf "%03d" .Params.series_index }}. {{ .LinkTitle }}

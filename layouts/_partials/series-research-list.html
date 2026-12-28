@@ -6,7 +6,7 @@
   {{- range . }}
     <section class="series-research-item">
       {{ if .Params.image }}
-        <img class="series-research-item__thumbnail" src="{{ .Params.image | safeURL }}" alt="{{ .Params.alt }}" loading="lazy" decoding="async">
+        {{ partial "responsive-image.html" (dict "src" .Params.image "alt" .Params.alt "class" "series-research-item__thumbnail" "role" "thumbnail" "sizes" "(max-width: 600px) 80px, 128px" "loading" "lazy") }}
       {{ end }}
       <div class="series-research-item__text">
         <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>

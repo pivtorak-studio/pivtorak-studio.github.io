@@ -24,6 +24,45 @@ enableRobotsTXT = true
     contentDir = 'content/ru'
     weight = 4
 
+[module]
+  [[module.mounts]]
+    source = 'content/uk'
+    target = 'content'
+    sites = { matrix = { languages = ['uk'] } }
+  [[module.mounts]]
+    source = 'content/en'
+    target = 'content'
+    sites = { matrix = { languages = ['en'] } }
+  [[module.mounts]]
+    source = 'content/pt'
+    target = 'content'
+    sites = { matrix = { languages = ['pt'] } }
+  [[module.mounts]]
+    source = 'content/ru'
+    target = 'content'
+    sites = { matrix = { languages = ['ru'] } }
+  [[module.mounts]]
+    source = 'data'
+    target = 'data'
+  [[module.mounts]]
+    source = 'layouts'
+    target = 'layouts'
+  [[module.mounts]]
+    source = 'i18n'
+    target = 'i18n'
+  [[module.mounts]]
+    source = 'archetypes'
+    target = 'archetypes'
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'static'
+    target = 'static'
+  [[module.mounts]]
+    source = 'static/images'
+    target = 'assets/images'
+
 [params]
   BookFavicon = "images/favicon.svg"
   author = 'Anna Pivtorak'

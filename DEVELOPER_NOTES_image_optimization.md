@@ -1,0 +1,496 @@
+# DEVELOPER NOTES --- Image Optimization
+
+## 1. Purpose
+
+Pivtorak.Studio uses a shared image-processing and rendering pipeline
+for local image assets.
+
+The purpose of this system is to reduce image transfer sizes, provide
+responsive image candidates for different display sizes, preserve the
+original image assets and URLs, and keep image rendering consistent
+across Markdown content and site-local templates.
+
+This document records the implemented architecture, usage rules and
+validation results from the Image Optimization project.
+
+It is a technical reference for future development. It does not imply
+that every legacy image reference or every image on the site has been
+individually reviewed.
+
+## 2. Scope and Completion Status
+
+The main image-optimization implementation was completed in four phases:
+
+1.  **Infrastructure** --- configured Hugo mounts so the existing local
+    image collection can be used by Hugo Image Processing while
+    remaining available at its original public paths.
+2.  **Shared Renderer** --- introduced a reusable responsive-image
+    partial and a Markdown image render hook.
+3.  **Custom Template Migration** --- migrated the identified site-local
+    templates and shortcodes to the shared renderer.
+4.  **Performance & Regression Audit** --- tested representative page
+    types, responsive candidates, image transfer sizes, multilingual
+    output and selected SEO metadata.
+
+The four implementation and audit phases were reviewed and accepted.
+
+The main optimization pipeline is considered implemented. Remaining
+legacy image-reference corrections and any future image-specific
+refinements should be tracked as separate maintenance tasks.
+
+## 3. Image Source and Hugo Architecture
+
+### 3.1 Source of truth
+
+The existing image collection remains in:
+
+``` text
+static/images/
+```
+
+The public image paths remain unchanged, for example:
+
+``` text
+/images/example.webp
+```
+
+Existing source files are not replaced by generated responsive variants.
+
+### 3.2 Hugo mounts
+
+The image directory is additionally mounted into Hugo's asset
+filesystem:
+
+``` toml
+[[module.mounts]]
+source = 'static'
+target = 'static'
+
+[[module.mounts]]
+source = 'static/images'
+target = 'assets/images'
+```
+
+The repository's complete mount configuration must be preserved when
+changing these entries. Do not remove or replace other existing mounts
+or language content mappings.
+
+This dual-mount arrangement allows the same source image to be:
+
+-   published from its original static path;
+-   processed through Hugo Image Processing as an asset.
+
+Do not create language-specific copies of the same shared image solely
+to support responsive processing.
+
+## 4. Shared Rendering Components
+
+### 4.1 Responsive image partial
+
+Primary implementation:
+
+``` text
+layouts/_partials/responsive-image.html
+```
+
+This partial is the shared renderer for local image assets.
+
+It supports the following rendering roles:
+
+-   `article`
+-   `thumbnail`
+-   `hero`
+-   `small-thumbnail`
+
+The partial generates responsive image candidates from the source image,
+preserves the source aspect ratio, and avoids upscaling an image beyond
+its available dimensions.
+
+The current responsive candidate widths are:
+
+``` text
+400, 800, 1200, 1600
+```
+
+Only candidates that can be produced without upscaling are used. The
+original source remains available as a fallback.
+
+The partial also supports an optional CSS class so that a component can
+preserve its existing styling hooks while using the shared image
+pipeline.
+
+### 4.2 Markdown image render hook
+
+Implementation:
+
+``` text
+layouts/_markup/render-image.html
+```
+
+The render hook routes supported local `/images/...` Markdown images
+through the shared responsive-image partial.
+
+It preserves the Markdown image's alternative text and title where
+provided.
+
+External images and unresolved local image paths use a safe fallback
+rather than being sent through the local Hugo asset-processing pipeline.
+
+### 4.3 Shared-renderer principle
+
+New site-local templates that render local image assets should use the
+shared partial rather than introduce a separate image-processing
+implementation.
+
+Do not duplicate responsive-image logic in individual templates.
+
+## 5. Responsive Image Standard
+
+### 5.1 Source and output
+
+-   Keep original image assets in `static/images/`.
+-   Use the existing WebP assets where available.
+-   Generate responsive variants through Hugo Image Processing.
+-   Preserve the original public image URL.
+-   Preserve the original image's aspect ratio.
+-   Do not upscale smaller source images.
+-   Do not create per-language duplicates when the source image is
+    shared.
+
+### 5.2 Candidate widths
+
+The shared renderer currently supports candidate widths of:
+
+-   400 px
+-   800 px
+-   1200 px
+-   1600 px
+
+The actual candidates depend on the source image dimensions. A candidate
+wider than the source must not be generated by upscaling.
+
+### 5.3 `srcset` and `sizes`
+
+Responsive output must describe the available candidates through
+`srcset` and provide an appropriate `sizes` value for the image's
+rendering role.
+
+The `sizes` value should reflect the component's actual display width,
+not simply the source image dimensions.
+
+When introducing a new image context, inspect its layout at the relevant
+breakpoints and select the correct role and display-size assumptions.
+
+## 6. Image Roles and Loading Behaviour
+
+Use the role that matches the image's purpose and display context.
+
+  Role                Intended use
+  ------------------- -------------------------------------------
+  `article`           Images within article or Markdown content
+  `thumbnail`         Standard list and navigation thumbnails
+  `hero`              Prominent page or hero imagery
+  `small-thumbnail`   Compact thumbnails in dense components
+
+Loading and priority must reflect the image's position and importance:
+
+-   Below-the-fold images should normally be lazy-loaded.
+-   A genuinely above-the-fold, critical image may require eager loading
+    and high fetch priority.
+-   Do not mark every image as high priority.
+-   Do not assign high priority to ordinary list thumbnails.
+-   Avoid loading large image candidates when a smaller candidate is
+    sufficient for the rendered dimensions.
+
+The audit confirmed that migrated custom-template thumbnails were
+lazy-loaded and none was assigned high priority.
+
+The audit did not establish a universal high-priority hint for all LCP
+images. Any future `fetchpriority="high"` change should be based on
+page-level verification of the actual LCP element.
+
+## 7. Migrated Custom Templates
+
+The following site-local templates were migrated to the shared
+responsive-image partial:
+
+``` text
+layouts/term.html
+layouts/shortcodes/visual-archive.html
+layouts/shortcodes/site-completion-matrix.html
+layouts/_shortcodes/section.html
+layouts/_partials/series-navigation.html
+layouts/_partials/series-archive-list.html
+layouts/_partials/series-projects-list.html
+layouts/_partials/series-research-list.html
+layouts/_partials/series-studio-list.html
+layouts/_partials/series-tools-list.html
+```
+
+The migration was intended to preserve existing component structure and
+behaviour, including:
+
+-   wrappers and CSS classes;
+-   image paths and alternative text;
+-   content selection and ordering;
+-   links and navigation;
+-   component-specific thumbnail dimensions and layout.
+
+The shared renderer centralizes image delivery. It does not replace the
+layout responsibility of the individual component.
+
+## 8. SEO and Accessibility
+
+### 8.1 Alternative text
+
+-   Preserve meaningful `alt` text from Markdown or page metadata.
+-   Do not replace descriptive alternative text with filenames.
+-   Do not use the same generic alternative text for unrelated images.
+-   Decorative images should use appropriate empty alternative text
+    where the surrounding content already provides the necessary
+    information.
+
+### 8.2 Public image URLs and metadata
+
+The responsive pipeline must not silently change the original public
+image URL used by page metadata.
+
+Review image references in the following contexts when changing
+image-related templates or metadata:
+
+-   Front Matter image fields;
+-   Open Graph metadata;
+-   Twitter card metadata;
+-   JSON-LD structured data;
+-   canonical page metadata and any content-specific image references.
+
+The performance audit confirmed that representative canonical, Open
+Graph, Twitter and JSON-LD output remained consistent for the tested
+pages.
+
+This does not certify that every legacy JSON-LD image reference across
+the entire content collection is correct. Known stale references are
+tracked separately as image-reference cleanup.
+
+### 8.3 Multilingual content
+
+The shared pipeline supports the site's language outputs without
+creating separate processed copies for identical shared source images.
+
+The audit checked representative UK, EN, PT and RU output. Localized
+alternative text and page metadata should remain language-specific even
+when the underlying image file is shared.
+
+## 9. Implementation Rules
+
+Before changing image handling:
+
+1.  Identify whether the image is a local asset, an external image or an
+    unresolved reference.
+2.  For local images, use the shared responsive-image partial or the
+    Markdown render hook.
+3.  Select the correct role for the image's actual display context.
+4.  Preserve the existing source URL unless a separately reviewed
+    content correction is intended.
+5.  Preserve meaningful alternative text and Markdown title attributes.
+6.  Ensure `srcset` candidates do not upscale the source.
+7.  Set `sizes` according to the actual component layout.
+8.  Keep loading behaviour appropriate to the image's position and
+    importance.
+9.  Preserve existing component wrappers, CSS classes, links, ordering
+    and navigation.
+10. Do not modify theme files or unrelated image rules without a
+    demonstrated need.
+11. Do not create language-specific duplicates of shared image assets
+    without a clear requirement.
+12. Do not treat a missing image reference as permission to guess a
+    replacement filename.
+
+## 10. Validation Checklist
+
+Run the relevant checks after any change to the image pipeline or its
+consumers.
+
+### Build and repository checks
+
+-   Hugo production build succeeds for all active languages.
+-   `git diff --check` passes.
+-   No unrelated files or existing worktree changes are overwritten.
+-   Temporary test fixtures are removed.
+-   The original static image URLs remain available.
+
+### Image output
+
+-   Local image references render correctly.
+-   `srcset` contains only valid generated candidates.
+-   `sizes` reflects the rendered layout.
+-   Source aspect ratio is preserved.
+-   No image is upscaled.
+-   Intrinsic dimensions are present where required to reserve layout
+    space.
+-   Original image assets remain unchanged.
+-   Shared source images do not generate unnecessary language-specific
+    duplicates.
+
+### Loading and layout
+
+-   Above-the-fold and below-the-fold loading behaviour is appropriate.
+-   Critical-image priority is used selectively.
+-   Thumbnails retain their intended dimensions and component styling.
+-   Images do not introduce unexpected layout shifts.
+-   Desktop and mobile layouts are checked.
+
+### SEO and multilingual output
+
+-   Alternative text is preserved and meaningful.
+-   Original public image URLs remain valid.
+-   Representative Open Graph, Twitter and JSON-LD output is checked.
+-   UK, EN, PT and RU outputs are checked where applicable.
+-   Legacy or unresolved image references are reported separately rather
+    than silently replaced.
+
+### Performance
+
+Use Lighthouse or an equivalent repeatable test for representative page
+types.
+
+Record at least:
+
+-   device profile;
+-   page type and URL;
+-   performance score;
+-   LCP;
+-   FCP;
+-   CLS;
+-   TBT;
+-   Speed Index;
+-   image transfer bytes.
+
+Compare results cautiously. Network conditions, cache state, build
+output, content changes and test variability can affect Lighthouse
+results. A single run is an observation, not proof of causation.
+
+## 11. Implementation and Audit Results
+
+### 11.1 Phase 1 --- Infrastructure
+
+-   Configured the dual mount for the existing static image directory
+    and Hugo asset processing.
+-   Preserved original public image URLs.
+-   Verified that source files remained unchanged.
+-   Verified responsive variants on representative test images.
+-   Confirmed that shared variants could be reused across language
+    outputs.
+
+### 11.2 Phase 2 --- Shared Renderer
+
+-   Added `layouts/_partials/responsive-image.html`.
+-   Added `layouts/_markup/render-image.html`.
+-   Tested square, landscape, portrait and transparent images.
+-   Verified aspect-ratio preservation and no-upscaling behaviour.
+-   Verified safe fallback handling for external and unresolved image
+    paths.
+
+### 11.3 Phase 3 --- Custom Template Migration
+
+-   Migrated the ten templates listed in Section 7.
+-   Preserved component-specific structure and styling hooks.
+-   Verified multilingual builds.
+-   Confirmed that the migrated custom-template thumbnails were
+    lazy-loaded.
+-   Confirmed that the migration did not replace the original image
+    source files.
+
+### 11.4 Phase 4 --- Performance and Regression Audit
+
+The audit tested five representative page types: homepage, multi-image
+article, profile/docs, research and archive.
+
+The following transfer-size observations were recorded:
+
+  Page type               Mobile total image transfer before         After
+  --------------------- ------------------------------------ -------------
+  Homepage                                       1,018,127 B     656,344 B
+  Multi-image article                            6,448,516 B   1,381,563 B
+  Profile/docs                                     814,163 B     618,638 B
+  Research                                       1,470,622 B     810,110 B
+  Archive                                        1,243,130 B     691,787 B
+
+For the mobile LCP image, the recorded transfer sizes were:
+
+  Page type                  Before      After
+  --------------------- ----------- ----------
+  Homepage                445,101 B   83,318 B
+  Multi-image article     727,547 B   98,860 B
+  Profile/docs            239,884 B   44,359 B
+  Research                172,404 B   80,673 B
+  Archive                 130,807 B   60,468 B
+
+The audit also observed:
+
+-   responsive candidates were selected for mobile and desktop display
+    sizes;
+-   intrinsic dimensions matched the source image dimensions;
+-   no upscaling was observed;
+-   CLS was 0 in all sampled Lighthouse runs;
+-   representative multilingual image output and selected SEO metadata
+    remained functional.
+
+These results demonstrate substantial reductions in image transfer for
+the sampled pages. They should not be interpreted as a guarantee of
+identical results on every page, device or network.
+
+The Lighthouse performance scores varied between samples. Image transfer
+improvements should therefore be evaluated separately from the overall
+score, which is also affected by JavaScript execution, main-thread work
+and test conditions.
+
+## 12. Known Follow-up Items
+
+The main optimization pipeline is implemented and the four phases have
+been accepted. The following items remain separate maintenance or
+improvement work:
+
+1.  **Legacy image-reference cleanup:** some content files contain stale
+    image URLs, particularly in JSON-LD `image.url` fields. These
+    references require verified corrections.
+2.  **Unconfirmed image matches:** do not replace references where the
+    intended image has not been positively identified.
+3.  **Article loading review:** some multi-image Markdown articles
+    currently render images with `loading="auto"`. Review below-the-fold
+    behaviour and consider lazy loading where appropriate, without
+    delaying the actual LCP image.
+4.  **Critical-image priority:** consider explicit high fetch priority
+    only for verified LCP images on representative page types.
+5.  **Ongoing monitoring:** repeat performance and regression checks
+    after material changes to image handling, layouts or content
+    structure.
+
+These items do not invalidate the completed infrastructure, shared
+renderer, template migration or audit.
+
+## 13. Reference Files
+
+  -------------------------------------------------------------------------------
+  Area                                Implementation
+  ----------------------------------- -------------------------------------------
+  Hugo mount configuration            `hugo.toml`
+
+  Original image assets               `static/images/`
+
+  Shared responsive renderer          `layouts/_partials/responsive-image.html`
+
+  Markdown image render hook          `layouts/_markup/render-image.html`
+
+  Migrated custom templates           See Section 7
+  -------------------------------------------------------------------------------
+
+## 14. Core Principle
+
+**One shared image-delivery pipeline, multiple component-specific
+layouts.**
+
+Keep original image assets and public URLs stable. Generate responsive
+candidates through Hugo Image Processing. Use the shared renderer for
+local images, preserve accessibility and SEO metadata, and validate
+changes across page types and languages.

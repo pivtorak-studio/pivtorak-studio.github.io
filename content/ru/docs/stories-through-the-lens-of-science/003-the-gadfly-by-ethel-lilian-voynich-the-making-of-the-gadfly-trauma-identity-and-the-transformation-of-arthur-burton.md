@@ -179,7 +179,7 @@ search: indexed
 
 # «Овод» Этель Лилиан Войнич: Рождение Овода — травма, идентичность и превращение Артура Бертона | Истории сквозь призму науки
 
-![_«Овод» Этель Лилиан Войнич: Рождение Овода — травма, идентичность и превращение Артура Бертона | Истории сквозь призму науки. AP | Pivtorak.Studio. 23.12.2026_ © Анна Пивторак (Костюк)](/images/stories-through-the-lens-of-science-0003-the-gadfly-by-ethel-lilian-voynich-the-making-of-the-gadfly-trauma-identity-and-the-transformation-of-arthur-burton.webp)
+![_«Овод» Этель Лилиан Войнич: Рождение Овода — травма, идентичность и превращение Артура Бертона | Истории сквозь призму науки. AP | Pivtorak.Studio. 23.12.2026_ © Анна Пивторак (Костюк)](/images/stories-through-the-lens-of-science-003-the-gadfly-by-ethel-lilian-voynich-the-making-of-the-gadfly-trauma-identity-and-the-transformation-of-arthur-burton.webp)
 
 _Человек не всегда выбирает обстоятельства, которые его меняют. Но иногда именно в борьбе с ними он формирует того, кем становится._
 
